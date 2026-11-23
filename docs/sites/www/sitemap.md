@@ -26,12 +26,13 @@ ai_readable: true
 ## 1. CẤU TRÚC ĐIỀU HƯỚNG TỔNG THỂ (MEGA DROPDOWN SITEMAP)
 
 ```text
-/ (Home - The Portal: Hero, About Hồng, Workplaces)
+/ (Home - The Portal: Hero, About Hồng, 2 nút CTA (Văn → nguvan.danghong.me, IELTS/Tiếng Anh → ielts.danghong.me), Workplaces)
 ├── 🙋‍♀️ About (/about)
 │   ├── My Journey            /about#journey
 │   ├── Core Beliefs          /about#beliefs
 │   ├── Education             /about#education
 │   ├── Hobbies               /about#hobbies
+│   ├── Media                 /about#media
 │   └── Who is the Impostor?  /about#game   (Featured card)
 │
 ├── 🎓 Masters (/masters)
@@ -82,7 +83,7 @@ ai_readable: true
 4.  **Safe Zone Grouping**:
     - Mục **Safe Zone** kết nối tình cảm cá nhân và mạng lưới: bao gồm **Community** và **Family**.
 5.  **Hash-based Section Filtering (Quy tắc hiển thị lọc nội dung)**:
-    - Đối với các trang chứa nhiều phần nội dung (như `/about`), khi bấm vào từng sub-item trên Mega Menu, hệ thống sẽ chuyển hướng tới trang đích với URL chứa Hash tương ứng (ví dụ: `#journey`, `#beliefs`, `#education`, `#hobbies`, `#game`).
+    - Đối với các trang chứa nhiều phần nội dung (như `/about`), khi bấm vào từng sub-item trên Mega Menu, hệ thống sẽ chuyển hướng tới trang đích với URL chứa Hash tương ứng (ví dụ: `#journey`, `#beliefs`, `#education`, `#hobbies`, `#media`, `#game`).
     - Trang đích sẽ nhận diện Hash này và chỉ hiển thị duy nhất nội dung tương ứng của phần đó (State-sync), không cuộn trang dài và không hiển thị tất cả các phần khác trên cùng một màn hình.
 6.  **Newsletter CTA**: Nút "Newsletter" (Liên kết tới Substack cá nhân) dạng outline sang trọng nằm ở góc phải Navbar, bên cạnh nút liên hệ.
 7.  **Connect CTA**: Nút "Chat với Hồng" (Liên kết tới Facebook) dạng solid nổi bật luôn nằm cố định ở góc phải ngoài cùng của Navbar.
@@ -151,4 +152,5 @@ Trang `/about` hiển thị một tab tại một thời điểm theo hash (xem 
 | `#beliefs` | 5 Core Beliefs ([Identity](../../ecosystem/identity.md) §4) |
 | `#education` | Quá trình học tập |
 | `#hobbies` | Vẽ vời & Nghệ thuật, Viết lách & Chiêm nghiệm, Phim ảnh & Góc nhìn con người |
+| `#media` | Báo chí và bài đăng nhắc đến Hồng (3 link ngoài: 2 bài An ninh Thủ đô, 1 bài Facebook), khai báo cứng trong `about/page.tsx` |
 | `#game` | Mini game "Who is the Impostor?" (3 Truths 3 Lies) |

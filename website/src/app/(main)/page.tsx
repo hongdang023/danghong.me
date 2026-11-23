@@ -28,10 +28,11 @@ export default function Home() {
           <div className="w-full md:w-1/2 flex justify-center">
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-secondary shadow-2xl">
               <Image 
-                src="https://media.danghong.me/photos/avatar.png" 
+                src="/images/avatar.webp" 
                 alt="Hồng Đặng" 
                 fill 
-                className="object-cover"
+                className="object-cover scale-[1.7]"
+                style={{ objectPosition: "43% 35%", transformOrigin: "33% 25%" }}
                 priority
                 unoptimized
               />
@@ -56,6 +57,30 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CTA: học Văn / học IELTS */}
+      <section className="editorial-spacing pb-24">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="https://nguvan.danghong.me"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center space-x-2 px-10 py-5 bg-accent text-white text-[13px] font-bold tracking-tight uppercase rounded-full hover:scale-105 hover:shadow-xl hover:shadow-accent/20 transition-all"
+          >
+            <span>Bạn muốn học môn Văn</span>
+            <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </a>
+          <a
+            href="https://ielts.danghong.me"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center space-x-2 px-10 py-5 bg-accent text-white text-[13px] font-bold tracking-tight uppercase rounded-full hover:scale-105 hover:shadow-xl hover:shadow-accent/20 transition-all"
+          >
+            <span>Bạn muốn học IELTS/Tiếng Anh</span>
+            <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </a>
+        </div>
+      </section>
+
       {/* Workplaces Section */}
       <section className="editorial-spacing py-24 border-t-thin border-border-custom bg-foreground/[0.01]">
         <div className="max-w-6xl mx-auto">
@@ -70,25 +95,32 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
+                title: "Nemo12",
+                role: "IELTS/English Mentor",
+                desc: "Học tiếng Anh theo lộ trình CEFR của Cambridge (Movers, Flyers...), kèm luyện IELTS cho học sinh cấp 3 và sinh viên cần chứng chỉ để xét tuyển đại học hoặc xét chuẩn đầu ra",
+                link: "https://nemo12.com/",
+                image: "https://media.danghong.me/website/images/nemo12.png"
+              },
+              {
+                title: "NGUVAN12",
+                role: "Cô Hồng dạy Văn",
+                desc: "Thú vị hoá môn Ngữ văn: không cần có năng khiếu vẫn học tốt Văn, từng tác phẩm được học kỹ qua nghe, đọc và chơi",
+                link: "https://nguvan12.com/",
+                image: "/images/nguvan12.webp"
+              },
+              {
+                title: "Sư Tử Con School",
+                role: "Mentor lớp AI Teen",
+                desc: "Học cách dùng AI vào việc học và tự tay tạo ra website của riêng mình",
+                link: "https://sutucon.com/",
+                image: "https://media.danghong.me/website/images/sutucon_school_v2.png"
+              },
+              {
                 title: "The1ight",
                 role: "Quản lý vận hành lớp học",
                 desc: "Hệ sinh thái khoá học về Vibe Coding và Làm chủ sự nghiệp",
                 link: "https://the1ight.com/",
                 image: "https://media.danghong.me/website/images/the1ight.png"
-              },
-              {
-                title: "Sư Tử Con School",
-                role: "Mentor lớp AI Teen",
-                desc: "Trường học cho các bé cấp 2 về tư duy xây dựng sản phẩm với AI",
-                link: "https://sutucon.com/",
-                image: "https://media.danghong.me/website/images/sutucon_school_v2.png"
-              },
-              {
-                title: "Nemo12",
-                role: "Mentor",
-                desc: "Hệ thống học tập cho các bé K12 (Toán, Văn, Anh)",
-                link: "https://nemo12.com/",
-                image: "https://media.danghong.me/website/images/nemo12.png"
               },
               {
                 title: "Inside6",

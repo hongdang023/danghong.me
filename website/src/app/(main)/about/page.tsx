@@ -3,7 +3,7 @@
 import React from "react";
 import * as motion from "framer-motion/client";
 import Link from "next/link";
-import { Heart, Briefcase, Lightbulb, Compass, Sparkles, User, ArrowRight, Palette, Film, PenTool } from "lucide-react";
+import { Heart, Briefcase, Lightbulb, Compass, Sparkles, User, ArrowRight, Palette, Film, PenTool, Newspaper, ExternalLink } from "lucide-react";
 
 import AmongUsGame from "./AmongUsGame";
 import PageNavigation from "@/components/PageNavigation";
@@ -39,7 +39,7 @@ export default function AboutPage() {
 
       const hashSegments = window.location.hash.split("#").filter(Boolean);
       const hash = hashSegments.length > 0 ? hashSegments[hashSegments.length - 1] : "";
-      if (["journey", "beliefs", "education", "hobbies", "game"].includes(hash)) {
+      if (["journey", "beliefs", "education", "hobbies", "media", "game"].includes(hash)) {
         setActiveTab(hash);
       } else {
         setActiveTab("journey");
@@ -529,6 +529,62 @@ export default function AboutPage() {
         </motion.div>
       )}
 
+      {activeTab === "media" && (
+        <motion.div
+          key="media"
+          initial={{ opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.5 }}
+        >
+          <section className="py-10 px-6">
+            <div className="max-w-4xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-black uppercase tracking-tight mb-3">Media</h2>
+                <p className="text-foreground/60 text-sm">Những bài báo và bài đăng có nhắc đến Hồng.</p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-5">
+                {[
+                  {
+                    source: "An ninh Thủ đô",
+                    title: "Trí tuệ nhân tạo (AI) vào trường học: Thầy và trò phải thay đổi ra sao?",
+                    href: "https://anninhthudo.vn/tri-tue-nhan-tao-ai-vao-truong-hoc-thay-va-tro-phai-thay-doi-ra-sao-post671418.antd",
+                  },
+                  {
+                    source: "An ninh Thủ đô",
+                    title: "Thí điểm dạy các môn học bằng tiếng Anh: Cần lộ trình phù hợp",
+                    href: "https://anninhthudo.vn/thi-diem-day-cac-mon-hoc-bang-tieng-anh-can-lo-trinh-phu-hop-post672941.antd",
+                  },
+                  {
+                    source: "Facebook",
+                    title: "Bài đăng trên Facebook của Hồng",
+                    href: "https://www.facebook.com/share/p/1c8G64SSRJ/",
+                  },
+                ].map((item, i) => (
+                  <a
+                    key={i}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-start gap-5 p-6 rounded-2xl border-thin border-border-custom bg-card shadow-sm hover:bg-accent/10 hover:border-accent/30 hover:-translate-y-1 hover:shadow-md transition-all duration-300"
+                  >
+                    <div className="shrink-0 w-11 h-11 rounded-full bg-accent/5 border border-accent/15 text-accent flex items-center justify-center">
+                      <Newspaper size={20} />
+                    </div>
+                    <div className="flex-1">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-accent">{item.source}</span>
+                      <h3 className="text-lg font-bold mt-1 group-hover:text-accent transition-colors duration-300">{item.title}</h3>
+                    </div>
+                    <ExternalLink size={18} className="shrink-0 mt-1 text-foreground/30 group-hover:text-accent transition-colors duration-300" />
+                  </a>
+                ))}
+              </div>
+            </div>
+          </section>
+        </motion.div>
+      )}
+
       {activeTab === "game" && (
         <motion.div
           key="game"
@@ -549,13 +605,15 @@ export default function AboutPage() {
           activeTab === "beliefs" ? { title: "My Journey", href: "/about#journey" } :
           activeTab === "education" ? { title: "Core Beliefs", href: "/about#beliefs" } :
           activeTab === "hobbies" ? { title: "Education", href: "/about#education" } :
-          activeTab === "game" ? { title: "Hobbies", href: "/about#hobbies" } : undefined
+          activeTab === "media" ? { title: "Hobbies", href: "/about#hobbies" } :
+          activeTab === "game" ? { title: "Media", href: "/about#media" } : undefined
         }
         next={
           activeTab === "journey" ? { title: "Core Beliefs", href: "/about#beliefs" } :
           activeTab === "beliefs" ? { title: "Education", href: "/about#education" } :
           activeTab === "education" ? { title: "Hobbies", href: "/about#hobbies" } :
-          activeTab === "hobbies" ? { title: "Who is the Impostor?", href: "/about#game" } :
+          activeTab === "hobbies" ? { title: "Media", href: "/about#media" } :
+          activeTab === "media" ? { title: "Who is the Impostor?", href: "/about#game" } :
           activeTab === "game" ? { title: "Organizations", href: "/masters#organizations" } : undefined
         } 
       />

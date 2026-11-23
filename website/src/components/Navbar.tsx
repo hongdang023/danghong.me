@@ -64,7 +64,8 @@ const MEGA_MENU_DATA: MegaCategory[] = [
       {
         title: "Sở thích",
         items: [
-          { title: "Hobbies", desc: "Vẽ nghệ thuật, Viết lách & Trải nghiệm Phim", href: "/about#hobbies", icon: <Heart size={16} /> }
+          { title: "Hobbies", desc: "Vẽ nghệ thuật, Viết lách & Trải nghiệm Phim", href: "/about#hobbies", icon: <Heart size={16} /> },
+          { title: "Media", desc: "Báo chí & bài đăng nhắc đến Hồng", href: "/about#media", icon: <Newspaper size={16} /> }
         ]
       }
     ],
