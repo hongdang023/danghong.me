@@ -1,0 +1,373 @@
+{
+ "id": "e15",
+ "n": 15,
+ "slug": "thach-sanh",
+ "chip": "Tập 15 · Thạch Sanh",
+ "title": "Tỉnh dậy, tôi thành Thạch Sanh: bạn có dám canh miếu thay anh?",
+ "description": "Hoạt hình ngắn về truyện cổ tích \"Thạch Sanh\" (Ngữ văn 6), nhìn từ Thạch Sanh. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#ThạchSanh",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Chiến thắng của Thạch Sanh gửi gắm ước mơ cái thiện thắng cái ác. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "sanh",
+   "x": 420,
+   "y": 830,
+   "scale": 0.8,
+   "id": "hero",
+   "show": false
+  },
+  {
+   "id": "lt",
+   "type": "lythong",
+   "x": 1500,
+   "y": 830,
+   "scale": 0.8,
+   "enter": [
+    "s2",
+    900,
+    830
+   ],
+   "exit": "s3"
+  },
+  {
+   "id": "cm",
+   "type": "chan",
+   "x": 1500,
+   "y": 830,
+   "scale": 1.0,
+   "enter": [
+    "s3",
+    900,
+    830
+   ]
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "DŨNG KHÍ",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "THẠCH SANH",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Bạn nghèo nhưng hiền lành",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Trừ hại cho dân",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Chằn tinh đang chờ trong miếu",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Ở hiền",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "gặp lành,",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "cái thiện thắng cái ác.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Chiến thắng của Thạch Sanh",
+   "gửi gắm ước mơ gì?"
+  ],
+  "opts": [
+   "Được làm vua",
+   "Cái thiện thắng cái ác",
+   "Có nhiều phép thuật"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "lythong",
+  "label": "Lý Thông"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là Thạch Sanh. Bạn sống dưới gốc đa, nghèo nhưng hiền lành.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: trừ hại cho dân.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "HERO",
+   "text": "Ta là Thạch Sanh, sống dưới gốc đa. Ta nghèo nhưng hiền lành."
+  },
+  {
+   "id": "s2",
+   "who": "GIAN",
+   "text": "Anh Sanh ơi, đi canh miếu thờ thay em nhé!"
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Trong miếu có chằn tinh ăn thịt người. Thạch Sanh dũng cảm ra tay.",
+   "gap": 1.8
+  },
+  {
+   "id": "s4",
+   "who": "HERO",
+   "text": "Ta không sợ ngươi! Ta sẽ trừ hại cho dân!",
+   "gap": 1.6
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Chằn tinh chết. Thạch Sanh còn diệt đại bàng, cứu công chúa."
+  },
+  {
+   "id": "s6",
+   "who": "HERO",
+   "text": "Ta sống ngay thẳng, cái thiện sẽ thắng cái ác."
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: ở hiền gặp lành, cái thiện thắng cái ác.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: chiến thắng của Thạch Sanh gửi gắm ước mơ gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Được làm vua.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Cái thiện thắng cái ác.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Có nhiều phép thuật.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Tập sau: Lý Thông."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s3",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s5",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/fairy.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/theme.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s4",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s4",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

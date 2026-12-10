@@ -1,0 +1,535 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #f7f0e1; overflow: hidden; font-family: "Nunito", sans-serif; }
+    #story-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .ln { stroke: #5b3a24; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .ln:not([fill]) { fill: none; }
+    .ink { fill: #5b3a24; }
+    .t-nun { font-family: "Nunito", sans-serif; font-weight: 900; }
+    .t-play { font-family: "Playfair Display", serif; font-style: italic; font-weight: 700; }
+    .ui-head { font-family: "Nunito", sans-serif; font-weight: 900; font-size: 30px; letter-spacing: 5px; fill: #7fe3ff; }
+    .ui-main { font-family: "Nunito", sans-serif; font-weight: 900; fill: #ffffff; }
+  </style>
+
+  <div id="root" data-composition-id="story" data-width="1080" data-height="1920">
+    <svg id="story-svg" class="clip" data-start="0" data-duration="66" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="w0" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+        <filter id="w1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+        <filter id="w2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="29"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+      </defs>
+
+      <g id="art" filter="url(#w0)">
+        <!-- ===== background ===== -->
+        <g id="bg">
+          <g class="ln" fill="#ffffff" stroke-width="6">
+            <path d="M120 640 q-10 -50 45 -52 q15 -45 70 -20 q55 -15 60 40 q40 5 25 40 h-190 q-30 -2 -10 -8z"/>
+            <path d="M780 560 q-8 -40 38 -42 q12 -36 58 -16 q46 -10 50 32 q32 4 20 32 h-160 q-24 -2 -6 -6z"/>
+          </g>
+          <!-- hut -->
+          <g transform="translate(820 880)">
+            <path d="M-130 110 V-10 L0 -110 L130 -10 V110 Z" fill="#e6c98a" class="ln"/>
+            <path d="M-150 -6 L0 -128 L150 -6" class="ln" stroke-width="10"/>
+            <rect x="-34" y="20" width="68" height="90" rx="10" fill="#8a5a3a" class="ln" stroke-width="6"/>
+          </g>
+          <path d="M0 1000 Q270 950 540 1000 T1080 985 L1080 1920 L0 1920 Z" fill="#bcd69a" stroke="#5b3a24" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M0 1130 Q300 1070 600 1130 T1080 1105 L1080 1920 L0 1920 Z" fill="#a5c585" stroke="#5b3a24" stroke-width="8" stroke-linejoin="round"/>
+          <g class="ln" style="stroke:#6f9a52" stroke-width="7">
+            <path d="M60 995 l-12 -34 M60 995 l0 -44 M60 995 l12 -34"/><path d="M330 985 l-12 -34 M330 985 l0 -44 M330 985 l12 -34"/>
+            <path d="M640 990 l-12 -34 M640 990 l0 -44 M640 990 l12 -34"/>
+            <path d="M200 1150 l-12 -34 M200 1150 l0 -44 M200 1150 l12 -34"/><path d="M880 1130 l-12 -34 M880 1130 l0 -44 M880 1130 l12 -34"/>
+          </g>
+          <g class="ln">
+            <path d="M120 1560 q-20 -80 0 -160" stroke="#6f9a52"/><circle cx="120" cy="1390" r="30" fill="#f4a8a0"/><circle cx="120" cy="1390" r="9" fill="#ffd84d"/>
+            <path d="M960 1620 q20 -90 -4 -190" stroke="#6f9a52"/><circle cx="956" cy="1420" r="34" fill="#ffd84d"/><circle cx="956" cy="1420" r="10" fill="#f4a8a0"/>
+            <path d="M700 1500 q-14 -60 4 -120" stroke="#6f9a52"/><circle cx="704" cy="1372" r="24" fill="#cfe3f7"/>
+            <path d="M300 1750 q-18 -70 6 -140" stroke="#6f9a52"/><circle cx="306" cy="1600" r="28" fill="#f4a8a0"/><circle cx="306" cy="1600" r="8" fill="#ffd84d"/>
+          </g>
+        </g>
+
+        <!-- Núi Sóc (rises at the end of the battle) -->
+        <g id="mount">
+          <path d="M-120 1000 L160 620 L260 740 L440 520 L720 1000 Z" fill="#a9c1b0" class="ln"/>
+          <path d="M440 520 L396 590 L440 570 L478 596 Z" fill="#fff" class="ln" stroke-width="5"/>
+          <path d="M160 620 L122 676 L160 662 L196 680 Z" fill="#fff" class="ln" stroke-width="5"/>
+        </g>
+
+        <!-- chip -->
+        <g id="chip">
+          <rect x="330" y="176" width="420" height="46" rx="23" fill="#fff7e8" stroke="#5b3a24" stroke-width="5"/>
+          <text x="540" y="208" text-anchor="middle" class="t-nun" font-size="27" fill="#5b3a24">Tập 2 · Thánh Gióng</text>
+        </g>
+
+        <!-- bamboo at the roadside (right edge) -->
+        <g transform="translate(1015 1005)">
+          <g id="bamboo">
+            <g class="ln" style="stroke:#6f9a52" stroke-width="16"><path d="M-30 0 V-460"/><path d="M10 0 V-520"/><path d="M48 0 V-430"/></g>
+            <g class="ln" style="stroke:#3f6b2e" stroke-width="7"><path d="M-44 -120 h28 M-44 -260 h28 M-44 -380 h28 M-4 -150 h28 M-4 -300 h28 M-4 -440 h28 M34 -110 h28 M34 -250 h28 M34 -360 h28"/></g>
+            <path d="M-30 -460 q-60 -20 -90 20 M10 -520 q60 -30 100 10 M48 -430 q50 -20 70 24" class="ln" style="stroke:#6f9a52" stroke-width="10"/>
+          </g>
+        </g>
+
+        <!-- mat -->
+        <g transform="translate(540 1012)"><g id="mat"><path d="M-230 -20 L230 -20 L270 36 L-270 36 Z" fill="#d9b97a" class="ln"/><path d="M-150 -6 H150 M-190 14 H190" class="ln" stroke-width="4" style="stroke:#b8975a"/></g></g>
+
+        <!-- rice bowls -->
+        <g id="bowls" opacity="0">
+          <g id="bw1" transform="translate(110 1062)"><path d="M-46 -24 H46 Q40 30 0 32 Q-40 30 -46 -24Z" fill="#fff7e8" class="ln" stroke-width="6"/><path d="M-40 -24 Q0 -70 40 -24Z" fill="#fff" class="ln" stroke-width="5"/></g>
+          <g id="bw2" transform="translate(212 1062)"><path d="M-46 -24 H46 Q40 30 0 32 Q-40 30 -46 -24Z" fill="#fff7e8" class="ln" stroke-width="6"/><path d="M-40 -24 Q0 -70 40 -24Z" fill="#fff" class="ln" stroke-width="5"/></g>
+          <g id="bw3" transform="translate(314 1062)"><path d="M-46 -24 H46 Q40 30 0 32 Q-40 30 -46 -24Z" fill="#fff7e8" class="ln" stroke-width="6"/><path d="M-40 -24 Q0 -70 40 -24Z" fill="#fff" class="ln" stroke-width="5"/></g>
+          <g id="bw4" transform="translate(416 1062)"><path d="M-46 -24 H46 Q40 30 0 32 Q-40 30 -46 -24Z" fill="#fff7e8" class="ln" stroke-width="6"/><path d="M-40 -24 Q0 -70 40 -24Z" fill="#fff" class="ln" stroke-width="5"/></g>
+        </g>
+
+        <!-- mother -->
+        <g transform="translate(210 860)">
+          <g id="mother">
+            <ellipse cx="0" cy="40" rx="95" ry="130" fill="#a8745a" class="ln"/>
+            <path d="M-60 20 Q0 70 60 20" class="ln" style="stroke:#7a4f3a" stroke-width="6"/>
+            <circle cx="0" cy="-122" r="62" fill="#f5d3b0" class="ln"/>
+            <path d="M-64 -132 Q0 -220 64 -132 Q40 -160 0 -160 Q-40 -160 -64 -132Z" fill="#3a2a22" class="ln" stroke-width="5"/>
+            <circle cx="0" cy="-196" r="22" fill="#3a2a22" class="ln" stroke-width="5"/>
+            <circle cx="-24" cy="-122" r="7" class="ink"/><circle cx="24" cy="-122" r="7" class="ink"/>
+            <path id="mo-w" d="M-18 -90 Q0 -100 18 -90" class="ln" stroke-width="5"/>
+            <ellipse id="mo-o" cx="0" cy="-88" rx="11" ry="14" class="ink" opacity="0"/>
+            <path id="mo-s" d="M-20 -94 Q0 -74 20 -94" class="ln" stroke-width="5" opacity="0"/>
+          </g>
+        </g>
+
+        <!-- envoy -->
+        <g transform="translate(860 880)">
+          <g id="envoy">
+            <path d="M-24 90 L-34 170 M24 90 L34 170" class="ln" stroke-width="9"/>
+            <path d="M-55 100 L-40 -30 H40 L55 100 Z" fill="#c4572f" class="ln"/>
+            <circle cx="0" cy="-70" r="34" fill="#f5d3b0" class="ln"/>
+            <path d="M-80 -92 L0 -190 L80 -92 Z" fill="#e6c98a" class="ln"/>
+            <circle cx="-12" cy="-72" r="5" class="ink"/><circle cx="12" cy="-72" r="5" class="ink"/>
+            <rect x="-86" y="-10" width="58" height="22" rx="8" fill="#fff3c4" class="ln" stroke-width="5" transform="rotate(-18 -57 1)"/>
+          </g>
+        </g>
+
+        <!-- horse (faces left) -->
+        <g transform="translate(400 950)">
+          <g id="horse">
+            <g class="ln" stroke-width="14"><path d="M-90 70 V160"/><path d="M-40 70 V164"/><path d="M60 70 V160"/><path d="M112 70 V164"/></g>
+            <path d="M150 -30 Q240 0 214 130" class="ln" stroke-width="12"/>
+            <ellipse cx="0" cy="0" rx="150" ry="78" fill="#aeb7c2" class="ln"/>
+            <path d="M-80 -70 L-170 -210 L-290 -150 L-110 50 Z" fill="#aeb7c2" class="ln"/>
+            <ellipse cx="-286" cy="-142" rx="92" ry="50" transform="rotate(-30 -286 -142)" fill="#aeb7c2" class="ln"/>
+            <circle cx="-282" cy="-172" r="10" class="ink"/><circle cx="-352" cy="-120" r="7" class="ink"/>
+            <path d="M-215 -228 l10 -52 l34 44" fill="#aeb7c2" class="ln" stroke-width="6"/>
+            <path d="M-160 -216 l36 4 l-20 26 l36 4 l-24 26 l34 6" class="ln" stroke-width="8"/>
+            <g id="fire" opacity="0">
+              <ellipse cx="-390" cy="-100" rx="46" ry="30" fill="#ff8a2b" class="ln" stroke-width="5"/><ellipse cx="-460" cy="-80" rx="40" ry="26" fill="#ffb347" class="ln" stroke-width="5"/><ellipse cx="-520" cy="-60" rx="32" ry="22" fill="#ffe08a" class="ln" stroke-width="5"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- enemy soldiers -->
+        <g id="soldiers">
+          <g transform="translate(70 940)"><g id="sol1"><path d="M0 -48 V20 M0 -30 L-26 0 M0 -30 L26 -10 M0 20 L-18 70 M0 20 L18 70" class="ln" stroke-width="7"/><path d="M36 -110 V90" class="ln" stroke-width="6" style="stroke:#6b6b75"/><path d="M28 -108 L36 -134 L44 -108Z" fill="#9aa5b1" class="ln" stroke-width="4"/><circle cx="0" cy="-70" r="22" fill="#f0c8a0" class="ln" stroke-width="5"/><path d="M-26 -76 Q0 -112 26 -76Z" fill="#8a3b2b" class="ln" stroke-width="5"/></g></g>
+          <g transform="translate(160 960)"><g id="sol2"><path d="M0 -48 V20 M0 -30 L-26 0 M0 -30 L26 -10 M0 20 L-18 70 M0 20 L18 70" class="ln" stroke-width="7"/><path d="M36 -110 V90" class="ln" stroke-width="6" style="stroke:#6b6b75"/><path d="M28 -108 L36 -134 L44 -108Z" fill="#9aa5b1" class="ln" stroke-width="4"/><circle cx="0" cy="-70" r="22" fill="#f0c8a0" class="ln" stroke-width="5"/><path d="M-26 -76 Q0 -112 26 -76Z" fill="#8a3b2b" class="ln" stroke-width="5"/></g></g>
+          <g transform="translate(250 940)"><g id="sol3"><path d="M0 -48 V20 M0 -30 L-26 0 M0 -30 L26 -10 M0 20 L-18 70 M0 20 L18 70" class="ln" stroke-width="7"/><path d="M36 -110 V90" class="ln" stroke-width="6" style="stroke:#6b6b75"/><path d="M28 -108 L36 -134 L44 -108Z" fill="#9aa5b1" class="ln" stroke-width="4"/><circle cx="0" cy="-70" r="22" fill="#f0c8a0" class="ln" stroke-width="5"/><path d="M-26 -76 Q0 -112 26 -76Z" fill="#8a3b2b" class="ln" stroke-width="5"/></g></g>
+          <g transform="translate(110 1010)"><g id="sol4"><path d="M0 -48 V20 M0 -30 L-26 0 M0 -30 L26 -10 M0 20 L-18 70 M0 20 L18 70" class="ln" stroke-width="7"/><path d="M36 -110 V90" class="ln" stroke-width="6" style="stroke:#6b6b75"/><path d="M28 -108 L36 -134 L44 -108Z" fill="#9aa5b1" class="ln" stroke-width="4"/><circle cx="0" cy="-70" r="22" fill="#f0c8a0" class="ln" stroke-width="5"/><path d="M-26 -76 Q0 -112 26 -76Z" fill="#8a3b2b" class="ln" stroke-width="5"/></g></g>
+        </g>
+
+        <!-- ===== hero ===== -->
+        <g transform="translate(540 900)">
+          <g id="hero">
+            <g id="hero-legL"><path d="M-60 118 V176" class="ln" stroke-width="16"/></g>
+            <g id="hero-legR"><path d="M60 118 V176" class="ln" stroke-width="16"/></g>
+            <ellipse id="hero-body" cx="0" cy="0" rx="150" ry="135" class="ln"/>
+            <g id="hero-armL"><circle cx="-150" cy="50" r="32" fill="#ffe9c2" class="ln" stroke-width="7"/></g>
+            <g id="hero-armR"><circle cx="150" cy="50" r="32" fill="#ffe9c2" class="ln" stroke-width="7"/></g>
+            <g id="hero-face">
+              <ellipse cx="-96" cy="28" rx="26" ry="16" fill="#f29c8a" opacity=".75"/><ellipse cx="96" cy="28" rx="26" ry="16" fill="#f29c8a" opacity=".75"/>
+              <g id="eyes-closed"><path d="M-78 -24 Q-52 -2 -26 -24 M26 -24 Q52 -2 78 -24" class="ln" stroke-width="7"/></g>
+              <g id="eyes-open" opacity="0">
+                <circle cx="-52" cy="-26" r="22" fill="#fff" class="ln" stroke-width="6"/><circle cx="52" cy="-26" r="22" fill="#fff" class="ln" stroke-width="6"/>
+                <circle id="pup-l" cx="-52" cy="-26" r="9" class="ink"/><circle id="pup-r" cx="52" cy="-26" r="9" class="ink"/>
+              </g>
+              <g id="eyes-big" opacity="0">
+                <circle cx="-52" cy="-28" r="30" fill="#fff" class="ln" stroke-width="6"/><circle cx="52" cy="-28" r="30" fill="#fff" class="ln" stroke-width="6"/>
+                <circle cx="-52" cy="-28" r="5" class="ink"/><circle cx="52" cy="-28" r="5" class="ink"/>
+              </g>
+              <path id="brows" d="M-92 -78 L-18 -50 M92 -78 L18 -50" class="ln" stroke-width="10" opacity="0"/>
+              <path id="m-smile" d="M-38 46 Q-6 76 40 38" class="ln" stroke-width="7"/>
+              <path id="m-flat" d="M-32 54 H32" class="ln" stroke-width="7" opacity="0"/>
+              <ellipse id="m-o" cx="0" cy="56" rx="17" ry="22" class="ink" opacity="0"/>
+              <ellipse id="m-sing" cx="0" cy="56" rx="34" ry="30" fill="#7a2f22" class="ln" stroke-width="6" opacity="0"/>
+              <path id="m-sad" d="M-34 66 Q0 36 34 66" class="ln" stroke-width="7" opacity="0"/>
+              <path id="sweat" d="M118 -86 q-18 30 0 40 q18 -10 0 -40z" fill="#bfe3f5" class="ln" stroke-width="5" opacity="0"/>
+            </g>
+            <g id="hero-armor" opacity="0">
+              <path d="M-112 -70 Q0 -250 112 -70 Z" fill="#9aa5b1" class="ln"/>
+              <path d="M0 -176 Q30 -240 -10 -270 Q40 -250 18 -176" fill="#e23b3b" class="ln" stroke-width="6"/>
+              <path d="M-118 96 Q0 150 118 96 L106 132 Q0 170 -106 132 Z" fill="#9aa5b1" class="ln"/>
+              <circle cx="-56" cy="128" r="8" class="ink"/><circle cx="0" cy="140" r="8" class="ink"/><circle cx="56" cy="128" r="8" class="ink"/>
+            </g>
+            <g id="zzz">
+              <text x="130" y="-120" class="t-nun" font-size="52" fill="#5b3a24">z</text>
+              <text x="170" y="-170" class="t-nun" font-size="68" fill="#5b3a24">Z</text>
+              <text x="220" y="-230" class="t-nun" font-size="86" fill="#5b3a24">Z</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- speech rays + "ê a" bubble + padlock -->
+        <g id="rays" opacity="0">
+          <path d="M540 690 V620 M440 720 L390 670 M640 720 L690 670 M380 810 H310 M700 810 H770 M440 900 L390 950 M640 900 L690 950" class="ln" style="stroke:#ffb347" stroke-width="12"/>
+        </g>
+        <g id="ea" opacity="0">
+          <ellipse cx="740" cy="760" rx="150" ry="66" fill="#fff" class="ln"/>
+          <path d="M650 800 l-40 50 l76 -34" fill="#fff" class="ln"/>
+          <ellipse cx="740" cy="760" rx="142" ry="58" fill="#fff"/>
+          <text x="740" y="782" text-anchor="middle" class="t-nun" font-size="64" fill="#5b3a24">ê... a...</text>
+        </g>
+        <g id="lockx" opacity="0">
+          <g transform="translate(540 830)">
+            <path d="M-26 -10 V-40 Q-26 -70 0 -70 Q26 -70 26 -40 V-10" class="ln" style="stroke:#ff6b6b" stroke-width="12"/>
+            <rect x="-44" y="-10" width="88" height="68" rx="12" fill="#ff6b6b" class="ln"/>
+            <circle cx="0" cy="22" r="9" class="ink"/>
+          </g>
+        </g>
+
+        <!-- iron rod + armor lying on ground -->
+        <g id="rodA" opacity="0"><path d="M915 560 L945 745" class="ln" stroke-width="30"/><path d="M915 560 L945 745" stroke="#aeb7c2" stroke-width="16" stroke-linecap="round"/></g>
+        <g id="rodB" opacity="0"><path d="M945 745 L972 930" class="ln" stroke-width="30"/><path d="M945 745 L972 930" stroke="#aeb7c2" stroke-width="16" stroke-linecap="round"/></g>
+        <g transform="translate(640 1030)"><g id="armor-ground" opacity="0">
+          <path d="M-60 0 Q0 -100 60 0 Z" fill="#9aa5b1" class="ln"/>
+          <ellipse cx="110" cy="10" rx="70" ry="32" fill="#9aa5b1" class="ln"/>
+        </g></g>
+
+        <g id="bop-wrap" transform="translate(930 740)">
+          <g id="bop">
+            <polygon points="0,-130 30,-54 98,-86 68,-26 136,0 68,30 98,86 30,56 0,130 -30,56 -98,86 -68,30 -136,0 -68,-26 -98,-86 -30,-54" fill="#ffd84d" stroke="#5b3a24" stroke-width="8" stroke-linejoin="round"/>
+            <text x="0" y="18" text-anchor="middle" class="t-nun" font-size="58" fill="#c4572f" transform="rotate(-8)">RẮC!</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- warm glow / dusk / flash -->
+      <rect id="glow" x="0" y="0" width="1080" height="1920" fill="#ffb347" opacity="0"/>
+      <rect id="dusk" x="0" y="0" width="1080" height="1920" fill="#1f2a4d" opacity="0"/>
+      <g id="stars" opacity="0" fill="#fff7c8">
+        <circle cx="140" cy="330" r="6"/><circle cx="300" cy="260" r="8"/><circle cx="880" cy="300" r="7"/><circle cx="960" cy="420" r="5"/><circle cx="90" cy="500" r="5"/>
+        <circle cx="990" cy="250" r="26" fill="#ffe9a8"/>
+      </g>
+      <rect id="flash" x="0" y="0" width="1080" height="1920" fill="#ffffff" opacity="0"/>
+
+      <!-- ===== top layer: system panels, dream, follow ===== -->
+      <g id="top-art" filter="url(#w0)">
+        <g id="logo">
+          <rect x="36" y="178" width="214" height="46" rx="23" fill="#fff7e8" stroke="#5b3a24" stroke-width="5"/>
+          <circle cx="60" cy="201" r="9" fill="#6f9a52" stroke="#5b3a24" stroke-width="3"/>
+          <text x="80" y="211" text-anchor="start" class="t-nun" font-size="26" fill="#5b3a24" letter-spacing="2">NGUVAN12</text>
+        </g>
+        <g id="pA" opacity="0" data-layout-allow-overlap>
+          <rect x="80" y="228" width="920" height="300" rx="26" fill="#2a1f2e" stroke="#ff6b6b" stroke-width="8"/>
+          <path d="M130 300 l34 -60 l34 60 z" fill="#ffd84d" stroke="#ff6b6b" stroke-width="5" stroke-linejoin="round"/><text x="164" y="292" text-anchor="middle" class="t-nun" font-size="30" fill="#2a1f2e">!</text>
+          <text x="226" y="290" class="ui-head" style="fill:#ff8e8e">CẢNH BÁO HỆ THỐNG</text>
+          <text x="540" y="372" text-anchor="middle" class="ui-main" font-size="44">Bạn vừa trùng sinh thành</text>
+          <text x="540" y="462" text-anchor="middle" class="ui-main" font-size="92" style="fill:#ffd84d">THÁNH GIÓNG</text>
+          <text x="540" y="508" text-anchor="middle" class="ui-main" font-size="30" style="fill:#d7e3ff">3 tuổi · chưa biết nói · chưa biết cười</text>
+        </g>
+        <g id="pQ" opacity="0">
+          <rect x="80" y="228" width="920" height="290" rx="26" fill="#243049" stroke="#7fe3ff" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head">NHIỆM VỤ MỚI</text>
+          <g id="pQ1"><text x="540" y="380" text-anchor="middle" class="ui-main" font-size="78">Đánh tan giặc Ân</text></g>
+          <g id="pQ2">
+            <g transform="translate(180 470)"><path d="M-14 -4 V-22 Q-14 -40 0 -40 Q14 -40 14 -22 V-4" class="ln" style="stroke:#ff7b7b" stroke-width="7"/><rect x="-24" y="-6" width="48" height="36" rx="8" fill="#ff7b7b" class="ln" stroke-width="4"/></g>
+            <text x="560" y="482" text-anchor="middle" class="ui-main" font-size="46" style="fill:#ff7b7b">Kỹ năng nói: BỊ KHÓA</text>
+          </g>
+        </g>
+        <g id="pI" opacity="0">
+          <rect x="80" y="228" width="920" height="300" rx="26" fill="#243049" stroke="#ffd84d" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head" style="fill:#ffd84d">YÊU CẦU GỬI NHÀ VUA</text>
+          <g id="i1"><text x="180" y="365" class="ui-main" font-size="56">Ngựa sắt</text><path d="M760 345 l22 26 l46 -52" class="ln" style="stroke:#7ed957" stroke-width="12"/></g>
+          <g id="i2"><text x="180" y="437" class="ui-main" font-size="56">Roi sắt</text><path d="M760 417 l22 26 l46 -52" class="ln" style="stroke:#7ed957" stroke-width="12"/></g>
+          <g id="i3"><text x="180" y="509" class="ui-main" font-size="56">Áo giáp sắt</text><path d="M760 489 l22 26 l46 -52" class="ln" style="stroke:#7ed957" stroke-width="12"/></g>
+        </g>
+        <g id="pK" opacity="0">
+          <rect x="80" y="228" width="920" height="290" rx="26" fill="#1f3a2a" stroke="#7ed957" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head" style="fill:#9af07a">KỸ NĂNG NÓI: ĐÃ MỞ KHÓA</text>
+          <text x="130" y="350" class="ui-main" font-size="34" style="fill:#d7e3ff">CHIỀU CAO</text>
+          <rect x="130" y="368" width="820" height="48" rx="24" fill="#3b3a45" stroke="#fff" stroke-width="4"/>
+          <rect id="k-fill" x="136" y="374" width="8" height="36" rx="18" style="fill:#7ed957"/>
+          <g id="k1"><text x="540" y="494" text-anchor="middle" class="ui-main" font-size="64">1 mét</text></g>
+          <g id="k2" opacity="0"><text x="540" y="494" text-anchor="middle" class="ui-main" font-size="64" style="fill:#ffd84d">2 mét</text></g>
+          <g id="k3" opacity="0"><text x="540" y="494" text-anchor="middle" class="ui-main" font-size="64" style="fill:#ff9a4d">3 mét!!</text></g>
+        </g>
+        <g id="pS" opacity="0">
+          <rect x="80" y="228" width="920" height="270" rx="26" fill="#2a1216" stroke="#ff3b3b" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head" style="fill:#ff8e8e">GIẶC ÂN ĐẾN CHÂN NÚI TRÂU</text>
+          <text x="130" y="360" class="ui-main" font-size="40">QUÂN GIẶC</text>
+          <rect x="130" y="384" width="820" height="46" rx="23" fill="#3b3a45" stroke="#fff" stroke-width="4"/>
+          <rect id="s-fill" x="136" y="390" width="808" height="34" rx="17" style="fill:#ff4d4d"/>
+        </g>
+        <g id="pW" opacity="0" data-layout-allow-overlap>
+          <rect x="80" y="228" width="920" height="270" rx="26" fill="#2a1f2e" stroke="#ffd84d" stroke-width="8"/>
+          <text x="540" y="298" text-anchor="middle" class="ui-head" style="fill:#ffd84d">CẢNH BÁO VŨ KHÍ</text>
+          <text x="540" y="410" text-anchor="middle" class="ui-main" font-size="96" style="fill:#ff6b6b">ROI SẮT GÃY!</text>
+          <text x="540" y="470" text-anchor="middle" class="ui-main" font-size="40" style="fill:#d7e3ff">Đang tìm vũ khí thay thế...</text>
+        </g>
+        <g id="pC" opacity="0">
+          <rect x="80" y="228" width="920" height="270" rx="26" fill="#1f3a2a" stroke="#7ed957" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head" style="fill:#9af07a">HỆ THỐNG</text>
+          <path d="M170 410 l50 56 l100 -120" class="ln" style="stroke:#7ed957" stroke-width="22"/>
+          <text x="640" y="395" text-anchor="middle" class="ui-main" font-size="56">NHIỆM VỤ</text>
+          <text x="640" y="478" text-anchor="middle" class="ui-main" font-size="76" style="fill:#9af07a">HOÀN THÀNH</text>
+        </g>
+        <g id="pL" opacity="0">
+          <rect x="80" y="228" width="920" height="330" rx="26" fill="#243049" stroke="#7fe3ff" stroke-width="8"/>
+          <text x="130" y="288" class="ui-head" font-size="26">BÀI HỌC · THÁNH GIÓNG</text>
+          <g id="pL1"><text x="540" y="372" text-anchor="middle" class="ui-main" font-size="50" style="fill:#ffd84d">Anh hùng không màng danh lợi</text></g>
+          <g id="pL2"><text x="540" y="450" text-anchor="middle" class="ui-main" font-size="54">Sức mạnh của lòng yêu nước</text></g>
+          <g id="pL3"><text x="540" y="520" text-anchor="middle" class="ui-main" font-size="54" style="fill:#9af07a">và tinh thần đoàn kết</text></g>
+        </g>
+        <g id="pN" opacity="0">
+          <rect x="80" y="228" width="920" height="230" rx="26" fill="#243049" stroke="#7fe3ff" stroke-width="8"/>
+          <text x="130" y="290" class="ui-head">HỆ THỐNG</text>
+          <text x="540" y="366" text-anchor="middle" class="ui-main" font-size="44">Đang tải nhiệm vụ tiếp theo...</text>
+          <rect x="130" y="394" width="820" height="30" rx="15" fill="#3b3a45" stroke="#fff" stroke-width="4"/>
+          <rect id="n-fill" x="136" y="400" width="6" height="18" rx="9" style="fill:#7fe3ff"/>
+        </g>
+
+        <g id="dream" opacity="0">
+          <g class="ln" fill="#fff7e8" stroke-width="16">
+            <circle cx="400" cy="920" r="14"/><circle cx="420" cy="868" r="24"/>
+            <circle cx="330" cy="600" r="130"/><circle cx="540" cy="540" r="150"/><circle cx="750" cy="600" r="130"/><circle cx="430" cy="710" r="110"/><circle cx="650" cy="710" r="110"/>
+          </g>
+          <g fill="#fff7e8"><circle cx="400" cy="920" r="14"/><circle cx="420" cy="868" r="24"/>
+            <circle cx="330" cy="600" r="124"/><circle cx="540" cy="540" r="144"/><circle cx="750" cy="600" r="124"/><circle cx="430" cy="710" r="104"/><circle cx="650" cy="710" r="104"/></g>
+          <g transform="translate(400 700)"><g id="ts">
+            <circle cx="0" cy="-150" r="40" fill="#f0c8a0" class="ln" stroke-width="6"/>
+            <path d="M-42 -160 Q0 -210 42 -160" fill="#3a2a22" class="ln" stroke-width="6"/>
+            <path d="M0 -110 V-20 M0 -90 L-60 -50 M0 -90 L66 -62 M0 -20 L-40 60 M0 -20 L44 60" class="ln" stroke-width="10"/>
+            <path d="M66 -62 L98 -150" class="ln" stroke-width="9"/><path d="M82 -156 L140 -170 L118 -112Z" fill="#9aa5b1" class="ln" stroke-width="6"/>
+          </g></g>
+          <text x="640" y="640" text-anchor="middle" class="t-nun" font-size="190" fill="#c4572f">?</text>
+        </g>
+        <g id="follow-wrap" transform="translate(785 1075)">
+          <g id="follow" opacity="0">
+            <rect x="-200" y="-54" width="400" height="108" rx="54" fill="#6f9a52" stroke="#5b3a24" stroke-width="8"/>
+            <text x="0" y="22" text-anchor="middle" class="t-nun" font-size="60" fill="#fff">+ Follow</text>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    const T = {"s1":0.25,"h1":6.58,"s2":11.04,"h2":15.86,"s3":17.23,"g1":20.28,"s4":29.86,"s5":35.17,"s6":40.3,"h3":45.48,"s7":47.46,"s8":49.33,"h4":54.36,"s9":56.73,"s10":60.44,"s11":63.82};
+    const D = {"s1":5.98,"h1":4.16,"s2":4.41,"h2":0.67,"s3":2.65,"g1":9.23,"s4":5.01,"s5":4.83,"s6":4.93,"h3":1.38,"s7":1.17,"s8":4.63,"h4":1.86,"s9":3.37,"s10":3.08,"s11":1.32};
+    const TOTAL = 66;
+    const at = (k, f = 0) => +(T[k] + D[k] * f).toFixed(2);
+    const tl = gsap.timeline({ paused: true });
+    const S = (sel, vars, t = 0) => tl.set(sel, vars, t);
+    const O = (sel, x, y) => tl.set(sel, { svgOrigin: `${x} ${y}` }, 0);
+
+    for (let i = 0; i < TOTAL * 8; i++) S("#art, #top-art", { attr: { filter: `url(#w${i % 3})` } }, i / 8);
+
+    /* pivots */
+    O("#hero", 0, 0); O("#hero-legL", -60, 118); O("#hero-legR", 60, 118); O("#hero-armL", -150, 50); O("#hero-armR", 150, 50);
+    O("#envoy", 0, 170); O("#horse", 0, 70); O("#bop", 0, 0); O("#follow", 0, 0); O("#mother", 0, 170);
+    O("#dream", 420, 900); O("#ts", 0, 0); O("#rodA", 915, 560); O("#armor-ground", 0, 0); O("#mount", 300, 1000);
+    ["#sol1", "#sol2", "#sol3", "#sol4"].forEach(s => O(s, 0, 0));
+    O("#bamboo", 0, 0); O("#bw1", 0, 0);
+
+    /* ---------- initial state ---------- */
+    S("#hero", { x: 0, y: 60, scale: 0.62, rotation: 0 }, 0);
+    S("#hero-legL, #hero-legR", { opacity: 0 }, 0);
+    S("#hero-body", { fill: "#ffe9c2" }, 0);
+    S("#chip", { opacity: 0 }, 0);
+    S("#envoy", { x: 600, opacity: 1 }, 0);
+    S("#horse", { x: 0, y: -1200 }, 0);
+    S("#soldiers", { opacity: 0 }, 0);
+    S("#sol1, #sol2, #sol3, #sol4", { x: 1200, y: 0, rotation: 0 }, 0);
+    S("#mount", { y: 1800 }, 0);
+    S("#bop", { scale: 0, opacity: 0 }, 0);
+    S("#follow", { opacity: 0, scale: 0.3 }, 0);
+    S("#dream", { opacity: 0, scale: 0.2 }, 0);
+    S("#ts", { scale: 0.5 }, 0);
+    S("#pQ1, #pQ2, #i1, #i2, #i3, #pL1, #pL2, #pL3", { opacity: 0 }, 0);
+    S("#pA", { opacity: 1, y: 0 }, 0);
+    S("#pQ, #pI, #pK, #pS, #pW, #pC, #pL, #pN", { opacity: 0, y: -60 }, 0);
+    S("#bw1, #bw2, #bw3, #bw4", { scale: 0, opacity: 0 }, 0);
+    S("#bowls", { opacity: 1 }, 0);
+    const panelIn = (id, t) => tl.fromTo(id, { opacity: 0, y: -60 }, { opacity: 1, y: 0, duration: 0.28, ease: "back.out(1.8)" }, t);
+    const panelOut = (id, t) => tl.to(id, { opacity: 0, y: -50, duration: 0.22, ease: "power2.in" }, t);
+
+    /* ---------- hook: system alert, wake up ---------- */
+    tl.fromTo("#pA", { x: -14 }, { x: 0, duration: 0.06, repeat: 5, yoyo: true }, 0.02);
+    tl.to("#zzz text", { y: -30, opacity: 0.2, duration: 0.5, stagger: 0.1, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0);
+    tl.to("#zzz", { opacity: 0, duration: 0.2 }, 3.2);
+    S("#eyes-closed", { opacity: 0 }, at("s1", 0.6)); S("#eyes-open", { opacity: 1 }, at("s1", 0.6));
+    panelOut("#pA", at("s1", 1) - 0.1);
+    tl.to("#chip", { opacity: 1, duration: 0.3 }, at("s1", 1) + 0.2);
+    /* h1: "Ba tuổi mà không nói được?!" */
+    S("#eyes-open", { opacity: 0 }, T.h1); S("#eyes-big", { opacity: 1 }, T.h1);
+    S("#m-smile", { opacity: 0 }, T.h1); S("#m-o", { opacity: 1 }, T.h1);
+    tl.to("#hero", { scale: 0.72, duration: 0.14, yoyo: true, repeat: 1 }, T.h1);
+    S("#sweat", { opacity: 1 }, T.h1 + 1.0);
+    S("#m-o", { opacity: 0 }, at("h1", 0.7)); S("#m-flat", { opacity: 1 }, at("h1", 0.7));
+    S("#eyes-big", { opacity: 0 }, at("h1", 0.7)); S("#eyes-open", { opacity: 1 }, at("h1", 0.7));
+
+    /* ---------- s2: quest, speech locked ---------- */
+    S("#sweat", { opacity: 0 }, T.s2);
+    panelIn("#pQ", T.s2);
+    tl.fromTo("#pQ1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T.s2 + 0.2);
+    tl.fromTo("#pQ2", { opacity: 0 }, { opacity: 1, duration: 0.2 }, at("s2", 0.55));
+    panelOut("#pQ", at("s2", 1) + 0.1);
+    /* h2: "Ê... a... a!" -- the mouth moves, only babble comes out */
+    S("#m-flat", { opacity: 0 }, T.h2); S("#m-sing", { opacity: 1 }, T.h2);
+    tl.fromTo("#ea", { opacity: 0 }, { opacity: 1, duration: 0.15 }, T.h2);
+    tl.to("#ea", { opacity: 0, duration: 0.2 }, T.h2 + 0.9);
+    tl.fromTo("#lockx", { opacity: 0 }, { opacity: 1, duration: 0.1, yoyo: true, repeat: 5 }, T.h2 + 0.2);
+    S("#lockx", { opacity: 0 }, T.h2 + 1.4);
+    S("#m-sing", { opacity: 0 }, T.h2 + 1.0); S("#m-sad", { opacity: 1 }, T.h2 + 1.0);
+
+    /* ---------- s3: envoy arrives ---------- */
+    tl.to("#envoy", { x: 0, duration: 1.4, ease: "power2.out" }, T.s3 + 0.2);
+    tl.to("#envoy", { rotation: 3, duration: 0.2, yoyo: true, repeat: 6, ease: "sine.inOut" }, T.s3 + 0.2);
+    S("#mo-w", { opacity: 0 }, T.s3 + 0.6); S("#mo-o", { opacity: 1 }, T.s3 + 0.6);
+    tl.to("#pup-l, #pup-r", { x: 8, duration: 0.2 }, T.s3 + 0.8);
+
+    /* ---------- g1: Gióng speaks ---------- */
+    tl.to("#flash", { opacity: 0.85, duration: 0.08 }, T.g1);
+    tl.to("#flash", { opacity: 0, duration: 0.5 }, T.g1 + 0.1);
+    S("#m-sad", { opacity: 0 }, T.g1); S("#m-sing", { opacity: 1 }, T.g1);
+    S("#eyes-open", { opacity: 0 }, T.g1); S("#eyes-big", { opacity: 1 }, T.g1);
+    S("#brows", { opacity: 1 }, T.g1);
+    tl.to("#hero", { scale: 1.0, y: 0, duration: 0.5, ease: "back.out(2.4)" }, T.g1);
+    tl.fromTo("#rays", { opacity: 0 }, { opacity: 1, duration: 0.1, yoyo: true, repeat: 17 }, T.g1 + 0.2);
+    S("#rays", { opacity: 0 }, at("g1", 0.95));
+    tl.to("#hero", { y: -10, duration: 0.3, yoyo: true, repeat: 20, ease: "sine.inOut" }, T.g1 + 0.6);
+    panelIn("#pI", T.g1 + 0.4);
+    tl.fromTo("#i1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, at("g1", 0.35));
+    tl.fromTo("#i2", { opacity: 0 }, { opacity: 1, duration: 0.2 }, at("g1", 0.55));
+    tl.fromTo("#i3", { opacity: 0 }, { opacity: 1, duration: 0.2 }, at("g1", 0.75));
+    S("#mo-o", { opacity: 0 }, T.g1 + 0.4); S("#mo-w", { opacity: 1 }, T.g1 + 0.4);
+    tl.to("#envoy", { rotation: -8, duration: 0.3, yoyo: true, repeat: 3 }, at("g1", 0.8));
+    panelOut("#pI", T.s4 - 0.1);
+    tl.to("#envoy", { x: 700, duration: 1.0, ease: "power2.in" }, T.s4 - 0.4);
+
+    /* ---------- s4: grows like blown up, village feeds him ---------- */
+    S("#m-sing", { opacity: 0 }, T.s4); S("#m-smile", { opacity: 1 }, T.s4);
+    S("#eyes-big", { opacity: 0 }, T.s4); S("#eyes-open", { opacity: 1 }, T.s4);
+    S("#brows", { opacity: 0 }, T.s4);
+    panelIn("#pK", T.s4);
+    tl.to("#k-fill", { attr: { width: 270 }, duration: 1.4, ease: "power2.out" }, T.s4 + 0.2);
+    tl.to("#k-fill", { attr: { width: 540 }, duration: 1.4, ease: "power2.out" }, T.s4 + 1.9);
+    tl.to("#k-fill", { attr: { width: 808 }, duration: 1.4, ease: "power2.in" }, T.s4 + 3.4);
+    S("#k1", { opacity: 0 }, T.s4 + 1.9); S("#k2", { opacity: 1 }, T.s4 + 1.9);
+    S("#k2", { opacity: 0 }, T.s4 + 3.4); S("#k3", { opacity: 1 }, T.s4 + 3.4);
+    tl.to("#hero", { scale: 1.25, x: 120, duration: 0.8, ease: "back.out(2)" }, T.s4 + 0.4);
+    tl.to("#hero", { scale: 1.5, x: 140, duration: 0.8, ease: "back.out(2)" }, T.s4 + 2.0);
+    tl.to("#hero", { scale: 1.7, x: 160, duration: 0.8, ease: "back.out(2)" }, T.s4 + 3.5);
+    [1.2, 2.2, 3.2, 4.0].forEach((d, i) => tl.to(`#bw${i + 1}`, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, T.s4 + d));
+    tl.to("#mother", { scale: 0.9, duration: 0.3 }, T.s4);
+    S("#mo-w", { opacity: 0 }, T.s4 + 1.0); S("#mo-s", { opacity: 1 }, T.s4 + 1.0);
+    panelOut("#pK", T.s5 - 0.1);
+    tl.to("#glow", { opacity: 0.12, duration: 1.0 }, T.s4 + 1.0);
+
+    /* ---------- s5: enemy arrives; he stretches into a warrior ---------- */
+    tl.to("#mother, #bowls", { opacity: 0, duration: 0.4 }, T.s5);
+    tl.to("#mat, #envoy", { opacity: 0, duration: 0.4 }, T.s5);
+    S("#soldiers", { opacity: 1 }, T.s5);
+    panelIn("#pS", T.s5);
+    [["#sol1", 0], ["#sol2", 0.15], ["#sol3", 0.3], ["#sol4", 0.45]].forEach(([s, d]) => tl.to(s, { x: 0, duration: 0.9, ease: "power2.out" }, T.s5 + 0.3 + d));
+    tl.to("#sol1, #sol2, #sol3, #sol4", { y: -8, duration: 0.15, yoyo: true, repeat: 7 }, T.s5 + 1.2);
+    const stretch = at("s5", 0.55);
+    tl.fromTo("#hero", { scaleY: 1.7 }, { scaleY: 1.55, duration: 0.3, ease: "power2.in" }, stretch - 0.3);
+    tl.to("#hero", { scale: 2.0, x: 180, y: -30, duration: 0.5, ease: "back.out(2.5)" }, stretch);
+    S("#hero-armor", { opacity: 1 }, stretch + 0.2);
+    S("#brows", { opacity: 1 }, stretch + 0.2);
+    tl.to("#flash", { opacity: 0.6, duration: 0.06 }, stretch + 0.15);
+    tl.to("#flash", { opacity: 0, duration: 0.4 }, stretch + 0.21);
+    tl.to("#horse", { y: 0, duration: 0.6, ease: "bounce.out" }, stretch + 0.2);
+    S("#rodA, #rodB", { opacity: 1 }, stretch + 0.9);
+    tl.to("#art", { x: 8, duration: 0.05, yoyo: true, repeat: 7 }, stretch + 0.6);
+
+    /* ---------- s6: fire, enemies scatter, rod breaks ---------- */
+    tl.fromTo("#fire", { opacity: 0 }, { opacity: 1, duration: 0.15, yoyo: true, repeat: 15 }, T.s6 + 0.3);
+    S("#fire", { opacity: 0 }, at("s6", 0.7));
+    tl.to("#s-fill", { attr: { width: 400 }, duration: 1.0 }, T.s6 + 0.6);
+    [["#sol1", 1.0], ["#sol2", 1.2], ["#sol3", 1.4], ["#sol4", 1.6]].forEach(([s, d], i) =>
+      tl.to(s, { x: -500 - i * 40, y: -300 - i * 60, rotation: -720, duration: 0.9, ease: "power2.in" }, T.s6 + d));
+    tl.to("#s-fill", { attr: { width: 0 }, duration: 0.9 }, T.s6 + 1.8);
+    const crack = at("s6", 0.78);
+    S("#bop", { scale: 0, opacity: 1, rotation: -15 }, crack);
+    tl.to("#bop", { scale: 1, rotation: 0, duration: 0.25, ease: "back.out(3)" }, crack);
+    tl.to("#bop", { opacity: 0, scale: 1.3, duration: 0.3 }, crack + 0.6);
+    tl.to("#rodA", { x: 130, y: -260, rotation: 70, opacity: 0, duration: 0.9, ease: "power1.out" }, crack);
+    tl.to("#rodB", { x: 20, y: 90, rotation: 20, duration: 0.5, ease: "bounce.out" }, crack);
+    tl.to("#art", { x: 10, duration: 0.04, yoyo: true, repeat: 9 }, crack);
+    panelOut("#pS", crack - 0.1);
+    panelIn("#pW", crack + 0.1);
+    tl.to("#pW", { opacity: 0.55, duration: 0.12, yoyo: true, repeat: 5 }, crack + 0.5);
+    S("#m-smile", { opacity: 0 }, crack); S("#m-o", { opacity: 1 }, crack);
+    S("#sweat", { opacity: 1 }, crack + 0.2);
+
+    /* ---------- h3: pulls up the bamboo ---------- */
+    panelOut("#pW", T.h3 - 0.05);
+    S("#sweat", { opacity: 0 }, T.h3); S("#m-o", { opacity: 0 }, T.h3); S("#m-sing", { opacity: 1 }, T.h3);
+    tl.to("#bamboo", { x: -45, y: -40, duration: 0.5, ease: "power2.out" }, T.h3 + 0.2);
+    tl.to("#bamboo", { rotation: -35, duration: 0.45, yoyo: true, repeat: 3, ease: "sine.inOut" }, T.h3 + 0.7);
+    tl.to("#rodB", { opacity: 0, duration: 0.2 }, T.h3);
+
+    /* ---------- s7: mission complete ---------- */
+    S("#m-sing", { opacity: 0 }, T.s7); S("#m-smile", { opacity: 1 }, T.s7);
+    S("#brows", { opacity: 0 }, T.s7);
+    panelIn("#pC", T.s7);
+    tl.to("#glow", { opacity: 0.28, duration: 0.8 }, T.s7);
+    tl.to("#hero", { scale: 2.05, duration: 0.2, yoyo: true, repeat: 1 }, T.s7);
+    panelOut("#pC", T.s8 - 0.05);
+
+    /* ---------- s8: armor off, flies to heaven ---------- */
+    tl.to("#mount", { y: 0, duration: 1.6, ease: "power2.out" }, T.s8);
+    S("#hero-armor", { opacity: 0 }, at("s8", 0.35));
+    tl.fromTo("#armor-ground", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(3)" }, at("s8", 0.35));
+    tl.to("#bamboo", { opacity: 0, duration: 0.3 }, at("s8", 0.2));
+    tl.to("#horse", { x: 300, duration: 0.6, ease: "power2.inOut" }, at("s8", 0.45));
+    tl.to("#horse", { y: -1500, duration: 1.8, ease: "power2.in" }, at("s8", 0.6));
+    tl.to("#hero", { scale: 1.0, x: 300, y: -1560, duration: 1.8, ease: "power2.in" }, at("s8", 0.6));
+    tl.to("#glow", { opacity: 0.4, duration: 1.4 }, at("s8", 0.5));
+    /* h4: he is just himself again */
+    S("#hero", { opacity: 0 }, at("s8", 1.02));
+    S("#hero", { x: -140, y: 150, scale: 0.75, rotation: 0 }, at("s8", 1.02));
+    S("#hero-body", { fill: "#ffe9c2" }, T.h4 - 0.05);
+    S("#hero", { opacity: 1 }, T.h4);
+    S("#m-smile", { opacity: 0 }, T.h4); S("#m-sad", { opacity: 1 }, T.h4);
+    tl.to("#pup-l, #pup-r", { y: -10, x: 0, duration: 0.3 }, T.h4 + 0.1);
+    tl.to("#glow", { opacity: 0.18, duration: 1.0 }, T.h4);
+    tl.to("#horse", { opacity: 0, duration: 0.1 }, T.h4);
+
+    /* ---------- s9: lesson ---------- */
+    panelIn("#pL", T.s9);
+    tl.fromTo("#pL1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, at("s9", 0.25));
+    tl.fromTo("#pL2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, at("s9", 0.5));
+    tl.fromTo("#pL3", { opacity: 0 }, { opacity: 1, duration: 0.25 }, at("s9", 0.75));
+    panelOut("#pL", T.s10 - 0.1);
+
+    /* ---------- s10 / s11: next quest ---------- */
+    panelIn("#pN", T.s10);
+    tl.to("#n-fill", { attr: { width: 808 }, duration: 2.0, ease: "power1.inOut" }, T.s10 + 0.2);
+    panelOut("#pN", T.s10 + 2.5);
+    tl.to("#glow", { opacity: 0, duration: 0.5 }, T.s10);
+    tl.to("#dusk", { opacity: 0.5, duration: 0.8 }, T.s10);
+    tl.to("#stars", { opacity: 1, duration: 0.8 }, T.s10 + 0.2);
+    S("#eyes-open", { opacity: 0 }, T.s10 + 0.4); S("#eyes-closed", { opacity: 1 }, T.s10 + 0.4);
+    S("#m-sad", { opacity: 0 }, T.s10 + 0.4); S("#m-flat", { opacity: 1 }, T.s10 + 0.4);
+    tl.to("#hero", { x: -150, y: 170, scale: 0.7, rotation: -8, duration: 0.6 }, T.s10 + 0.2);
+    S("#zzz", { opacity: 1 }, T.s10 + 0.8);
+    tl.to("#zzz text", { y: -30, opacity: 0.2, duration: 0.5, stagger: 0.1, yoyo: true, repeat: 3, ease: "sine.inOut" }, T.s10 + 0.8);
+    tl.to("#dream", { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, T.s10 + 1.7);
+    tl.to("#ts", { scale: 1.0, duration: 1.0, ease: "power2.out" }, T.s10 + 1.9);
+    S("#zzz", { opacity: 0 }, T.s11 - 0.1);
+    S("#eyes-closed", { opacity: 0 }, T.s11 - 0.1); S("#eyes-big", { opacity: 1 }, T.s11 - 0.1);
+    S("#m-flat", { opacity: 0 }, T.s11 - 0.1); S("#m-o", { opacity: 1 }, T.s11 - 0.1);
+    tl.to("#hero", { rotation: 0, y: 120, scale: 0.78, duration: 0.25, ease: "back.out(3)" }, T.s11 - 0.1);
+    tl.to("#follow", { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }, T.s11 + 0.05);
+    tl.to("#follow", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 6, ease: "sine.inOut" }, T.s11 + 0.6);
+
+    window.__timelines["story"] = tl;
+  </script>
+</template>

@@ -1,0 +1,1693 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Audible clips overlap on Studio track 5: assets/audio/sfx-boing.mp3 at 1.05-1.5s and assets/audio/sfx-pop.mp3 at 1.25-1.39s. Both play at once whatever their track (the render mixes every audible clip; data-track-index only picks the Studio lane), and Studio draws them over each other in that lane.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "If both should sound (a whoosh into a hit), give one its own data-track-index; the mix does not change. If one is a leftover duplicate, remove it or move it so the windows do not overlap."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 27 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/danghong/Library/Application Support/Claude/scratch-workspaces/1f4f20c2-261f-47e3-9ba6-b296475b6f93/00deaa34-209e-4708-a0e3-0764d8c746c2/scratch-2026-11-19-f6a2b0/de-men/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 382 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/danghong/Library/Application Support/Claude/scratch-workspaces/1f4f20c2-261f-47e3-9ba6-b296475b6f93/00deaa34-209e-4708-a0e3-0764d8c746c2/scratch-2026-11-19-f6a2b0/de-men/compositions/story.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 17,
+    "infoCount": 14,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 2.1,
+        "selector": "#title > text:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 31.53,
+          "top": 223.29,
+          "right": 743.39,
+          "bottom": 333.29,
+          "width": 711.86,
+          "height": 110
+        },
+        "containerSelector": "#title > text:nth-of-type(3)",
+        "text": "Tỉnh dậy, tôi thành",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 31.53,
+          "y": 223.29,
+          "width": 711.86,
+          "height": 110
+        },
+        "firstSeen": 0.211,
+        "lastSeen": 2.956,
+        "occurrences": 15,
+        "heldMs": 2745,
+        "times": [
+          0.211,
+          0.422,
+          0.634,
+          0.845,
+          1.056,
+          1.267,
+          1.478,
+          1.689,
+          1.901,
+          2.1,
+          2.112,
+          2.323,
+          2.534,
+          2.745,
+          2.956
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 2.1,
+        "selector": "#title > text:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 182.45,
+          "top": 294.29,
+          "right": 592.47,
+          "bottom": 452.29,
+          "width": 410.02,
+          "height": 158
+        },
+        "containerSelector": "#qbubble > text:nth-of-type(1)",
+        "text": "Dế Mèn",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 182.45,
+          "y": 294.29,
+          "width": 410.02,
+          "height": 158
+        },
+        "firstSeen": 1.478,
+        "lastSeen": 2.534,
+        "occurrences": 7,
+        "heldMs": 1055.9999999999998,
+        "times": [
+          1.478,
+          1.689,
+          1.901,
+          2.1,
+          2.112,
+          2.323,
+          2.534
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 2.1,
+        "selector": "#art",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -270,
+          "top": -776.67,
+          "right": 1580,
+          "bottom": 1920,
+          "width": 1850,
+          "height": 2696.67
+        },
+        "containerSelector": "#story-svg",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 270,
+          "right": 500,
+          "top": 776.67
+        },
+        "dataAttributes": {
+          "data-hf-svg-reference-aliases": "[{\"name\":\"filter\",\"localName\":\"filter\",\"namespaceURI\":null,\"before\":\"url(#w0)\",\"after\":\"url(#w0)\"}]"
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -270,
+          "y": -776.67,
+          "width": 1850,
+          "height": 2696.67
+        },
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "selector": "#title > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 335.45,
+          "y": 162.29,
+          "width": 104.02,
+          "height": 49
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 335.45,
+          "top": 162.29,
+          "right": 439.47,
+          "bottom": 211.29,
+          "width": 104.02,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TẬP 1",
+        "message": "<text> \"TẬP 1\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 2.1,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.1
+        ]
+      },
+      {
+        "selector": "#title > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 31.53,
+          "y": 223.29,
+          "width": 711.86,
+          "height": 110
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 31.53,
+          "top": 223.29,
+          "right": 743.39,
+          "bottom": 333.29,
+          "width": 711.86,
+          "height": 110
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tỉnh dậy, tôi thành",
+        "message": "<text> \"Tỉnh dậy, tôi thành\" is outside the safe area: TikTok (left and top edges), Instagram Reels (left and top edges), YouTube Shorts (left and top edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 2.1,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.1
+        ]
+      },
+      {
+        "selector": "#board > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 416.58,
+          "y": -369.66,
+          "width": 255.73,
+          "height": 67.18
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 416.58,
+          "top": -369.66,
+          "right": 672.31,
+          "bottom": -302.48,
+          "width": 255.73,
+          "height": 67.18
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NHIỆM VỤ",
+        "message": "<text> \"NHIỆM VỤ\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "selector": "#board > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 400.17,
+          "y": -317.74,
+          "width": 296.15,
+          "height": 108.14
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 400.17,
+          "top": -317.74,
+          "right": 696.32,
+          "bottom": -209.6,
+          "width": 296.15,
+          "height": 108.14
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Sống sót",
+        "message": "<text> \"Sống sót\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "selector": "#board > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 331.25,
+          "y": -229.73,
+          "width": 443.2,
+          "height": 107.88
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 331.25,
+          "top": -229.73,
+          "right": 774.45,
+          "bottom": -121.85,
+          "width": 443.2,
+          "height": 107.88
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "đến hết truyện",
+        "message": "<text> \"đến hết truyện\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "selector": "#qbubble > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 336.22,
+          "y": 265.99,
+          "width": 66.47,
+          "height": 116.87
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 336.22,
+          "top": 265.99,
+          "right": 402.69,
+          "bottom": 382.86,
+          "width": 66.47,
+          "height": 116.87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "?!",
+        "message": "<text> \"?!\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 2.1,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.1
+        ]
+      },
+      {
+        "selector": "#lesson > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 310.25,
+          "y": -375,
+          "width": 459.5,
+          "height": 51
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 310.25,
+          "top": -375,
+          "right": 769.75,
+          "bottom": -324,
+          "width": 459.5,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Bài học đường đời đầu tiên",
+        "message": "<text> \"Bài học đường đời đầu tiên\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "37.8"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 136.77,
+          "y": 1180.69,
+          "width": 806.46,
+          "height": 98
+        },
+        "time": 2.1,
+        "rect": {
+          "left": 136.77,
+          "top": 1180.69,
+          "right": 943.23,
+          "bottom": 1278.69,
+          "width": 806.46,
+          "height": 98
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Khoan... tôi là con dế?!",
+        "message": "<div> \"Khoan... tôi là con dế?!\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          27.3,
+          35.7
+        ]
+      },
+      {
+        "selector": "#chip > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 343.57,
+          "y": 206,
+          "width": 392.86,
+          "height": 41
+        },
+        "time": 6.3,
+        "rect": {
+          "left": 343.57,
+          "top": 206,
+          "right": 736.43,
+          "bottom": 247,
+          "width": 392.86,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tỉnh dậy, tôi thành Dế Mèn",
+        "message": "<text> \"Tỉnh dậy, tôi thành Dế Mèn\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.3,
+        "lastSeen": 18.9,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          6.3,
+          10.5,
+          14.7,
+          18.9
+        ]
+      },
+      {
+        "selector": "#thought > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -677.1,
+          "y": -96.2,
+          "width": 66.76,
+          "height": 76.36
+        },
+        "time": 14.7,
+        "rect": {
+          "left": -677.1,
+          "top": -96.2,
+          "right": -610.34,
+          "bottom": -19.84,
+          "width": 66.76,
+          "height": 76.36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ối!",
+        "message": "<text> \"ối!\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.7,
+        "lastSeen": 14.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.7
+        ]
+      },
+      {
+        "selector": "#l1 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -192.33,
+          "y": -715,
+          "width": 438,
+          "height": 125
+        },
+        "time": 35.7,
+        "rect": {
+          "left": -192.33,
+          "top": -715,
+          "right": 245.67,
+          "bottom": -590,
+          "width": 438,
+          "height": 125
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Kiêu căng",
+        "message": "<text> \"Kiêu căng\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "selector": "#l2 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 307.09,
+          "y": -229,
+          "width": 465.82,
+          "height": 88
+        },
+        "time": 35.7,
+        "rect": {
+          "left": 307.09,
+          "top": -229,
+          "right": 772.91,
+          "bottom": -141,
+          "width": 465.82,
+          "height": 88
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "hại chính mình,",
+        "message": "<text> \"hại chính mình,\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "selector": "#l3 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 267.95,
+          "y": -151,
+          "width": 544.1,
+          "height": 77
+        },
+        "time": 35.7,
+        "rect": {
+          "left": 267.95,
+          "top": -151,
+          "right": 812.05,
+          "bottom": -74,
+          "width": 544.1,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "và hại cả người khác",
+        "message": "<text> \"và hại cả người khác\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "selector": "#dream > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -845.43,
+          "y": -1592,
+          "width": 90.86,
+          "height": 259
+        },
+        "time": 35.7,
+        "rect": {
+          "left": -845.43,
+          "top": -1592,
+          "right": -754.57,
+          "bottom": -1333,
+          "width": 90.86,
+          "height": 259
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "?",
+        "message": "<text> \"?\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "selector": "#dream > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -1083.17,
+          "y": -1243,
+          "width": 366.34,
+          "height": 78
+        },
+        "time": 35.7,
+        "rect": {
+          "left": -1083.17,
+          "top": -1243,
+          "right": -716.83,
+          "bottom": -1165,
+          "width": 366.34,
+          "height": 78
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Thánh Gióng?",
+        "message": "<text> \"Thánh Gióng?\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "selector": "#follow > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -145.82,
+          "y": 857.73,
+          "width": 274.59,
+          "height": 89.94
+        },
+        "time": 35.7,
+        "rect": {
+          "left": -145.82,
+          "top": 857.73,
+          "right": 128.77,
+          "bottom": 947.67,
+          "width": 274.59,
+          "height": 89.94
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "+ Follow",
+        "message": "<text> \"+ Follow\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.1,
+        "selector": "#board > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 416.58,
+          "top": -369.66,
+          "right": 672.31,
+          "bottom": -302.48,
+          "width": 255.73,
+          "height": 67.18
+        },
+        "containerSelector": "#root",
+        "text": "NHIỆM VỤ",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 369.66
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 416.58,
+          "y": -369.66,
+          "width": 255.73,
+          "height": 67.18
+        },
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.1,
+        "selector": "#board > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 400.17,
+          "top": -317.74,
+          "right": 696.32,
+          "bottom": -209.6,
+          "width": 296.15,
+          "height": 108.14
+        },
+        "containerSelector": "#root",
+        "text": "Sống sót",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 317.74
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 400.17,
+          "y": -317.74,
+          "width": 296.15,
+          "height": 108.14
+        },
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.1,
+        "selector": "#board > text:nth-of-type(3)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 331.25,
+          "top": -229.73,
+          "right": 774.45,
+          "bottom": -121.85,
+          "width": 443.2,
+          "height": 107.88
+        },
+        "containerSelector": "#root",
+        "text": "đến hết truyện",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 229.73
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 331.25,
+          "y": -229.73,
+          "width": 443.2,
+          "height": 107.88
+        },
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          27.3,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.1,
+        "selector": "#lesson > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 310.25,
+          "top": -375,
+          "right": 769.75,
+          "bottom": -324,
+          "width": 459.5,
+          "height": 51
+        },
+        "containerSelector": "#root",
+        "text": "Bài học đường đời đầu tiên",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 375
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 310.25,
+          "y": -375,
+          "width": 459.5,
+          "height": 51
+        },
+        "firstSeen": 2.1,
+        "lastSeen": 35.7,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          2.1,
+          6.3,
+          10.5,
+          14.7,
+          18.9,
+          23.1,
+          31.5,
+          35.7
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 2.956,
+        "selector": "#title > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 406.47,
+          "top": 142.97,
+          "right": 474.37,
+          "bottom": 174.96,
+          "width": 67.9,
+          "height": 31.99
+        },
+        "containerSelector": "#board > text:nth-of-type(3)",
+        "text": "TẬP 1",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 406.47,
+          "y": 142.97,
+          "width": 67.9,
+          "height": 31.99
+        },
+        "firstSeen": 2.956,
+        "lastSeen": 2.956,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.956
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 12.459,
+        "selector": "#cough1 > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 916.48,
+          "top": 477.5,
+          "right": 1023.52,
+          "bottom": 548.5,
+          "width": 107.04,
+          "height": 71
+        },
+        "containerSelector": "#cough2 > text:nth-of-type(1)",
+        "text": "khụ!",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 916.48,
+          "y": 477.5,
+          "width": 107.04,
+          "height": 71
+        },
+        "firstSeen": 12.459,
+        "lastSeen": 12.459,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.459
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 14.7,
+        "selector": "#thought > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -677.1,
+          "top": -96.2,
+          "right": -610.34,
+          "bottom": -19.84,
+          "width": 66.76,
+          "height": 76.36
+        },
+        "containerSelector": "#root",
+        "text": "ối!",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 677.1,
+          "top": 96.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -677.1,
+          "y": -96.2,
+          "width": 66.76,
+          "height": 76.36
+        },
+        "firstSeen": 14.7,
+        "lastSeen": 14.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#l1 > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -192.33,
+          "top": -715,
+          "right": 245.67,
+          "bottom": -590,
+          "width": 438,
+          "height": 125
+        },
+        "containerSelector": "#root",
+        "text": "Kiêu căng",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 192.33,
+          "top": 715
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -192.33,
+          "y": -715,
+          "width": 438,
+          "height": 125
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#l2 > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 307.09,
+          "top": -229,
+          "right": 772.91,
+          "bottom": -141,
+          "width": 465.82,
+          "height": 88
+        },
+        "containerSelector": "#root",
+        "text": "hại chính mình,",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 229
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 307.09,
+          "y": -229,
+          "width": 465.82,
+          "height": 88
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#l3 > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 267.95,
+          "top": -151,
+          "right": 812.05,
+          "bottom": -74,
+          "width": 544.1,
+          "height": 77
+        },
+        "containerSelector": "#root",
+        "text": "và hại cả người khác",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 151
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 267.95,
+          "y": -151,
+          "width": 544.1,
+          "height": 77
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#dream > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -845.43,
+          "top": -1592,
+          "right": -754.57,
+          "bottom": -1333,
+          "width": 90.86,
+          "height": 259
+        },
+        "containerSelector": "#root",
+        "text": "?",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 845.43,
+          "top": 1592
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -845.43,
+          "y": -1592,
+          "width": 90.86,
+          "height": 259
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#dream > text:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1083.17,
+          "top": -1243,
+          "right": -716.83,
+          "bottom": -1165,
+          "width": 366.34,
+          "height": 78
+        },
+        "containerSelector": "#root",
+        "text": "Thánh Gióng?",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1083.17,
+          "top": 1243
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -1083.17,
+          "y": -1243,
+          "width": 366.34,
+          "height": 78
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#follow > text:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": -145.82,
+          "top": 877.44,
+          "right": 128.77,
+          "bottom": 924.9,
+          "width": 274.59,
+          "height": 47.46
+        },
+        "containerSelector": "#story-svg",
+        "text": "+ Follow",
+        "fixHint": "Text is 275px x 47px inside 1080px x 1920px and overflows by up to 146px; widen the container to at least ~1226px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 145.82
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -145.82,
+          "y": 877.44,
+          "width": 274.59,
+          "height": 47.46
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 35.7,
+        "selector": "#follow > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -145.82,
+          "top": 857.73,
+          "right": 128.77,
+          "bottom": 947.67,
+          "width": 274.59,
+          "height": 89.94
+        },
+        "containerSelector": "#root",
+        "text": "+ Follow",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 145.82
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": -145.82,
+          "y": 857.73,
+          "width": 274.59,
+          "height": 89.94
+        },
+        "firstSeen": 35.7,
+        "lastSeen": 35.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.7
+        ]
+      }
+    ],
+    "duration": 37.8,
+    "samples": [
+      2.1,
+      6.3,
+      10.5,
+      14.7,
+      18.9,
+      23.1,
+      27.3,
+      31.5,
+      35.7
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 33,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.39:1; WCAG AA requires 3:1.",
+        "text": "dế?!",
+        "fg": "rgb(255,216,77)",
+        "bg": "rgb(165,197,133)",
+        "ratio": 1.39,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(118,100,36)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > span > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 798.875,
+          "y": 1180.6875,
+          "width": 144.359375,
+          "height": 98
+        },
+        "time": 2.1,
+        "times": [
+          2.1
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.39:1; WCAG AA requires 3:1.",
+        "text": "Dế",
+        "fg": "rgb(255,216,77)",
+        "bg": "rgb(165,197,133)",
+        "ratio": 1.39,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(118,100,36)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(7) > span > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 477.34375,
+          "y": 1180.6875,
+          "width": 98.046875,
+          "height": 98
+        },
+        "time": 10.5,
+        "times": [
+          10.5
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.39:1; WCAG AA requires 3:1.",
+        "text": "Choắt,",
+        "fg": "rgb(255,216,77)",
+        "bg": "rgb(165,197,133)",
+        "ratio": 1.39,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(118,100,36)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(7) > span > b:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 596.734375,
+          "y": 1180.6875,
+          "width": 233.5,
+          "height": 98
+        },
+        "time": 10.5,
+        "times": [
+          10.5
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.75:1; WCAG AA requires 3:1.",
+        "text": "z",
+        "fg": "rgb(91,58,36)",
+        "bg": "rgb(135,131,148)",
+        "ratio": 2.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,53,33)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > svg > g:nth-of-type(1) > g:nth-of-type(10) > g > g:nth-of-type(9) > text:nth-of-type(1)",
+        "dataAttributes": {
+          "data-svg-origin": "130 -173"
+        },
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 637.98388671875,
+          "y": 702.6578369140625,
+          "width": 37.25714111328125,
+          "height": 74.3170166015625
+        },
+        "time": 35.7,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.75:1; WCAG AA requires 3:1.",
+        "text": "Z",
+        "fg": "rgb(91,58,36)",
+        "bg": "rgb(135,131,148)",
+        "ratio": 2.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,53,33)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > svg > g:nth-of-type(1) > g:nth-of-type(10) > g > g:nth-of-type(9) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 665.9153442382812,
+          "y": 627.729736328125,
+          "width": 58.00390625,
+          "height": 98.967529296875
+        },
+        "time": 35.7,
+        "times": [
+          35.7
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.75:1; WCAG AA requires 3:1.",
+        "text": "Z",
+        "fg": "rgb(91,58,36)",
+        "bg": "rgb(135,131,148)",
+        "ratio": 2.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,53,33)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > svg > g:nth-of-type(1) > g:nth-of-type(10) > g > g:nth-of-type(9) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 701.6111450195312,
+          "y": 540.28125,
+          "width": 73.2352294921875,
+          "height": 124.5537109375
+        },
+        "time": 35.7,
+        "times": [
+          35.7
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.1,
+      10.5,
+      18.9,
+      27.3,
+      35.7
+    ],
+    "checked": 20,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"BỐP!\" (1 word) is on screen 0.14 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "BỐP!",
+        "selector": "#bop > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 503.25,
+          "y": 342.64,
+          "width": 200.73000000000002,
+          "height": 129.18
+        },
+        "time": 21.964,
+        "words": 1,
+        "seconds": 0.141,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 21.707,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.832,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.956,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.081,
+            "opacity": 0.6,
+            "heightPx": 129
+          },
+          {
+            "time": 22.206,
+            "opacity": 0.11,
+            "heightPx": 146
+          },
+          {
+            "time": 22.331,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.455,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 303
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

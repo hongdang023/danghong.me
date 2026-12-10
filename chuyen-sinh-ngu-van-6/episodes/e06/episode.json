@@ -1,0 +1,438 @@
+{
+ "id": "e06",
+ "n": 6,
+ "slug": "nguoi-qua-duong",
+ "chip": "Tập 6 · Người qua đường",
+ "title": "Tỉnh dậy, tôi thành người qua đường: bạn có dừng lại?",
+ "description": "Hoạt hình ngắn về truyện \"Cô bé bán diêm\" (Ngữ văn 6, An-đéc-xen), nhìn từ người qua đường. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#cobebandiem",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Cái chết của em tố cáo sự thờ ơ, vô cảm của người xung quanh. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "winter",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "id": "hero",
+   "type": "walker",
+   "x": 300,
+   "y": 760,
+   "scale": 0.8,
+   "show": false
+  },
+  {
+   "id": "girl",
+   "type": "girl",
+   "x": 820,
+   "y": 860,
+   "scale": 0.8
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "TÌNH THƯƠNG",
+  "color": "#7fb8ff"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "NGƯỜI QUA ĐƯỜNG",
+     "s": 76,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Sáng mùng một, có đứa trẻ bên góc tường",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Dừng lại",
+     "s": 84,
+     "dy": 150
+    },
+    {
+     "t": "Chỉ cần một cái nhìn",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "fail",
+   "kind": "alert",
+   "header": "NHIỆM VỤ THẤT BẠI",
+   "h": 280,
+   "lines": [
+    {
+     "t": "Sự thờ ơ đã im lặng",
+     "s": 46,
+     "dy": 135
+    },
+    {
+     "t": "giết một em bé",
+     "s": 84,
+     "dy": 235,
+     "c": "#ffd84d"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Vô cảm",
+     "s": 96,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "của mọi người",
+     "s": 58,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "với trẻ em nghèo.",
+     "s": 58,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Cái kết của em",
+   "tố cáo điều gì?"
+  ],
+  "opts": [
+   "Mùa đông quá lạnh",
+   "Sự thờ ơ, vô cảm",
+   "Em không biết bán hàng"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 3"
+ },
+ "lines": [
+  {
+   "id": "f1",
+   "who": "SYS",
+   "text": "Cảnh báo! Bạn là người qua đường. Sáng mùng một, một đứa trẻ nằm bên góc tường.",
+   "gap": 0.35
+  },
+  {
+   "id": "f2",
+   "who": "SYS",
+   "text": "Nhiệm vụ: dừng lại.",
+   "gap": 0.4
+  },
+  {
+   "id": "f3",
+   "who": "WALKER",
+   "text": "Lạnh thế này, đi nhanh thôi. Kệ nó.",
+   "tag": "cold, hurried",
+   "gap": 0.3
+  },
+  {
+   "id": "f4",
+   "who": "WALKER",
+   "text": "Chắc nó muốn sưởi cho ấm. Thôi, đi tiếp.",
+   "tag": "indifferent",
+   "gap": 3.6
+  },
+  {
+   "id": "f5",
+   "who": "SYS",
+   "text": "Không ai biết đêm qua em đã thấy gì.",
+   "gap": 0.8
+  },
+  {
+   "id": "f6",
+   "who": "SYS",
+   "text": "Nhiệm vụ thất bại. Sự thờ ơ đã im lặng giết một em bé.",
+   "gap": 0.45
+  },
+  {
+   "id": "f7",
+   "who": "SYS",
+   "text": "Bài học: sự vô cảm của mọi người với trẻ em nghèo.",
+   "gap": 0.5
+  },
+  {
+   "id": "f8",
+   "who": "SYS",
+   "text": "Câu hỏi nhanh: cái kết của em tố cáo điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "f9",
+   "who": "SYS",
+   "text": "A: Mùa đông quá lạnh.",
+   "gap": 0.2
+  },
+  {
+   "id": "f10",
+   "who": "SYS",
+   "text": "B: Sự thờ ơ, vô cảm.",
+   "gap": 0.2
+  },
+  {
+   "id": "f11",
+   "who": "SYS",
+   "text": "C: Em không biết bán hàng.",
+   "gap": 0.45
+  },
+  {
+   "id": "f12",
+   "who": "SYS",
+   "text": "Đáp án ở bình luận ghim. Hết Màn 2, hẹn gặp ở Màn 3."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "global": [
+   "sad orchestral",
+   "winter night",
+   "children's literary cartoon",
+   "cinematic",
+   "instrumental"
+  ],
+  "neg": [
+   "vocals",
+   "electronic dance",
+   "rock",
+   "pop"
+  ],
+  "sections": [
+   {
+    "name": "system boot",
+    "to": "f2@1.0",
+    "styles": [
+     "cold piano",
+     "soft digital pulses",
+     "low drone",
+     "empty winter morning"
+    ],
+    "neg": [
+     "loud drums"
+    ]
+   },
+   {
+    "name": "cold indifference",
+    "to": "f4",
+    "styles": [
+     "slow cold piano",
+     "distant lonely cello",
+     "indifferent steady steps"
+    ],
+    "neg": [
+     "drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "they walk past",
+    "to": "f5",
+    "styles": [
+     "a sparse low heartbeat pulse",
+     "hollow strings",
+     "guilt and emptiness",
+     "long silence"
+    ],
+    "neg": [
+     "cheerful",
+     "brass"
+    ]
+   },
+   {
+    "name": "what she saw",
+    "to": "f7",
+    "styles": [
+     "quiet solo cello",
+     "sad piano",
+     "grief and accusation"
+    ],
+    "neg": [
+     "drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "lesson",
+    "to": "f8",
+    "styles": [
+     "soft solo piano",
+     "bittersweet"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "quiz reflection",
+    "to": "f12",
+    "styles": [
+     "gentle celesta",
+     "curious and quiet",
+     "hopeful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [
+     "warm soft resolve",
+     "gentle anticipation for the next chapter"
+    ],
+    "neg": [
+     "drums"
+    ]
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "f1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "f2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "f1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "wind_cold",
+   "f2",
+   0.3,
+   0.4
+  ],
+  [
+   "thud",
+   "f3",
+   1.4,
+   0.3
+  ],
+  [
+   "heartbeat",
+   "f4",
+   1.0,
+   0.5
+  ],
+  [
+   "thud",
+   "f4",
+   1.6,
+   0.3
+  ],
+  [
+   "heartbeat",
+   "f4",
+   2.2,
+   0.55
+  ],
+  [
+   "thud",
+   "f4",
+   2.7,
+   0.3
+  ],
+  [
+   "heartbeat",
+   "f4",
+   3.2,
+   0.6
+  ],
+  [
+   "wind_cold",
+   "f4",
+   3.4,
+   0.5
+  ],
+  [
+   "fail_sting",
+   "f6",
+   -0.1,
+   0.55
+  ],
+  [
+   "ui_panel",
+   "f7",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "f8",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "f12@1.0",
+   -0.9,
+   0.7
+  ]
+ ],
+ "thumb_at": "f3@0.6",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ }
+}

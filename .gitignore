@@ -51,3 +51,9 @@ media/dist/
 media/.dev.vars
 media/.wrangler/
 media/dist/
+
+# Media nặng của chuyen-sinh-ngu-van-6 (không đưa lên git)
+chuyen-sinh-ngu-van-6/**/*.mp4
+chuyen-sinh-ngu-van-6/**/*.mp3
+chuyen-sinh-ngu-van-6/**/*.wav
+chuyen-sinh-ngu-van-6/out/

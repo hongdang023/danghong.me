@@ -1,0 +1,381 @@
+{
+ "id": "e11",
+ "n": 11,
+ "slug": "ngua-sat",
+ "chip": "Tập 11 · Ngựa sắt",
+ "title": "Tỉnh dậy, tôi thành ngựa sắt: roi gãy rồi, Gióng làm gì?",
+ "description": "Hoạt hình ngắn về truyền thuyết \"Thánh Gióng\" (Ngữ văn 6), nhìn từ ngựa sắt. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#ThánhGióng",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Khi roi sắt gãy, Gióng nhổ tre đánh giặc: sức mạnh đến từ cả đất nước và nhân dân. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "ngua",
+   "x": 420,
+   "y": 830,
+   "scale": 0.9,
+   "id": "hero",
+   "show": false
+  },
+  {
+   "id": "gio",
+   "type": "giong",
+   "x": 900,
+   "y": 820,
+   "scale": 1.0
+  },
+  {
+   "id": "giac1",
+   "type": "giac",
+   "x": -300,
+   "y": 900,
+   "scale": 0.45,
+   "enter": [
+    "s3",
+    150,
+    900
+   ]
+  },
+  {
+   "id": "giac2",
+   "type": "giac",
+   "x": -500,
+   "y": 930,
+   "scale": 0.45,
+   "enter": [
+    "s3",
+    300,
+    930
+   ]
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "SỨC MẠNH",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "NGỰA SẮT",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Bạn mang người anh hùng ra trận",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Chở Gióng ra trận",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Giặc Ân đã tới sát",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Sức mạnh",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "đến từ cả đất nước",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "và nhân dân.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Khi roi sắt gãy, Gióng nhổ tre,",
+   "điều đó cho thấy gì?"
+  ],
+  "opts": [
+   "Gióng không có kiếm",
+   "Sức mạnh đến từ cả đất nước",
+   "Tre rất cứng"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 5"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là ngựa sắt của Gióng. Bạn mang người anh hùng ra trận.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: chở Gióng ra trận.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là ngựa sắt, vừa rèn xong trong lò lửa. Ta sẽ chở người anh hùng ra trận!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Gióng vươn vai thành tráng sĩ, nhảy lên lưng ngựa.",
+   "gap": 0.4
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Phi nào! Ta phun lửa, xông thẳng vào giặc Ân!"
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Ngựa sắt phun lửa, giặc Ân tan tác.",
+   "gap": 1.8
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Roi sắt gãy! Gióng nhổ tre bên đường, quật vào giặc.",
+   "gap": 1.6
+  },
+  {
+   "id": "s6",
+   "who": "ONG",
+   "text": "Tre làng cũng thành vũ khí! Sức mạnh đến từ cả đất nước!"
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: sức mạnh chiến thắng giặc đến từ cả đất nước và nhân dân.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: khi roi sắt gãy, Gióng nhổ tre đánh giặc, điều đó cho thấy gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Gióng không có kiếm.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Sức mạnh đến từ cả đất nước và nhân dân.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Tre rất cứng.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Hết Màn 4, hẹn gặp ở Màn 5."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s4",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s6",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/plain.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/theme.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s5",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s5",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true,
+ "props_svg": "<g id=\"tre\" opacity=\"0\"><g class=\"ln\" style=\"stroke:#6f9a52\" stroke-width=\"22\"><path d=\"M840 1000 V520\"/><path d=\"M890 1000 V430\"/><path d=\"M940 1000 V560\"/></g></g>"
+}

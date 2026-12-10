@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "historyId": "04b3f726-49e6-4c4b-b4ec-7f473a4419b5",
+  "currentRevision": "f541cd31-82a1-44df-8e5b-374a8179f971",
+  "pendingChanges": false,
+  "files": {
+    "assets/audio/music.mp3": {
+      "hash": "39cc68816f32c74e2700f86ee79c6be9a60902ab6c93146d6c270b82369b2a9a",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/39/39cc68816f32c74e2700f86ee79c6be9a60902ab6c93146d6c270b82369b2a9a"
+    },
+    "assets/audio/sfx-boing.mp3": {
+      "hash": "28ba938356a06fc64b04c268592f332fcacfe31b331583e4013eeeed2f1d9987",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/28/28ba938356a06fc64b04c268592f332fcacfe31b331583e4013eeeed2f1d9987"
+    },
+    "assets/audio/sfx-bonk.mp3": {
+      "hash": "44123b08fe8ee9d0b6db68b61cdc1b147b607326fe6b74c9efc6bb280188254f",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/44/44123b08fe8ee9d0b6db68b61cdc1b147b607326fe6b74c9efc6bb280188254f"
+    },
+    "assets/audio/sfx-cough.mp3": {
+      "hash": "da1045717d3f5abab685f0d81e96db636fe4c955d439aec8bc69ecdb3f51e0e2",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/da/da1045717d3f5abab685f0d81e96db636fe4c955d439aec8bc69ecdb3f51e0e2"
+    },
+    "assets/audio/sfx-poof.mp3": {
+      "hash": "48dc3c97cf0791b87fb0f6997e77a215525791067b4b148b7ba1747596c21e54",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/48/48dc3c97cf0791b87fb0f6997e77a215525791067b4b148b7ba1747596c21e54"
+    },
+    "assets/audio/sfx-pop.mp3": {
+      "hash": "3df2d8ad17325700f64b5714837e36726d57dfd448df85a8e4ebc4e02fefebb7",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/3d/3df2d8ad17325700f64b5714837e36726d57dfd448df85a8e4ebc4e02fefebb7"
+    },
+    "assets/audio/sfx-stamp.mp3": {
+      "hash": "d6b396f5748b791eb9c93df80b4c0a76f89d09d0622818b758ddfc8fdf2f5313",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/d6/d6b396f5748b791eb9c93df80b4c0a76f89d09d0622818b758ddfc8fdf2f5313"
+    },
+    "assets/audio/sfx-twinkle.mp3": {
+      "hash": "bfd307cbebcb8172e99b96fc66902896efe82e29f8aca79e6b254420cb2b0591",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/bf/bfd307cbebcb8172e99b96fc66902896efe82e29f8aca79e6b254420cb2b0591"
+    },
+    "assets/audio/sfx-whoosh.mp3": {
+      "hash": "872debcb3cb5e292f953a98b382bcc5bbddf381f2ba921e79ce26ffecb4bc3de",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/87/872debcb3cb5e292f953a98b382bcc5bbddf381f2ba921e79ce26ffecb4bc3de"
+    },
+    "assets/audio2/sfx-alarm.mp3": {
+      "hash": "676654c2c82ef72e9f6dc159c7725a3beb1880192db4f19f217905ed081bc9c1",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/67/676654c2c82ef72e9f6dc159c7725a3beb1880192db4f19f217905ed081bc9c1"
+    },
+    "assets/audio2/sfx-beep.mp3": {
+      "hash": "bf7d30b45c622b8f02d15e4e9424d2433524e14ed069f208135d52a67bf28864",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/bf/bf7d30b45c622b8f02d15e4e9424d2433524e14ed069f208135d52a67bf28864"
+    },
+    "assets/audio2/sfx-boom.mp3": {
+      "hash": "4d98e22d518a4d2b781302a68ed00cf08cc3cc6c2862bbc3198041c8d8f745ab",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/4d/4d98e22d518a4d2b781302a68ed00cf08cc3cc6c2862bbc3198041c8d8f745ab"
+    },
+    "assets/audio2/sfx-glitch.mp3": {
+      "hash": "5ebd7a3bbb98f3df36b5b31ac1e2ec607df63315ac5b30a3ed0aa620da93d0dc",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/5e/5ebd7a3bbb98f3df36b5b31ac1e2ec607df63315ac5b30a3ed0aa620da93d0dc"
+    },
+    "assets/audio2/sfx-thump.mp3": {
+      "hash": "3774a479b65b7fde3894b6c6ca48a8036b3ee332bc4586cfd252781b5a681c53",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/37/3774a479b65b7fde3894b6c6ca48a8036b3ee332bc4586cfd252781b5a681c53"
+    },
+    "assets/audio3/sfx-clang.mp3": {
+      "hash": "c111749e3c0972889ae6ff0bdc8dd1d62cf0dc901be915e15d7f558d314f5709",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/c1/c111749e3c0972889ae6ff0bdc8dd1d62cf0dc901be915e15d7f558d314f5709"
+    },
+    "assets/audio3/sfx-crack.mp3": {
+      "hash": "24b229c89cf5d46b388f44ca344da577c610d06505ff4880efbd48849a8fcc75",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/24/24b229c89cf5d46b388f44ca344da577c610d06505ff4880efbd48849a8fcc75"
+    },
+    "assets/audio3/sfx-fire.mp3": {
+      "hash": "d00b7b093a5baba2d2480976f8d1f3d7935643448387a244c6ce61e83c543875",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/d0/d00b7b093a5baba2d2480976f8d1f3d7935643448387a244c6ce61e83c543875"
+    },
+    "assets/audio3/sfx-flash.mp3": {
+      "hash": "9a3985851d0a2234fc9d391f6bbf3bf33d4ec27a7a8579b436249e56a96df628",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/9a/9a3985851d0a2234fc9d391f6bbf3bf33d4ec27a7a8579b436249e56a96df628"
+    },
+    "assets/audio3/sfx-grow.mp3": {
+      "hash": "fde63d4a3b0eb9349c272ba07a49362f6008c39688c8734ee57b1831736d5631",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/fd/fde63d4a3b0eb9349c272ba07a49362f6008c39688c8734ee57b1831736d5631"
+    },
+    "assets/voice3/g1.mp3": {
+      "hash": "6af56f2c1d01d8b8bd62c8c29d0ecf848efd4a035f5ba9d9c31e81b4410bc794",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/6a/6af56f2c1d01d8b8bd62c8c29d0ecf848efd4a035f5ba9d9c31e81b4410bc794"
+    },
+    "assets/voice3/h1.mp3": {
+      "hash": "f78caa071cc1786bbddae12f88d021c49f9ac0072d7299c38cc3b77be6da9e90",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/f7/f78caa071cc1786bbddae12f88d021c49f9ac0072d7299c38cc3b77be6da9e90"
+    },
+    "assets/voice3/h2.mp3": {
+      "hash": "e1c49147275a65fac7e7c3f353725804ab6b568e10d9760b858403fb96119b34",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/e1/e1c49147275a65fac7e7c3f353725804ab6b568e10d9760b858403fb96119b34"
+    },
+    "assets/voice3/h3.mp3": {
+      "hash": "4d6e79b4e14999899c26361a94fa59b621dc24d2139bc73dc8c2ead3e1e03480",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/4d/4d6e79b4e14999899c26361a94fa59b621dc24d2139bc73dc8c2ead3e1e03480"
+    },
+    "assets/voice3/h4.mp3": {
+      "hash": "6ac839aa61f2b1ef0ff9a7b56c90732f2b77ea9393ca9316571f6f8ca2a7d845",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/6a/6ac839aa61f2b1ef0ff9a7b56c90732f2b77ea9393ca9316571f6f8ca2a7d845"
+    },
+    "assets/voice3/s1.mp3": {
+      "hash": "510342050b73165a1b04cbcb4f1314fbcfe70332bdc96c9a436696aa2664ba34",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/51/510342050b73165a1b04cbcb4f1314fbcfe70332bdc96c9a436696aa2664ba34"
+    },
+    "assets/voice3/s10.mp3": {
+      "hash": "f475b3edf8f0c43a8772567e67038df141d445c3d0e8bd6f9366bced0c24de5d",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/f4/f475b3edf8f0c43a8772567e67038df141d445c3d0e8bd6f9366bced0c24de5d"
+    },
+    "assets/voice3/s11.mp3": {
+      "hash": "704a804a2ed7669523fe12d0c184e2b80e8da60a0d71effc1bbe7714da30ffcb",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/70/704a804a2ed7669523fe12d0c184e2b80e8da60a0d71effc1bbe7714da30ffcb"
+    },
+    "assets/voice3/s2.mp3": {
+      "hash": "7d492749d243789f7080764de472c211791561fc7fa89252c4a7687f761bc0f1",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/7d/7d492749d243789f7080764de472c211791561fc7fa89252c4a7687f761bc0f1"
+    },
+    "assets/voice3/s3.mp3": {
+      "hash": "1a64e1ea35a35cb215e0df2f22e3fbb5eb3ba41f9179a90b2ad6373925797f8e",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/1a/1a64e1ea35a35cb215e0df2f22e3fbb5eb3ba41f9179a90b2ad6373925797f8e"
+    },
+    "assets/voice3/s4.mp3": {
+      "hash": "f6c81ccecb85fa33ecc09b9454bce73569ba4c082cacb751793e6f95e4d6f655",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/f6/f6c81ccecb85fa33ecc09b9454bce73569ba4c082cacb751793e6f95e4d6f655"
+    },
+    "assets/voice3/s5.mp3": {
+      "hash": "7a7e5e6305e03c0067e26657427ec51a2fc322ef425646d9368d792f8dd136b4",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/7a/7a7e5e6305e03c0067e26657427ec51a2fc322ef425646d9368d792f8dd136b4"
+    },
+    "assets/voice3/s6.mp3": {
+      "hash": "b73d712490a875841bbb642b469b326cc04e55c61aa57e4f1dadcf5254695b52",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/b7/b73d712490a875841bbb642b469b326cc04e55c61aa57e4f1dadcf5254695b52"
+    },
+    "assets/voice3/s7.mp3": {
+      "hash": "31306072042d4b308bd1703dd12cd42d9a2e63839510c0fba2015a5deeee672e",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/31/31306072042d4b308bd1703dd12cd42d9a2e63839510c0fba2015a5deeee672e"
+    },
+    "assets/voice3/s8.mp3": {
+      "hash": "6fa433a895e8d8b433e0e046a9cf2ec19b0d5891614945142e5ac613ce6ed88f",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/6f/6fa433a895e8d8b433e0e046a9cf2ec19b0d5891614945142e5ac613ce6ed88f"
+    },
+    "assets/voice3/s9.mp3": {
+      "hash": "6569e362df7354ebfdcdf309757b06c06a1359eddcfdc40990defdc2d1714f21",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/65/6569e362df7354ebfdcdf309757b06c06a1359eddcfdc40990defdc2d1714f21"
+    },
+    "compositions/captions.html": {
+      "hash": "6459e8bb277b11f3ceb7e4644dc6a356992338ba88c9df3c6bf66620badc297e",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/64/6459e8bb277b11f3ceb7e4644dc6a356992338ba88c9df3c6bf66620badc297e"
+    },
+    "compositions/story.html": {
+      "hash": "9ba63b4c9f631ee8493f035dcddbb3a1b73d02a178f7c351691e980f1a162786",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/9b/9ba63b4c9f631ee8493f035dcddbb3a1b73d02a178f7c351691e980f1a162786"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "bb152825428379e679cf574a6029e83b611f62c4224d025fa6ea4bb82ec735c4",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/bb/bb152825428379e679cf574a6029e83b611f62c4224d025fa6ea4bb82ec735c4"
+    },
+    "meta.json": {
+      "hash": "edc0be7ecfb4555603c518ad0ff5142a70889b0567c6c5b6788c2d7945e78ee0",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/ed/edc0be7ecfb4555603c518ad0ff5142a70889b0567c6c5b6788c2d7945e78ee0"
+    },
+    "package.json": {
+      "hash": "87e0b04b62cbd96de11d80bdffa91c0341e5cd803902dce92edb8c30906de8b5",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/87/87e0b04b62cbd96de11d80bdffa91c0341e5cd803902dce92edb8c30906de8b5"
+    },
+    "timing.json": {
+      "hash": "e0ad14d545b775d9580ca572e4e008230d4dc0e142b08d161685b0b7fdc9eb49",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/e0/e0ad14d545b775d9580ca572e4e008230d4dc0e142b08d161685b0b7fdc9eb49"
+    },
+    "assets/audio2/music2.mp3": {
+      "hash": "6383be963cb3da2b765c6c348249b6a87b24dcb77bffd201a53d04ee00e6a636",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/63/6383be963cb3da2b765c6c348249b6a87b24dcb77bffd201a53d04ee00e6a636"
+    },
+    "assets/audio3/music3.mp3": {
+      "hash": "1436c80cd8cdadec7077aebf4219ebd3e9989a149bbd5734234e142f91155c2d",
+      "content": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/14/1436c80cd8cdadec7077aebf4219ebd3e9989a149bbd5734234e142f91155c2d"
+    }
+  },
+  "revisions": {
+    "f541cd31-82a1-44df-8e5b-374a8179f971": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795200985993,
+      "endedAt": 1795200985994,
+      "files": {
+        "compositions/story.html": {
+          "before": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/61/6191cd6c5fc508f732a32697723dd2bd9f2efe5f106e1693dab2c716c221416c",
+          "after": "/Users/danghong/.cache/hyperframes/history/04b3f726-49e6-4c4b-b4ec-7f473a4419b5/blobs/9b/9ba63b4c9f631ee8493f035dcddbb3a1b73d02a178f7c351691e980f1a162786"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "bf8876e0-a8c0-415b-95ff-17c5fce4986f",
+      "completedAt": 1795201017826,
+      "output": "/Users/danghong/Documents/danghong.me/nguvan12_tap2_raw.mp4",
+      "status": "completed",
+      "revision": "f541cd31-82a1-44df-8e5b-374a8179f971"
+    },
+    "retainedRevisions": [
+      "f541cd31-82a1-44df-8e5b-374a8179f971",
+      "d742cb15-77c5-43b2-934a-d33ba348a64b"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,171 @@
+{
+ "id": "e11",
+ "n": 11,
+ "slug": "ngua-sat",
+ "chip": "Ngựa sắt",
+ "grade": 6,
+ "tag": "ThánhGióng",
+ "work": "truyền thuyết \"Thánh Gióng\"",
+ "pov": "ngựa sắt",
+ "title": "Tỉnh dậy, tôi thành ngựa sắt: roi gãy rồi, Gióng làm gì?",
+ "answer_note": "Khi roi sắt gãy, Gióng nhổ tre đánh giặc: sức mạnh đến từ cả đất nước và nhân dân.",
+ "hero": {
+  "type": "ngua",
+  "x": 420,
+  "y": 830,
+  "scale": 0.9
+ },
+ "chars": [
+  {
+   "id": "gio",
+   "type": "giong",
+   "x": 900,
+   "y": 820,
+   "scale": 1.0
+  },
+  {
+   "id": "giac1",
+   "type": "giac",
+   "x": -300,
+   "y": 900,
+   "scale": 0.45,
+   "enter": [
+    "s3",
+    150,
+    900
+   ]
+  },
+  {
+   "id": "giac2",
+   "type": "giac",
+   "x": -500,
+   "y": 930,
+   "scale": 0.45,
+   "enter": [
+    "s3",
+    300,
+    930
+   ]
+  }
+ ],
+ "meter": {
+  "label": "SỨC MẠNH"
+ },
+ "alert": {
+  "name": "NGỰA SẮT",
+  "size": 80,
+  "sub": "Bạn mang người anh hùng ra trận",
+  "say": "ngựa sắt của Gióng",
+  "say2": "Bạn mang người anh hùng ra trận."
+ },
+ "quest": {
+  "title": "Chở Gióng ra trận",
+  "size": 70,
+  "sub": "Giặc Ân đã tới sát",
+  "say": "chở Gióng ra trận."
+ },
+ "lesson": [
+  "Sức mạnh",
+  "đến từ cả đất nước",
+  "và nhân dân."
+ ],
+ "lesson_keys": [
+  "sức",
+  "đến",
+  "và"
+ ],
+ "lesson_say": "sức mạnh chiến thắng giặc đến từ cả đất nước và nhân dân.",
+ "quiz": {
+  "q": [
+   "Khi roi sắt gãy, Gióng nhổ tre,",
+   "điều đó cho thấy gì?"
+  ],
+  "say": "khi roi sắt gãy, Gióng nhổ tre đánh giặc, điều đó cho thấy gì?",
+  "opts": [
+   "Gióng không có kiếm",
+   "Sức mạnh đến từ cả đất nước",
+   "Tre rất cứng"
+  ],
+  "opts_say": [
+   "Gióng không có kiếm.",
+   "Sức mạnh đến từ cả đất nước và nhân dân.",
+   "Tre rất cứng."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 5"
+ },
+ "next_say": "Hết Màn 4, hẹn gặp ở Màn 5.",
+ "next_key": "hẹn",
+ "story": [
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là ngựa sắt, vừa rèn xong trong lò lửa. Ta sẽ chở người anh hùng ra trận!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Gióng vươn vai thành tráng sĩ, nhảy lên lưng ngựa.",
+   "gap": 0.4
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Phi nào! Ta phun lửa, xông thẳng vào giặc Ân!"
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Ngựa sắt phun lửa, giặc Ân tan tác.",
+   "gap": 1.8
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Roi sắt gãy! Gióng nhổ tre bên đường, quật vào giặc.",
+   "gap": 1.6
+  },
+  {
+   "id": "s6",
+   "who": "ONG",
+   "text": "Tre làng cũng thành vũ khí! Sức mạnh đến từ cả đất nước!"
+  }
+ ],
+ "peak": "s5",
+ "music": [
+  {
+   "name": "a",
+   "to": "s4",
+   "track": "plain"
+  },
+  {
+   "name": "peak",
+   "to": "s6",
+   "track": "theme"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s5",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s5",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "    S(\"#gio-armor\", { opacity: 1 }, 0); S(\"#hero-fire\", { opacity: 1 }, T.s3 + 0.4); O(\"#hero-fire\", 0, 100);\n    [\"giac1\",\"giac2\"].forEach((g,i) => tl.to(\"#\"+g, { x: -500, rotation: -90, y: 700, duration: 0.5, ease: \"power2.in\" }, T.s4 + 0.3 + i*0.1));\n    tl.to(\"#tre\", { opacity: 1, duration: 0.3 }, T.s5 + 0.3); tl.to(\"#tre\", { rotation: 14, svgOrigin: \"900 1000\", duration: 0.3, yoyo: true, repeat: 3 }, T.s5 + 0.6);",
+ "props_svg": "<g id=\"tre\" opacity=\"0\"><g class=\"ln\" style=\"stroke:#6f9a52\" stroke-width=\"22\"><path d=\"M840 1000 V520\"/><path d=\"M890 1000 V430\"/><path d=\"M940 1000 V560\"/></g></g>"
+}

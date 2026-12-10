@@ -1,0 +1,171 @@
+{
+ "id": "e10",
+ "n": 10,
+ "slug": "ba-me-giong",
+ "chip": "Bà mẹ",
+ "grade": 6,
+ "tag": "ThánhGióng",
+ "work": "truyền thuyết \"Thánh Gióng\"",
+ "pov": "bà mẹ của Gióng",
+ "title": "Tỉnh dậy, tôi thành bà mẹ của Gióng: con ba tuổi vẫn chưa nói",
+ "answer_note": "Gióng sinh ra từ một bà mẹ bình dị trong nhân dân: người anh hùng sinh ra từ nhân dân và thuộc về nhân dân.",
+ "hero": {
+  "type": "grandma",
+  "x": 330,
+  "y": 820,
+  "scale": 0.8
+ },
+ "chars": [
+  {
+   "id": "gio",
+   "type": "giong",
+   "x": 1500,
+   "y": 880,
+   "scale": 0.6
+  }
+ ],
+ "meter": {
+  "label": "NIỀM TIN",
+  "color": "#ffd84d"
+ },
+ "alert": {
+  "name": "BÀ MẸ GIÓNG",
+  "size": 70,
+  "sub": "Con ba tuổi vẫn chưa nói",
+  "say": "bà mẹ của Gióng",
+  "say2": "Con bạn ba tuổi vẫn chưa nói, chưa biết cười."
+ },
+ "quest": {
+  "title": "Nuôi con khôn lớn",
+  "size": 60,
+  "sub": "Con bạn rất khác thường",
+  "say": "nuôi con khôn lớn."
+ },
+ "lesson": [
+  "Anh hùng",
+  "sinh ra từ nhân dân",
+  "thuộc về nhân dân."
+ ],
+ "lesson_keys": [
+  "người",
+  "sinh",
+  "thuộc"
+ ],
+ "lesson_say": "người anh hùng sinh ra từ nhân dân và thuộc về nhân dân.",
+ "quiz": {
+  "q": [
+   "Nguồn gốc bình dị của Gióng",
+   "muốn nói điều gì?"
+  ],
+  "say": "nguồn gốc bình dị của Gióng muốn nói điều gì?",
+  "opts": [
+   "Gióng là thần tiên",
+   "Anh hùng sinh ra từ nhân dân",
+   "Bà mẹ rất giàu có"
+  ],
+  "opts_say": [
+   "Gióng là thần tiên.",
+   "Người anh hùng sinh ra từ nhân dân.",
+   "Bà mẹ rất giàu có."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "ngua",
+  "label": "Ngựa sắt"
+ },
+ "next_say": "Tập sau: Ngựa sắt.",
+ "next_key": "Tập",
+ "story": [
+  {
+   "id": "s1",
+   "who": "ME",
+   "text": "Ta ướm chân vào vết chân to lạ ngoài đồng. Rồi ta mang thai, mười hai tháng mới sinh con."
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Con đã ba tuổi, nhưng không nói, không cười, đặt đâu nằm đó.",
+   "gap": 0.4
+  },
+  {
+   "id": "s3",
+   "who": "ME",
+   "text": "Con ơi, sao con chẳng nói gì? Mẹ lo lắm."
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Giặc Ân tràn đến. Nhà vua cầu người tài giỏi đánh giặc cứu nước.",
+   "gap": 0.5
+  },
+  {
+   "id": "s5",
+   "who": "ME",
+   "text": "Con ơi, sứ giả đang tìm người cứu nước. Con có nghe không?",
+   "gap": 1.8
+  },
+  {
+   "id": "s6",
+   "who": "HERO",
+   "char": "gio",
+   "text": "Mẹ ơi, mẹ mời sứ giả vào đây!",
+   "gap": 1.6
+  },
+  {
+   "id": "s7",
+   "who": "ME",
+   "text": "Con nói rồi! Con của mẹ đã nói rồi!"
+  }
+ ],
+ "music": [
+  {
+   "name": "calm",
+   "to": "s4",
+   "track": "birth"
+  },
+  {
+   "name": "worry",
+   "to": "s6",
+   "track": "plain"
+  },
+  {
+   "name": "peak",
+   "to": "s7",
+   "track": "theme"
+  },
+  {
+   "name": "warm",
+   "to": "L",
+   "track": "farewell",
+   "ss": 10
+  }
+ ],
+ "sfx": [
+  [
+   "whoosh",
+   "s2",
+   -0.5,
+   0.4
+  ],
+  [
+   "riser",
+   "s6",
+   -2.0,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s6",
+   0,
+   0.5
+  ],
+  [
+   "magic_chime",
+   "s7",
+   0.2,
+   0.5
+  ]
+ ],
+ "beats": "    O(\"#hero-armL\", -92, 120); O(\"#hero-armR\", 92, 120);\n    st(\"gio\", \"ec\", \"mf\", 0); tl.to(\"#gio\", { x: 780, y: 880, duration: 1.0 }, T.s2 - 0.2); meter(\"k\", 10, T.s2, 0.5);\n    tl.to(\"#dim\", { opacity: 0.25, duration: 1.0 }, T.s4); meter(\"k\", 35, T.s5, 0.8);\n    tl.to(\"#hero\", { y: 812, duration: 0.3, yoyo: true, repeat: 3 }, T.s3);\n    cam(1.12, at(\"s5\", 1) - 0.3, 2.2, \"power1.in\");\n    tl.to(\"#flash\", { opacity: 0.9, duration: 0.06 }, T.s6); tl.to(\"#flash\", { opacity: 0, duration: 0.6 }, T.s6 + 0.06);\n    shake(\"#art\", T.s6, 12, 14); cam(1.0, T.s6 + 0.1, 0.8, \"power2.out\");\n    st(\"gio\", \"eb\", \"mo\", T.s6 - 0.1); tl.to(\"#gio\", { scale: 0.78, y: 850, duration: 0.5, ease: \"back.out(3)\" }, T.s6);\n    st(\"hero\", \"eb\", \"mo\", T.s6); meter(\"k\", 100, T.s6, 0.8);\n    S(\"#hero-tears\", { opacity: 1 }, T.s7 + 0.3); tl.fromTo(\"#hero-tears\", { y: 0 }, { y: 50, duration: 0.7, repeat: 4, ease: \"power1.in\", immediateRender: false }, T.s7 + 0.3);\n    tl.to(\"#dim\", { opacity: 0, duration: 0.8 }, T.s7); tl.to(\"#gio\", { x: 600, duration: 0.8 }, T.s7);"
+}

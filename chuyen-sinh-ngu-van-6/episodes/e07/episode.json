@@ -1,0 +1,388 @@
+{
+ "id": "e07",
+ "n": 7,
+ "slug": "nguoi-ngam-binh-minh",
+ "chip": "Tập 7 · Người ngắm bình minh",
+ "title": "Tỉnh dậy, tôi thành người ngắm bình minh ở Cô Tô",
+ "description": "Hoạt hình ngắn về đoạn trích \"Cô Tô\" (Ngữ văn 6, Nguyễn Tuân), nhìn từ người ngắm bình minh: yêu thiên nhiên, yêu quê hương và quan sát bằng nhiều giác quan. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#CôTô",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Tác giả yêu, say mê vẻ đẹp thiên nhiên và cuộc sống vùng đảo Cô Tô; ông quan sát bằng nhiều giác quan. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "sea",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "id": "hero",
+   "type": "viewer",
+   "x": 230,
+   "y": 780,
+   "scale": 0.8,
+   "show": false
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "GIÁC QUAN",
+  "color": "#ffd84d"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "NGƯỜI NGẮM BÌNH MINH",
+     "s": 64,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Cô Tô vừa qua một trận bão",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Ngắm mặt trời mọc",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "bằng cả năm giác quan",
+     "s": 36,
+     "dy": 215,
+     "c": "#ffe08a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Yêu thiên nhiên,",
+     "s": 74,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "yêu quê hương",
+     "s": 62,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "quan sát bằng nhiều giác quan",
+     "s": 38,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Bài Cô Tô thể hiện",
+   "tình cảm nào của tác giả?"
+  ],
+  "opts": [
+   "Sợ biển",
+   "Yêu, say mê vẻ đẹp Cô Tô",
+   "Chán nản"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Chị Hòa Mãn"
+ },
+ "lines": [
+  {
+   "id": "g1",
+   "who": "SYS",
+   "text": "Cảnh báo! Bạn là người ngắm bình minh. Cô Tô vừa qua một trận bão.",
+   "gap": 0.35
+  },
+  {
+   "id": "g2",
+   "who": "SYS",
+   "text": "Nhiệm vụ: ngắm mặt trời mọc bằng cả năm giác quan.",
+   "gap": 0.4
+  },
+  {
+   "id": "g3",
+   "who": "NGAM",
+   "text": "Bão tan rồi... Trời trong veo, biển lam biếc, cát mịn vàng.",
+   "tag": "calm, soft",
+   "gap": 0.5
+  },
+  {
+   "id": "g4",
+   "who": "NGAM",
+   "text": "Sóng vỗ êm tai... Gió thơm mùi biển, mặn môi, mát da. Sắp rồi!",
+   "tag": "hushed, expectant",
+   "gap": 2.7
+  },
+  {
+   "id": "g5",
+   "who": "NGAM",
+   "text": "Kìa! Mặt trời tròn trĩnh như lòng đỏ quả trứng hồng, đặt trên mâm bạc.",
+   "tag": "awe, breathless",
+   "gap": 0.8
+  },
+  {
+   "id": "g6",
+   "who": "SYS",
+   "text": "Bài học: yêu thiên nhiên, yêu quê hương, và biết quan sát bằng nhiều giác quan.",
+   "gap": 0.5
+  },
+  {
+   "id": "g7",
+   "who": "SYS",
+   "text": "Câu hỏi nhanh: bài Cô Tô thể hiện tình cảm nào của tác giả?",
+   "gap": 0.25
+  },
+  {
+   "id": "g8",
+   "who": "SYS",
+   "text": "A: Sợ biển.",
+   "gap": 0.2
+  },
+  {
+   "id": "g9",
+   "who": "SYS",
+   "text": "B: Yêu, say mê vẻ đẹp Cô Tô.",
+   "gap": 0.2
+  },
+  {
+   "id": "g10",
+   "who": "SYS",
+   "text": "C: Chán nản.",
+   "gap": 0.45
+  },
+  {
+   "id": "g11",
+   "who": "SYS",
+   "text": "Đáp án ở bình luận ghim. Tập sau: chị Châu Hòa Mãn."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "global": [
+   "serene orchestral",
+   "seaside morning",
+   "children's literary cartoon",
+   "cinematic",
+   "instrumental"
+  ],
+  "neg": [
+   "vocals",
+   "electronic dance",
+   "rock",
+   "pop"
+  ],
+  "sections": [
+   {
+    "name": "system boot",
+    "to": "g2@1.0",
+    "styles": [
+     "gentle digital shimmer",
+     "soft low drone",
+     "calm curiosity"
+    ],
+    "neg": [
+     "loud drums"
+    ]
+   },
+   {
+    "name": "after the storm",
+    "to": "g4",
+    "styles": [
+     "acoustic guitar",
+     "soft bamboo flute",
+     "gentle sea breeze rhythm",
+     "bright and peaceful"
+    ],
+    "neg": [
+     "drums",
+     "sad"
+    ]
+   },
+   {
+    "name": "dawn builds then hush",
+    "to": "g5",
+    "styles": [
+     "shimmering strings rising slowly with glockenspiel",
+     "anticipation",
+     "then a sudden hush with only soft waves"
+    ],
+    "neg": [
+     "drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "sunrise",
+    "to": "g6",
+    "styles": [
+     "warm strings swelling",
+     "radiant glockenspiel sparkle",
+     "awe and beauty",
+     "uplifting climax"
+    ],
+    "neg": [
+     "sad"
+    ]
+   },
+   {
+    "name": "lesson",
+    "to": "g7",
+    "styles": [
+     "soft solo guitar",
+     "warm and thankful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "quiz reflection",
+    "to": "g11",
+    "styles": [
+     "gentle flute and pizzicato",
+     "curious and light",
+     "hopeful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [
+     "warm soft resolve",
+     "gentle anticipation"
+    ],
+    "neg": [
+     "drums"
+    ]
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "g1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "g2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "g1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "wave",
+   "g2",
+   0.5,
+   0.3
+  ],
+  [
+   "magic_chime",
+   "g3",
+   0.2,
+   0.3
+  ],
+  [
+   "wave",
+   "g4",
+   0.2,
+   0.3
+  ],
+  [
+   "tick",
+   "g4@1.0",
+   0.5,
+   0.25
+  ],
+  [
+   "magic_chime",
+   "g4@1.0",
+   1.8,
+   0.5
+  ],
+  [
+   "sparkle_wish",
+   "g5",
+   -0.2,
+   0.55
+  ],
+  [
+   "ui_panel",
+   "g6",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "g7",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "g11@1.0",
+   -0.9,
+   0.7
+  ]
+ ],
+ "thumb_at": "g5@0.6",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ }
+}

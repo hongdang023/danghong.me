@@ -1,0 +1,142 @@
+{
+ "id": "e13",
+ "n": 13,
+ "slug": "thuy-tinh",
+ "chip": "Thủy Tinh",
+ "grade": 6,
+ "tag": "ThủyTinh",
+ "work": "truyền thuyết \"Sơn Tinh, Thủy Tinh\"",
+ "pov": "Thủy Tinh",
+ "title": "Tỉnh dậy, tôi thành Thủy Tinh: năm nào cũng dâng nước, bạn có thắng được không?",
+ "answer_note": "Hình ảnh Thủy Tinh dâng nước hằng năm giải thích hiện tượng lũ lụt hằng năm.",
+ "hero": {
+  "type": "thuytinh",
+  "x": 380,
+  "y": 820,
+  "scale": 0.8
+ },
+ "chars": [],
+ "meter": {
+  "label": "NƯỚC LŨ"
+ },
+ "alert": {
+  "name": "THỦY TINH",
+  "size": 80,
+  "sub": "Bạn đến muộn, mất cả công chúa",
+  "say": "Thủy Tinh",
+  "say2": "Bạn đến muộn, mất cả công chúa."
+ },
+ "quest": {
+  "title": "Giành lại công chúa",
+  "size": 70,
+  "sub": "Bạn rất tức giận",
+  "say": "giành lại công chúa."
+ },
+ "lesson": [
+  "Thần thoại",
+  "giải thích lũ lụt",
+  "hằng năm."
+ ],
+ "lesson_keys": [
+  "người",
+  "giải",
+  "hằng"
+ ],
+ "lesson_say": "người xưa giải thích lũ lụt hằng năm bằng hình ảnh thần thoại.",
+ "quiz": {
+  "q": [
+   "Thủy Tinh dâng nước hằng năm",
+   "giải thích điều gì?"
+  ],
+  "say": "hình ảnh Thủy Tinh dâng nước hằng năm giải thích điều gì?",
+  "opts": [
+   "Triều cường ban đêm",
+   "Hiện tượng lũ lụt hằng năm",
+   "Núi lở"
+  ],
+  "opts_say": [
+   "Triều cường ban đêm.",
+   "Hiện tượng lũ lụt hằng năm.",
+   "Núi lở."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "vua",
+  "label": "Vua Hùng"
+ },
+ "next_say": "Tập sau: Vua Hùng.",
+ "next_key": "Tập",
+ "story": [
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là Thủy Tinh, chúa vùng nước thẳm. Ta đến muộn, mất cả công chúa!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Thủy Tinh tức giận, hô mưa gọi gió, dâng nước đánh Sơn Tinh.",
+   "gap": 1.8
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Dâng lên! Nước ngập đồng ruộng, ngập cả thành!"
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Nhưng nước dâng cao bao nhiêu, đồi núi cũng cao lên bấy nhiêu.",
+   "gap": 0.5
+  },
+  {
+   "id": "s5",
+   "who": "ONG",
+   "text": "Ta thua rồi... Năm nào ta cũng sẽ quay lại!"
+  }
+ ],
+ "peak": "s3",
+ "music": [
+  {
+   "name": "a",
+   "to": "s2",
+   "track": "water"
+  },
+  {
+   "name": "peak",
+   "to": "s4",
+   "track": "dragon"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s3",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s3",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s1",
+   25
+  ],
+  [
+   "s2",
+   55
+  ]
+ ]
+}

@@ -1,0 +1,16 @@
+    const morph = MORPH("H1", 0.9);
+    S("#m-k-fill", { attr: { width: 20 } }, 0);
+    pin("quest", T.H2 - 0.05); fade("#m-k", T.H2 + 0.15); pout("quest", at("H2", 1) + 0.9);
+    st("hero", "eo", "ms", T.s1 - 0.1); talk("hero", T.s1, at("s1", 1), "mo", "ms");
+    st("hero", "eo", "ms", T.s3 - 0.1); talk("hero", T.s3, at("s3", 1), "mo", "ms");
+    st("hero", "eo", "ms", T.s6 - 0.1); talk("hero", T.s6, at("s6", 1), "mo", "ms");
+    tl.to("#giac1", { x: 150, y: 900, duration: 1.0, ease: "power1.out" }, T.s3 - 0.3);
+    tl.to("#giac2", { x: 300, y: 930, duration: 1.0, ease: "power1.out" }, T.s3 - 0.3);
+    cam(1.12, T.s5 - 1.6, 1.6, "power1.in"); tl.to("#flash", { opacity: 0.9, duration: 0.06 }, T.s5); tl.to("#flash", { opacity: 0, duration: 0.6 }, T.s5 + 0.06); shake("#art", T.s5, 14, 16); cam(1.0, T.s5 + 0.1, 0.8, "power2.out"); meter("k", 100, T.s5, 0.8, "#ff3b3b"); tl.to("#rage", { opacity: 0.3, duration: 0.08, yoyo: true, repeat: 3 }, T.s5);
+    S("#gio-armor", { opacity: 1 }, 0); S("#hero-fire", { opacity: 1 }, T.s3 + 0.4); O("#hero-fire", 0, 100);
+    ["giac1","giac2"].forEach((g,i) => tl.to("#"+g, { x: -500, rotation: -90, y: 700, duration: 0.5, ease: "power2.in" }, T.s4 + 0.3 + i*0.1));
+    tl.to("#tre", { opacity: 1, duration: 0.3 }, T.s5 + 0.3); tl.to("#tre", { rotation: 14, svgOrigin: "900 1000", duration: 0.3, yoyo: true, repeat: 3 }, T.s5 + 0.6);
+    pin("lesson", T.L - 0.05); fade("#p-lesson-l1", wt("L", "sức"), 1, 0.2); fade("#p-lesson-l2", wt("L", "đến"), 1, 0.2); fade("#p-lesson-l3", wt("L", "và"), 1, 0.2);
+    pout("lesson", at("L", 1) + 0.05); fade("#m-k", at("L", 1), 0, 0.3);
+    QUIZ("Q", "QA", "QB", "QC");
+    NEXT("X", "hẹn", "#hero");

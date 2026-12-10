@@ -1,0 +1,142 @@
+{
+ "id": "e17",
+ "n": 17,
+ "slug": "cong-chua",
+ "chip": "Công chúa",
+ "grade": 6,
+ "tag": "ThạchSanh",
+ "work": "truyện cổ tích \"Thạch Sanh\"",
+ "pov": "công chúa",
+ "title": "Tỉnh dậy, tôi thành công chúa: bạn bị câm, ai giải oan cho bạn?",
+ "answer_note": "Tiếng đàn thần giải oan và chữa câm: công lý và lòng nhân hậu chiến thắng.",
+ "hero": {
+  "type": "congchua",
+  "x": 420,
+  "y": 830,
+  "scale": 0.8
+ },
+ "chars": [],
+ "meter": {
+  "label": "TIẾNG NÓI"
+ },
+ "alert": {
+  "name": "CÔNG CHÚA",
+  "size": 80,
+  "sub": "Bạn bị câm, không nói được lời nào",
+  "say": "công chúa",
+  "say2": "Bạn bị câm, không nói được lời nào."
+ },
+ "quest": {
+  "title": "Tìm lại tiếng nói",
+  "size": 70,
+  "sub": "Có tiếng đàn vang lên",
+  "say": "tìm lại tiếng nói."
+ },
+ "lesson": [
+  "Tiếng đàn",
+  "giải oan,",
+  "tượng trưng công lý."
+ ],
+ "lesson_keys": [
+  "tiếng",
+  "giải",
+  "công"
+ ],
+ "lesson_say": "tiếng đàn thần giải oan, tượng trưng công lý và lòng nhân hậu.",
+ "quiz": {
+  "q": [
+   "Tiếng đàn thần giải oan,",
+   "chữa câm tượng trưng gì?"
+  ],
+  "say": "tiếng đàn thần giải oan và chữa câm tượng trưng điều gì?",
+  "opts": [
+   "Nhạc hay",
+   "Công lý và lòng nhân hậu",
+   "Công chúa thích đàn"
+  ],
+  "opts_say": [
+   "Nhạc hay.",
+   "Công lý, cái thiện và lòng nhân hậu.",
+   "Công chúa thích đàn."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "chan",
+  "label": "Chằn tinh"
+ },
+ "next_say": "Tập sau: Chằn tinh.",
+ "next_key": "Tập",
+ "story": [
+  {
+   "id": "s1",
+   "who": "NU",
+   "text": "Ta là công chúa. Ta bị câm, không nói được lời nào."
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Thạch Sanh gảy đàn thần trong ngục. Tiếng đàn kể lại nỗi oan.",
+   "gap": 1.8
+  },
+  {
+   "id": "s3",
+   "who": "NU",
+   "text": "Tiếng đàn ấy... Ta bỗng nhớ ra tất cả!",
+   "gap": 1.6
+  },
+  {
+   "id": "s4",
+   "who": "NU",
+   "text": "Chàng đã cứu ta khỏi đại bàng! Lý Thông đã lừa dối!"
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Tiếng đàn giải oan, chữa khỏi bệnh câm cho công chúa."
+  }
+ ],
+ "peak": "s3",
+ "music": [
+  {
+   "name": "a",
+   "to": "s2",
+   "track": "fairy"
+  },
+  {
+   "name": "peak",
+   "to": "s4",
+   "track": "water"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s3",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s3",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s1",
+   15
+  ],
+  [
+   "s2",
+   50
+  ]
+ ]
+}

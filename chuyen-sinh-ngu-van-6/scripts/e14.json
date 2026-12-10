@@ -1,0 +1,142 @@
+{
+ "id": "e14",
+ "n": 14,
+ "slug": "vua-hung",
+ "chip": "Vua Hùng",
+ "grade": 6,
+ "tag": "VuaHùng",
+ "work": "truyền thuyết \"Sơn Tinh, Thủy Tinh\"",
+ "pov": "Vua Hùng",
+ "title": "Tỉnh dậy, tôi thành Vua Hùng: hai vị thần cùng cầu hôn, bạn chọn ai?",
+ "answer_note": "Truyện phản ánh công cuộc trị thủy, bảo vệ mùa màng và dựng nước của cha ông.",
+ "hero": {
+  "type": "vua",
+  "x": 380,
+  "y": 820,
+  "scale": 0.8
+ },
+ "chars": [],
+ "meter": {
+  "label": "ĐÊ ĐIỀU"
+ },
+ "alert": {
+  "name": "VUA HÙNG",
+  "size": 80,
+  "sub": "Hai vị thần cùng cầu hôn",
+  "say": "Vua Hùng",
+  "say2": "Hai vị thần cùng cầu hôn con gái bạn."
+ },
+ "quest": {
+  "title": "Giữ yên bờ cõi",
+  "size": 70,
+  "sub": "Nước lũ năm nào cũng về",
+  "say": "giữ yên bờ cõi."
+ },
+ "lesson": [
+  "Trị thủy",
+  "bảo vệ mùa màng",
+  "và dựng nước."
+ ],
+ "lesson_keys": [
+  "cha",
+  "bảo",
+  "dựng"
+ ],
+ "lesson_say": "cha ông trị thủy, bảo vệ mùa màng và dựng nước.",
+ "quiz": {
+  "q": [
+   "Truyện phản ánh",
+   "công cuộc nào của cha ông?"
+  ],
+  "say": "truyện phản ánh công cuộc nào của cha ông?",
+  "opts": [
+   "Mở chợ buôn bán",
+   "Trị thủy và dựng nước",
+   "Đi buôn xa"
+  ],
+  "opts_say": [
+   "Mở chợ buôn bán.",
+   "Trị thủy, bảo vệ mùa màng và dựng nước.",
+   "Đi buôn xa."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 6"
+ },
+ "next_say": "Hết Màn 5, hẹn gặp ở Màn 6.",
+ "next_key": "hẹn",
+ "story": [
+  {
+   "id": "s1",
+   "who": "VUA",
+   "text": "Ta là Vua Hùng. Con gái ta đến tuổi lấy chồng, hai vị thần cùng cầu hôn."
+  },
+  {
+   "id": "s2",
+   "who": "VUA",
+   "text": "Ai mang sính lễ đến trước, ta gả con gái cho người đó."
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Sơn Tinh đến trước. Thủy Tinh dâng nước đánh, năm nào cũng vậy.",
+   "gap": 1.8
+  },
+  {
+   "id": "s4",
+   "who": "VUA",
+   "text": "Dân ta phải đắp đê, giữ ruộng, giữ làng!",
+   "gap": 1.6
+  },
+  {
+   "id": "s5",
+   "who": "VUA",
+   "text": "Ta cùng dân trị thủy, dựng nước."
+  }
+ ],
+ "peak": "s4",
+ "music": [
+  {
+   "name": "a",
+   "to": "s3",
+   "track": "mountain"
+  },
+  {
+   "name": "peak",
+   "to": "s5",
+   "track": "water"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s4",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s4",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s2",
+   30
+  ],
+  [
+   "s3",
+   60
+  ]
+ ]
+}

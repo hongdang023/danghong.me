@@ -1,0 +1,197 @@
+{
+  "model": "eleven_v3",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8
+  },
+  "voices": {
+    "SYS": {
+      "voice_id": "JnYgWPGqZl8gyvnE7Mdm",
+      "name": "DgNguyen - Deep Northern Narrator",
+      "color": "#d9f6ff",
+      "stroke": "#1c2740",
+      "fx": "highpass=f=100,equalizer=f=3500:t=q:w=1:g=2,aecho=0.8:0.5:35:0.18"
+    },
+    "TRON": {
+      "voice_id": "WnNS4zlYd1VXynGbdq4M",
+      "name": "Kai - Playful & Expressive (Bé Tròn)",
+      "color": "#fff7e8",
+      "stroke": "#5b3a24",
+      "fx": ""
+    },
+    "MEN": {
+      "voice_id": "gb30mYs9RQJGV3jqCOM2",
+      "name": "Tuan Anh",
+      "color": "#ffe2c4",
+      "stroke": "#6b2a12",
+      "fx": ""
+    },
+    "CHOAT": {
+      "voice_id": "TSQmL8GUTyX83rgaewuP",
+      "name": "Xuan Hi - Emotional Warm, Gentle",
+      "color": "#e6f5c9",
+      "stroke": "#3d4a2a",
+      "fx": "lowpass=f=6500"
+    },
+    "COC": {
+      "voice_id": "jdlxsPOZOHdGEfcItXVu",
+      "name": "Hien - Vietnamese News Broadcaster",
+      "color": "#f3d6ff",
+      "stroke": "#2a2024",
+      "fx": ""
+    },
+    "COBE": {
+      "voice_id": "0LaAsXsT37yFLfYl1fZr",
+      "name": "My Duyen - Warm, Gentle and Clear",
+      "color": "#ffe3ec",
+      "stroke": "#5a2a3a",
+      "fx": ""
+    },
+    "BA": {
+      "voice_id": "D0dFzCacaMgMGjIksFuH",
+      "name": "Ngoc An - Warm Audiobook Narrator",
+      "color": "#ffeccf",
+      "stroke": "#5b3a24",
+      "fx": ""
+    },
+    "SONTINH": {
+      "voice_id": "eZ248pfac00g3092s7h8",
+      "name": "Brian Le - Podcast and Education",
+      "color": "#d6f0ff",
+      "stroke": "#1c3a50",
+      "fx": ""
+    },
+    "THUYTINH": {
+      "voice_id": "7hsfEc7irDn6E8br0qfw",
+      "name": "Ly Hai",
+      "color": "#d0e8ff",
+      "stroke": "#10304a",
+      "fx": ""
+    },
+    "WALKER": {
+      "voice_id": "WnNS4zlYd1VXynGbdq4M",
+      "name": "Kai - Playful & Expressive (Người qua đường)",
+      "color": "#e9eefc",
+      "stroke": "#1f2a4d",
+      "fx": "lowpass=f=7000"
+    },
+    "NGAM": {
+      "voice_id": "INVEBXRYITvag1Ed3nVO",
+      "name": "Quốc Việt (người ngắm bình minh)",
+      "color": "#fff0c8",
+      "stroke": "#5a3a14",
+      "fx": ""
+    },
+    "HOAMAN": {
+      "voice_id": "aHC3XZOMg3HZuXVYK6hy",
+      "name": "Yuna - Playful, Bright and Curious (chị Châu Hòa Mãn)",
+      "color": "#ffe0f0",
+      "stroke": "#5a1a3a",
+      "fx": ""
+    },
+    "SYS2": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Thiện Minh",
+        "semitones": 0
+      },
+      "name": "Thiện Minh (kho Game, VieNeu)",
+      "color": "#d9f6ff",
+      "stroke": "#1c2740",
+      "fx": "highpass=f=100,equalizer=f=3500:t=q:w=1:g=2,aecho=0.8:0.5:35:0.18"
+    },
+    "HERO": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Đức Trí",
+        "semitones": 0
+      },
+      "name": "Đức Trí (kho Game, VieNeu)",
+      "color": "#e8f6d0",
+      "stroke": "#2e4a1f",
+      "fx": ""
+    },
+    "VUA": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Minh Đức",
+        "semitones": 0
+      },
+      "name": "Minh Đức (kho Game, VieNeu)",
+      "color": "#ffe9b8",
+      "stroke": "#5a3a14",
+      "fx": ""
+    },
+    "ONG": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Thái Sơn",
+        "semitones": -2
+      },
+      "name": "Thái Sơn (kho Game, VieNeu)",
+      "color": "#d8d0f0",
+      "stroke": "#2a2050",
+      "fx": ""
+    },
+    "GIAN": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Xuân Vĩnh",
+        "semitones": 2
+      },
+      "name": "Xuân Vĩnh (kho Game, VieNeu)",
+      "color": "#ffd0d0",
+      "stroke": "#5a1a1a",
+      "fx": ""
+    },
+    "ME": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Mỹ Duyên",
+        "semitones": 0
+      },
+      "name": "Mỹ Duyên (kho Game, VieNeu)",
+      "color": "#ffeccf",
+      "stroke": "#5b3a24",
+      "fx": ""
+    },
+    "NU": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Đoan Trang",
+        "semitones": 0
+      },
+      "name": "Đoan Trang (kho Game, VieNeu)",
+      "color": "#ffe0f0",
+      "stroke": "#5a1a3a",
+      "fx": ""
+    },
+    "NHE": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Kim Thanh",
+        "semitones": 0
+      },
+      "name": "Kim Thanh (kho Game, VieNeu)",
+      "color": "#f0e0ff",
+      "stroke": "#3a1a5a",
+      "fx": ""
+    },
+    "TRE": {
+      "voice_id": "vieneu",
+      "vieneu": {
+        "voice": "Mai Anh",
+        "semitones": 3
+      },
+      "name": "Mai Anh (kho Game, VieNeu)",
+      "color": "#fff0b8",
+      "stroke": "#5a4a14",
+      "fx": ""
+    }
+  },
+  "policy": {
+    "one_character_one_voice": true,
+    "max_voices_per_episode": 4,
+    "note": "Mỗi nhân vật dùng đúng một voice_id trong cả series; Bé Tròn nói qua khung avatar khi đang ở trong thân nhân vật."
+  }
+}

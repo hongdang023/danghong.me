@@ -1,0 +1,490 @@
+{
+ "id": "e02",
+ "n": 2,
+ "slug": "de-choat",
+ "chip": "Tập 2 · Dế Choắt",
+ "title": "Tỉnh dậy, tôi thành Dế Choắt: lời trăn trối cuối cùng",
+ "description": "Hoạt hình ngắn về bài \"Bài học đường đời đầu tiên\" (Ngữ văn 6, Tô Hoài), nhìn từ Dế Choắt: hung hăng bậy bạ, sớm muộn cũng mang vạ. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#DếChoắt",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Choắt khuyên Mèn: hung hăng bậy bạ, có óc mà không biết nghĩ thì sớm muộn mang vạ vào mình. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "id": "hero",
+   "type": "choat",
+   "x": 540,
+   "y": 860,
+   "scale": 1,
+   "show": false
+  },
+  {
+   "id": "men",
+   "type": "men",
+   "x": 1500,
+   "y": 840,
+   "scale": 0.9
+  },
+  {
+   "id": "coc",
+   "type": "coc",
+   "x": 300,
+   "y": -600,
+   "scale": 1
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "SỨC KHỎE",
+  "color": "#7be08a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "DẾ CHOẮT",
+     "s": 100,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Cuối truyện: bạn sẽ chết",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Khuyên Dế Mèn",
+     "s": 76,
+     "dy": 150
+    },
+    {
+     "t": "Cơ thể này rất YẾU",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "LỜI TRĂN TRỐI",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Hung hăng bậy bạ",
+     "s": 70,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "sớm muộn cũng",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "mang vạ vào mình.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Lời trăn trối của Choắt",
+   "nhắn nhủ điều gì?"
+  ],
+  "opts": [
+   "Cứ đào ngách thông hang",
+   "Đừng hung hăng, kẻo mang vạ",
+   "Hãy trả thù chị Cốc"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "coc",
+  "label": "Chị Cốc"
+ },
+ "lines": [
+  {
+   "id": "b1",
+   "who": "SYS",
+   "text": "Cảnh báo! Bạn là Dế Choắt. Cuối truyện, bạn sẽ chết.",
+   "gap": 0.35
+  },
+  {
+   "id": "b2",
+   "who": "SYS",
+   "text": "Nhiệm vụ: khuyên Dế Mèn đừng trêu chị Cốc.",
+   "gap": 0.4
+  },
+  {
+   "id": "b3",
+   "who": "CHOAT",
+   "text": "Anh Mèn ơi, anh đào giúp em ngách thông sang nhà anh nhé?",
+   "tag": "weak",
+   "gap": 0.3
+  },
+  {
+   "id": "b4",
+   "who": "MEN",
+   "text": "Hứ! Cậu tự lo lấy thân đi.",
+   "tag": "scornful",
+   "gap": 0.4
+  },
+  {
+   "id": "b5",
+   "who": "CHOAT",
+   "text": "Thôi... thôi vậy.",
+   "tag": "weak, sad",
+   "gap": 0.3
+  },
+  {
+   "id": "b6",
+   "who": "SYS",
+   "text": "Cảnh báo! Dế Mèn sắp trêu chị Cốc.",
+   "gap": 0.3
+  },
+  {
+   "id": "b7",
+   "who": "CHOAT",
+   "text": "Anh Mèn! Đừng trêu chị Cốc! Chị ấy dữ lắm!",
+   "tag": "worried, urgent",
+   "gap": 0.3
+  },
+  {
+   "id": "b8",
+   "who": "MEN",
+   "text": "Ha ha! Ta chui xuống hang sâu, ai làm gì được ta!",
+   "tag": "laughing",
+   "gap": 0.2
+  },
+  {
+   "id": "b9",
+   "who": "COC",
+   "text": "Đứa nào hát trêu bà đấy?!",
+   "tag": "furious, shouting",
+   "gap": 1.9
+  },
+  {
+   "id": "b10",
+   "who": "CHOAT",
+   "text": "Ối! Đau quá!",
+   "tag": "screaming in pain",
+   "gap": 1.3
+  },
+  {
+   "id": "b11",
+   "who": "CHOAT",
+   "text": "Anh nhớ lấy: ở đời mà có thói hung hăng bậy bạ, có óc mà không biết nghĩ, sớm muộn rồi cũng mang vạ vào mình đấy.",
+   "tag": "dying, gentle, slow",
+   "gap": 0.6
+  },
+  {
+   "id": "b12",
+   "who": "SYS",
+   "text": "Bài học: hung hăng bậy bạ, sớm muộn cũng mang vạ.",
+   "gap": 0.45
+  },
+  {
+   "id": "b13",
+   "who": "SYS",
+   "text": "Câu hỏi nhanh: lời trăn trối của Choắt nhắn nhủ điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "b14",
+   "who": "SYS",
+   "text": "A: Cứ đào ngách thông hang.",
+   "gap": 0.2
+  },
+  {
+   "id": "b15",
+   "who": "SYS",
+   "text": "B: Đừng hung hăng bậy bạ, kẻo mang vạ.",
+   "gap": 0.2
+  },
+  {
+   "id": "b16",
+   "who": "SYS",
+   "text": "C: Hãy trả thù chị Cốc.",
+   "gap": 0.45
+  },
+  {
+   "id": "b17",
+   "who": "SYS",
+   "text": "Đáp án ở bình luận ghim. Tập sau: Chị Cốc."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "global": [
+   "dramatic orchestral",
+   "children's literary cartoon",
+   "cinematic",
+   "instrumental"
+  ],
+  "neg": [
+   "vocals",
+   "electronic dance",
+   "rock",
+   "pop"
+  ],
+  "sections": [
+   {
+    "name": "system boot",
+    "to": "b2@1.0",
+    "styles": [
+     "mysterious",
+     "soft digital pulses",
+     "low drone",
+     "tense strings"
+    ],
+    "neg": [
+     "loud drums"
+    ]
+   },
+   {
+    "name": "frail and lonely",
+    "to": "b6",
+    "styles": [
+     "sparse solo clarinet",
+     "soft pizzicato",
+     "lonely and fragile",
+     "gentle sadness"
+    ],
+    "neg": [
+     "loud drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "trouble brewing",
+    "to": "b9",
+    "styles": [
+     "sneaky pizzicato",
+     "mocking staccato woodwinds",
+     "growing unease"
+    ],
+    "neg": [
+     "sad"
+    ]
+   },
+   {
+    "name": "rage and dread",
+    "to": "b10",
+    "styles": [
+     "menacing timpani",
+     "tremolo strings",
+     "brass stabs",
+     "building dread",
+     "huge climax"
+    ],
+    "neg": [
+     "cheerful",
+     "comic"
+    ]
+   },
+   {
+    "name": "impact and silence",
+    "to": "b11@0.6",
+    "styles": [
+     "sudden hush",
+     "single low sustained note fading",
+     "sparse and empty"
+    ],
+    "neg": [
+     "drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "last words",
+    "to": "b13",
+    "styles": [
+     "solo cello",
+     "slow piano",
+     "mournful and tender",
+     "heartbreaking"
+    ],
+    "neg": [
+     "drums",
+     "brass"
+    ]
+   },
+   {
+    "name": "quiz reflection",
+    "to": "b17",
+    "styles": [
+     "gentle strings",
+     "curious light pizzicato",
+     "hopeful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [
+     "warm soft resolve",
+     "gentle anticipation"
+    ],
+    "neg": [
+     "drums"
+    ]
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "b1",
+   0.0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "b2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "b1@1.0",
+   0.55,
+   0.55
+  ],
+  [
+   "boing",
+   "b1@1.0",
+   0.6,
+   0.45
+  ],
+  [
+   "whoosh",
+   "b3",
+   -0.9,
+   0.5
+  ],
+  [
+   "cough",
+   "b3",
+   1.0,
+   0.35
+  ],
+  [
+   "heartbeat",
+   "b6",
+   0.0,
+   0.6
+  ],
+  [
+   "eagle",
+   "b9",
+   -0.25,
+   0.5
+  ],
+  [
+   "heartbeat",
+   "b9",
+   1.1,
+   0.7
+  ],
+  [
+   "heartbeat",
+   "b9",
+   1.9,
+   0.75
+  ],
+  [
+   "riser",
+   "b10",
+   -3.0,
+   0.55
+  ],
+  [
+   "peck",
+   "b10",
+   0.0,
+   0.95
+  ],
+  [
+   "impact_boom",
+   "b10",
+   0.0,
+   0.6
+  ],
+  [
+   "cough",
+   "b10",
+   0.9,
+   0.4
+  ],
+  [
+   "ui_panel",
+   "b12",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "b13",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "b17@1.0",
+   -0.9,
+   0.7
+  ]
+ ],
+ "thumb_at": "b9@0.4",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ }
+}

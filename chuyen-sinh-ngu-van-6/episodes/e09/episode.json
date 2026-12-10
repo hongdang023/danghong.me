@@ -1,0 +1,407 @@
+{
+ "id": "e09",
+ "n": 9,
+ "slug": "thanh-giong",
+ "chip": "Tập 9 · Thánh Gióng",
+ "title": "Tỉnh dậy, tôi thành Thánh Gióng: ba tuổi chưa nói được, làm sao cứu nước?",
+ "description": "Hoạt hình ngắn về truyền thuyết \"Thánh Gióng\" (Ngữ văn 6): người anh hùng đánh giặc cứu nước, không màng danh lợi. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#ThánhGióng",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Gióng đánh giặc xong cởi giáp bay về trời: người anh hùng hi sinh vì đất nước, không màng danh lợi. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "id": "hero",
+   "type": "giong",
+   "x": 540,
+   "y": 820,
+   "scale": 0.7,
+   "show": false
+  },
+  {
+   "id": "ba",
+   "type": "grandma",
+   "x": 1500,
+   "y": 820,
+   "scale": 0.8
+  },
+  {
+   "id": "giac1",
+   "type": "giac",
+   "x": -300,
+   "y": 900,
+   "scale": 0.45
+  },
+  {
+   "id": "giac2",
+   "type": "giac",
+   "x": -500,
+   "y": 930,
+   "scale": 0.45
+  },
+  {
+   "id": "ngua",
+   "type": "ngua",
+   "x": 540,
+   "y": -500,
+   "scale": 0.9
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "SỨC MẠNH",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "THÁNH GIÓNG",
+     "s": 88,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Ba tuổi, chưa nói được lời nào",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Cứu nước",
+     "s": 84,
+     "dy": 150
+    },
+    {
+     "t": "Giặc Ân đã tới bờ cõi",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Anh hùng",
+     "s": 90,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "đánh giặc cứu nước,",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "không màng danh lợi.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Gióng cởi giáp bay về trời",
+   "thể hiện điều gì?"
+  ],
+  "opts": [
+   "Gióng mệt",
+   "Hy sinh, không màng danh lợi",
+   "Gióng sợ nhà vua"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "grandma",
+  "label": "Bà mẹ"
+ },
+ "lines": [
+  {
+   "id": "i1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là Thánh Gióng. Ba tuổi, bạn chưa nói được một lời.",
+   "gap": 0.35
+  },
+  {
+   "id": "i2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: cứu nước khỏi giặc Ân.",
+   "gap": 0.4
+  },
+  {
+   "id": "i3",
+   "who": "ME",
+   "text": "Con ơi, giặc Ân đã đến bờ cõi. Sứ giả nhà vua đang tìm người tài.",
+   "gap": 0.5
+  },
+  {
+   "id": "i4",
+   "who": "HERO",
+   "text": "Mẹ ơi, mẹ mời sứ giả vào đây!",
+   "gap": 0.3
+  },
+  {
+   "id": "i5",
+   "who": "HERO",
+   "text": "Xin cho con ngựa sắt, roi sắt và áo giáp sắt. Con sẽ phá tan giặc!",
+   "gap": 1.8
+  },
+  {
+   "id": "i6",
+   "who": "SYS2",
+   "text": "Cả làng góp gạo nuôi Gióng. Gióng vươn vai, thành tráng sĩ.",
+   "gap": 2.0
+  },
+  {
+   "id": "i7",
+   "who": "HERO",
+   "text": "Ta là Thánh Gióng! Giặc Ân, đền tội đi!",
+   "gap": 0.4
+  },
+  {
+   "id": "i8",
+   "who": "SYS2",
+   "text": "Giặc tan. Gióng cởi áo giáp, bay về trời, không màng danh lợi.",
+   "gap": 0.5
+  },
+  {
+   "id": "i9",
+   "who": "SYS2",
+   "text": "Bài học: người anh hùng đánh giặc cứu nước, không màng danh lợi.",
+   "gap": 0.5
+  },
+  {
+   "id": "i10",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: Gióng cởi giáp bay về trời thể hiện điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "i11",
+   "who": "SYS2",
+   "text": "A: Gióng mệt.",
+   "gap": 0.2
+  },
+  {
+   "id": "i12",
+   "who": "SYS2",
+   "text": "B: Hy sinh vì nước, không màng danh lợi.",
+   "gap": 0.2
+  },
+  {
+   "id": "i13",
+   "who": "SYS2",
+   "text": "C: Gióng sợ nhà vua.",
+   "gap": 0.45
+  },
+  {
+   "id": "i14",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Tập sau: Bà mẹ."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "i3",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "village",
+    "to": "i6",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "i8",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "ascend",
+    "to": "i9",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "i10",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "i14",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/plain.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/theme.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "i1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "i2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "i1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "whoosh",
+   "i4",
+   -0.4,
+   0.4
+  ],
+  [
+   "riser",
+   "i6",
+   -0.5,
+   0.5
+  ],
+  [
+   "rumble",
+   "i6",
+   0.8,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "i6",
+   1.4,
+   0.5
+  ],
+  [
+   "metal_clang",
+   "i7",
+   0.9,
+   0.6
+  ],
+  [
+   "thunder",
+   "i7",
+   0.2,
+   0.4
+  ],
+  [
+   "magic_chime",
+   "i8",
+   1.0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "i9",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "i10",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "i14@1.0",
+   -0.9,
+   0.7
+  ]
+ ],
+ "thumb_at": "i6@0.8",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

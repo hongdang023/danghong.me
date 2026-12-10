@@ -1,0 +1,155 @@
+{
+ "id": "e18",
+ "n": 18,
+ "slug": "chan-tinh",
+ "chip": "Chằn tinh",
+ "grade": 6,
+ "tag": "ThạchSanh",
+ "work": "truyện cổ tích \"Thạch Sanh\"",
+ "pov": "chằn tinh",
+ "title": "Tỉnh dậy, tôi thành chằn tinh: ai cũng sợ bạn, nhưng bạn có thắng được người ngay thẳng?",
+ "answer_note": "Niêu cơm thần của Thạch Sanh thể hiện lòng nhân đạo, yêu hòa bình; cái ác bị trừng trị.",
+ "hero": {
+  "type": "chan",
+  "x": 420,
+  "y": 830,
+  "scale": 1.0
+ },
+ "chars": [
+  {
+   "id": "ts",
+   "type": "sanh",
+   "x": 1500,
+   "y": 830,
+   "scale": 0.8,
+   "enter": [
+    "s2",
+    900,
+    830
+   ]
+  }
+ ],
+ "meter": {
+  "label": "HUNG DỮ"
+ },
+ "alert": {
+  "name": "CHẰN TINH",
+  "size": 80,
+  "sub": "Ai cũng sợ bạn",
+  "say": "chằn tinh",
+  "say2": "Ai cũng sợ bạn."
+ },
+ "quest": {
+  "title": "Giữ miếu",
+  "size": 70,
+  "sub": "Chẳng ai dám vào",
+  "say": "giữ miếu, ăn thịt người."
+ },
+ "lesson": [
+  "Cái ác",
+  "bị trừng trị,",
+  "nhân đạo, hòa bình."
+ ],
+ "lesson_keys": [
+  "cái",
+  "bị",
+  "lòng"
+ ],
+ "lesson_say": "cái ác bị trừng trị, lòng nhân đạo và yêu hòa bình thắng bạo lực.",
+ "quiz": {
+  "q": [
+   "Niêu cơm thần",
+   "thể hiện điều gì?"
+  ],
+  "say": "niêu cơm thần của Thạch Sanh thể hiện điều gì?",
+  "opts": [
+   "Nồi cơm phép lạ",
+   "Nhân đạo, yêu hòa bình",
+   "Thạch Sanh giàu có"
+  ],
+  "opts_say": [
+   "Nồi cơm phép lạ.",
+   "Lòng nhân đạo, yêu hòa bình.",
+   "Thạch Sanh giàu có."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Hẹn gặp lại"
+ },
+ "next_say": "Hết Màn 6. Cảm ơn bạn đã chuyển sinh cùng NGUVAN12.",
+ "next_key": "Cảm",
+ "story": [
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là chằn tinh, ta ăn thịt người. Ai cũng sợ ta!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Thạch Sanh dũng cảm đánh chằn tinh, cứu dân lành.",
+   "gap": 1.8
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Ta thua rồi... Cái ác không thắng nổi người ngay thẳng!",
+   "gap": 1.6
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Sau này, quân mười tám nước kéo đến. Thạch Sanh không đánh, chỉ đãi họ niêu cơm thần."
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Ăn mãi không hết, họ xin hàng. Đó là lòng nhân đạo, yêu hòa bình."
+  }
+ ],
+ "peak": "s3",
+ "music": [
+  {
+   "name": "a",
+   "to": "s2",
+   "track": "dragon"
+  },
+  {
+   "name": "peak",
+   "to": "s4",
+   "track": "theme"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s3",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s3",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s1",
+   25
+  ],
+  [
+   "s2",
+   60
+  ]
+ ]
+}

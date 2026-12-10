@@ -1,0 +1,174 @@
+{
+ "id": "e15",
+ "n": 15,
+ "slug": "thach-sanh",
+ "chip": "Thạch Sanh",
+ "grade": 6,
+ "tag": "ThạchSanh",
+ "work": "truyện cổ tích \"Thạch Sanh\"",
+ "pov": "Thạch Sanh",
+ "title": "Tỉnh dậy, tôi thành Thạch Sanh: bạn có dám canh miếu thay anh?",
+ "answer_note": "Chiến thắng của Thạch Sanh gửi gắm ước mơ cái thiện thắng cái ác.",
+ "hero": {
+  "type": "sanh",
+  "x": 420,
+  "y": 830,
+  "scale": 0.8
+ },
+ "chars": [
+  {
+   "id": "lt",
+   "type": "lythong",
+   "x": 1500,
+   "y": 830,
+   "scale": 0.8,
+   "enter": [
+    "s2",
+    900,
+    830
+   ],
+   "exit": "s3"
+  },
+  {
+   "id": "cm",
+   "type": "chan",
+   "x": 1500,
+   "y": 830,
+   "scale": 1.0,
+   "enter": [
+    "s3",
+    900,
+    830
+   ]
+  }
+ ],
+ "meter": {
+  "label": "DŨNG KHÍ"
+ },
+ "alert": {
+  "name": "THẠCH SANH",
+  "size": 80,
+  "sub": "Bạn nghèo nhưng hiền lành",
+  "say": "Thạch Sanh",
+  "say2": "Bạn sống dưới gốc đa, nghèo nhưng hiền lành."
+ },
+ "quest": {
+  "title": "Trừ hại cho dân",
+  "size": 70,
+  "sub": "Chằn tinh đang chờ trong miếu",
+  "say": "trừ hại cho dân."
+ },
+ "lesson": [
+  "Ở hiền",
+  "gặp lành,",
+  "cái thiện thắng cái ác."
+ ],
+ "lesson_keys": [
+  "ở",
+  "gặp",
+  "cái"
+ ],
+ "lesson_say": "ở hiền gặp lành, cái thiện thắng cái ác.",
+ "quiz": {
+  "q": [
+   "Chiến thắng của Thạch Sanh",
+   "gửi gắm ước mơ gì?"
+  ],
+  "say": "chiến thắng của Thạch Sanh gửi gắm ước mơ gì?",
+  "opts": [
+   "Được làm vua",
+   "Cái thiện thắng cái ác",
+   "Có nhiều phép thuật"
+  ],
+  "opts_say": [
+   "Được làm vua.",
+   "Cái thiện thắng cái ác.",
+   "Có nhiều phép thuật."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "lythong",
+  "label": "Lý Thông"
+ },
+ "next_say": "Tập sau: Lý Thông.",
+ "next_key": "Tập",
+ "story": [
+  {
+   "id": "s1",
+   "who": "HERO",
+   "text": "Ta là Thạch Sanh, sống dưới gốc đa. Ta nghèo nhưng hiền lành."
+  },
+  {
+   "id": "s2",
+   "who": "GIAN",
+   "text": "Anh Sanh ơi, đi canh miếu thờ thay em nhé!",
+   "char": "lt"
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Trong miếu có chằn tinh ăn thịt người. Thạch Sanh dũng cảm ra tay.",
+   "gap": 1.8
+  },
+  {
+   "id": "s4",
+   "who": "HERO",
+   "text": "Ta không sợ ngươi! Ta sẽ trừ hại cho dân!",
+   "gap": 1.6
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Chằn tinh chết. Thạch Sanh còn diệt đại bàng, cứu công chúa."
+  },
+  {
+   "id": "s6",
+   "who": "HERO",
+   "text": "Ta sống ngay thẳng, cái thiện sẽ thắng cái ác."
+  }
+ ],
+ "peak": "s4",
+ "music": [
+  {
+   "name": "a",
+   "to": "s3",
+   "track": "fairy"
+  },
+  {
+   "name": "peak",
+   "to": "s5",
+   "track": "theme"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s4",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s4",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s2",
+   25
+  ],
+  [
+   "s3",
+   55
+  ]
+ ]
+}

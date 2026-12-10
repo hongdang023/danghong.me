@@ -1,0 +1,7 @@
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s0.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s1.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s2.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s3.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s4.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s5.wav'
+file '/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e16_kho/s6.wav'

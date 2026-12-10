@@ -1,0 +1,355 @@
+{
+ "id": "e18",
+ "n": 18,
+ "slug": "chan-tinh",
+ "chip": "Tập 18 · Chằn tinh",
+ "title": "Tỉnh dậy, tôi thành chằn tinh: ai cũng sợ bạn, nhưng bạn có thắng được người ngay thẳng?",
+ "description": "Hoạt hình ngắn về truyện cổ tích \"Thạch Sanh\" (Ngữ văn 6), nhìn từ chằn tinh. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#ThạchSanh",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Niêu cơm thần của Thạch Sanh thể hiện lòng nhân đạo, yêu hòa bình; cái ác bị trừng trị. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "chan",
+   "x": 420,
+   "y": 830,
+   "scale": 1.0,
+   "id": "hero",
+   "show": false
+  },
+  {
+   "id": "ts",
+   "type": "sanh",
+   "x": 1500,
+   "y": 830,
+   "scale": 0.8,
+   "enter": [
+    "s2",
+    900,
+    830
+   ]
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "HUNG DỮ",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "CHẰN TINH",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Ai cũng sợ bạn",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Giữ miếu",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Chẳng ai dám vào",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Cái ác",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "bị trừng trị,",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "nhân đạo, hòa bình.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Niêu cơm thần",
+   "thể hiện điều gì?"
+  ],
+  "opts": [
+   "Nồi cơm phép lạ",
+   "Nhân đạo, yêu hòa bình",
+   "Thạch Sanh giàu có"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Hẹn gặp lại"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là chằn tinh. Ai cũng sợ bạn.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: giữ miếu, ăn thịt người.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là chằn tinh, ta ăn thịt người. Ai cũng sợ ta!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Thạch Sanh dũng cảm đánh chằn tinh, cứu dân lành.",
+   "gap": 1.8
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Ta thua rồi... Cái ác không thắng nổi người ngay thẳng!",
+   "gap": 1.6
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Sau này, quân mười tám nước kéo đến. Thạch Sanh không đánh, chỉ đãi họ niêu cơm thần."
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Ăn mãi không hết, họ xin hàng. Đó là lòng nhân đạo, yêu hòa bình."
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: cái ác bị trừng trị, lòng nhân đạo và yêu hòa bình thắng bạo lực.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: niêu cơm thần của Thạch Sanh thể hiện điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Nồi cơm phép lạ.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Lòng nhân đạo, yêu hòa bình.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Thạch Sanh giàu có.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Hết Màn 6. Cảm ơn bạn đã chuyển sinh cùng NGUVAN12."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s2",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s4",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/dragon.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/theme.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s3",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s3",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

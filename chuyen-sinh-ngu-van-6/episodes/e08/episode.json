@@ -1,0 +1,388 @@
+{
+ "id": "e08",
+ "n": 8,
+ "slug": "chi-chau-hoa-man",
+ "chip": "Tập 8 · Chị Châu Hòa Mãn",
+ "title": "Tỉnh dậy, tôi thành chị Châu Hòa Mãn: một buổi sáng ở giếng nước Cô Tô",
+ "description": "Hoạt hình ngắn về đoạn trích \"Cô Tô\" (Ngữ văn 6, Nguyễn Tuân), nhìn từ chị Châu Hòa Mãn: vẻ đẹp cuộc sống lao động bình dị trên đảo. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#CôTô",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Hình ảnh chị Châu Hòa Mãn gợi vẻ đẹp của cuộc sống lao động bình dị, khỏe khoắn của người dân đảo. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "sea",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "id": "hero",
+   "type": "mother",
+   "x": 300,
+   "y": 786,
+   "scale": 0.72,
+   "show": false
+  },
+  {
+   "id": "v1",
+   "type": "viewer",
+   "x": 1400,
+   "y": 900,
+   "scale": 0.42
+  },
+  {
+   "id": "v2",
+   "type": "viewer",
+   "x": 1600,
+   "y": 930,
+   "scale": 0.4
+  },
+  {
+   "id": "v3",
+   "type": "viewer",
+   "x": 1800,
+   "y": 910,
+   "scale": 0.44
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "NƯỚC NGỌT",
+  "color": "#6fb0cf"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "CHỊ CHÂU HÒA MÃN",
+     "s": 62,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Sáng nay, cả đảo cần nước ngọt",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Gánh nước về nhà",
+     "s": 72,
+     "dy": 150
+    },
+    {
+     "t": "Con nhỏ đang trên lưng bạn",
+     "s": 36,
+     "dy": 215,
+     "c": "#ffe08a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Lao động bình dị",
+     "s": 70,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "khỏe khoắn, đầm ấm",
+     "s": 56,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "trên đảo Cô Tô.",
+     "s": 56,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Hình ảnh chị Châu Hòa Mãn",
+   "gợi vẻ đẹp nào?"
+  ],
+  "opts": [
+   "Sự giàu sang",
+   "Lao động bình dị, khỏe khoắn",
+   "Cuộc sống nhàn rỗi"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 4"
+ },
+ "lines": [
+  {
+   "id": "h1",
+   "who": "SYS",
+   "text": "Cảnh báo! Bạn là chị Châu Hòa Mãn. Sáng nay, cả đảo cần nước ngọt.",
+   "gap": 0.35
+  },
+  {
+   "id": "h2",
+   "who": "SYS",
+   "text": "Nhiệm vụ: gánh nước về nhà.",
+   "gap": 0.4
+  },
+  {
+   "id": "h3",
+   "who": "HOAMAN",
+   "text": "Dậy sớm gánh nước thôi! Con ngoan, mẹ địu con đi nhé.",
+   "tag": "cheerful",
+   "gap": 0.3
+  },
+  {
+   "id": "h4",
+   "who": "HOAMAN",
+   "text": "Nước giếng ngọt lắm. Ai cũng đến lấy, cười nói rộn cả bãi.",
+   "tag": "warm, laughing",
+   "gap": 2.6
+  },
+  {
+   "id": "h5",
+   "who": "SYS",
+   "text": "Bài học: vẻ đẹp của cuộc sống lao động bình dị trên đảo.",
+   "gap": 0.5
+  },
+  {
+   "id": "h6",
+   "who": "SYS",
+   "text": "Câu hỏi nhanh: hình ảnh chị Châu Hòa Mãn gợi vẻ đẹp nào?",
+   "gap": 0.25
+  },
+  {
+   "id": "h7",
+   "who": "SYS",
+   "text": "A: Sự giàu sang.",
+   "gap": 0.2
+  },
+  {
+   "id": "h8",
+   "who": "SYS",
+   "text": "B: Lao động bình dị, khỏe khoắn.",
+   "gap": 0.2
+  },
+  {
+   "id": "h9",
+   "who": "SYS",
+   "text": "C: Cuộc sống nhàn rỗi.",
+   "gap": 0.45
+  },
+  {
+   "id": "h10",
+   "who": "SYS",
+   "text": "Đáp án ở bình luận ghim. Hết Màn 3, hẹn gặp ở Màn 4."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "global": [
+   "serene folk orchestral",
+   "island morning",
+   "children's literary cartoon",
+   "instrumental"
+  ],
+  "neg": [
+   "vocals",
+   "electronic dance",
+   "rock",
+   "pop"
+  ],
+  "sections": [
+   {
+    "name": "system boot",
+    "to": "h2@1.0",
+    "styles": [
+     "gentle digital shimmer",
+     "soft low drone",
+     "calm curiosity"
+    ],
+    "neg": [
+     "loud drums"
+    ]
+   },
+   {
+    "name": "joyful island folk",
+    "to": "h4",
+    "styles": [
+     "dan tranh zither",
+     "light hand percussion",
+     "bright and cheerful",
+     "bamboo flute"
+    ],
+    "neg": [
+     "sad",
+     "heavy drums"
+    ]
+   },
+   {
+    "name": "gathering swells then hush",
+    "to": "h5",
+    "styles": [
+     "warm strings swelling with community joy",
+     "flute and dan tranh rising",
+     "then a sudden hush with only soft waves"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "lesson",
+    "to": "h6",
+    "styles": [
+     "soft solo guitar",
+     "warm and thankful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "quiz reflection",
+    "to": "h10",
+    "styles": [
+     "gentle flute and pizzicato",
+     "curious and light",
+     "hopeful"
+    ],
+    "neg": [
+     "drums"
+    ]
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [
+     "warm soft resolve",
+     "gentle anticipation for the next chapter"
+    ],
+    "neg": [
+     "drums"
+    ]
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "h1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "h2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "h1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "wave",
+   "h2",
+   0.5,
+   0.3
+  ],
+  [
+   "magic_chime",
+   "h3",
+   0.1,
+   0.35
+  ],
+  [
+   "pop",
+   "h4",
+   0.8,
+   0.3
+  ],
+  [
+   "pop",
+   "h4",
+   1.6,
+   0.3
+  ],
+  [
+   "wave",
+   "h4@1.0",
+   0.3,
+   0.35
+  ],
+  [
+   "sparkle_wish",
+   "h5",
+   -0.2,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "h5",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "h6",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "h10@1.0",
+   -0.9,
+   0.7
+  ]
+ ],
+ "thumb_at": "h4@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "props_svg": "<g transform=\"translate(0 70)\"><g id=\"well\"><ellipse cx=\"800\" cy=\"1075\" rx=\"130\" ry=\"38\" class=\"ln\" style=\"fill:#b9b2a6\"/><path d=\"M670 1075 V1020 Q800 990 930 1020 V1075\" class=\"ln\" style=\"fill:#cfc8bb\"/><ellipse cx=\"800\" cy=\"1020\" rx=\"130\" ry=\"34\" class=\"ln\" style=\"fill:#6fb0cf\"/><path d=\"M690 1020 V900 M910 1020 V900 M680 905 H920\" class=\"ln\" stroke-width=\"10\"/></g></g>"
+}

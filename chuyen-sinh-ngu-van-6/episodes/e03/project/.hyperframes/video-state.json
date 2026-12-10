@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "historyId": "a56ebe94-88d3-4971-841c-1bf58db8aaca",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "compositions/captions.html": {
+      "hash": "5115d07ea01992c554f10a4c92d4b6f73de877901bcc6919054b1a0a82713d99",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/51/5115d07ea01992c554f10a4c92d4b6f73de877901bcc6919054b1a0a82713d99"
+    },
+    "compositions/story.html": {
+      "hash": "d6392ea069579554618eb57059e77fbdf6ebd480b9da9ed4165ea068fbfcf80c",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/d6/d6392ea069579554618eb57059e77fbdf6ebd480b9da9ed4165ea068fbfcf80c"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "fd9ae394614e168f22ec8a8e922ce8aaea06db271055157747edcf1e806745c5",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/fd/fd9ae394614e168f22ec8a8e922ce8aaea06db271055157747edcf1e806745c5"
+    },
+    "meta.json": {
+      "hash": "ca90eaadbee89692818ceb9509604952beba815475555e25cf25f4d0843581d0",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/ca/ca90eaadbee89692818ceb9509604952beba815475555e25cf25f4d0843581d0"
+    },
+    "package.json": {
+      "hash": "5d0a28739c4221a9e65d033fa7b1c935394bff6e52d7dd9cff7567245156c2ab",
+      "content": "/Users/danghong/.cache/hyperframes/history/a56ebe94-88d3-4971-841c-1bf58db8aaca/blobs/5d/5d0a28739c4221a9e65d033fa7b1c935394bff6e52d7dd9cff7567245156c2ab"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "86c555c1-3a9d-43b6-814e-50a5d55150cc"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "86c555c1-3a9d-43b6-814e-50a5d55150cc",
+        "scope": "project",
+        "report": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/checks/86c555c1-3a9d-43b6-814e-50a5d55150cc.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795493473111,
+        "contentHash": "ef3bd425a97d7a5b9d593fcf24c43275b510eb680037a9d132341ffcd69ab2cd",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-6"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-0",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-00-at-7.69s.png",
+        "time": 7.69,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "1e63f3ce6ddc992dbc9f6709db4f3b675fa7306caad75e620a99476fbfe9389a",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-1",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-01-at-13.02s.png",
+        "time": 13.02,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "1ac896572941b3d9f54b6a62ef8b9316623f0d47ccadbbf975dcc710a8b36acc",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-2",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-02-at-18.5s.png",
+        "time": 18.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "151cce3d79a3249cfed1e2629cca071c7fd7de3794fe2539f4f0ed2c3eae2ae9",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-3",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-03-at-21.41s.png",
+        "time": 21.41,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "f73719bb2fb6bab96705e9319a4bd0f55fef5bbc3262728dce0a40afb9d660ce",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-4",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-04-at-23.87s.png",
+        "time": 23.87,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "c595bfef5b4f1d34343b3d4b438eca4e625f56086b0011ee604a138d193e1938",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-5",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-05-at-28s.png",
+        "time": 28,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "661106e469059fa10bfa270030819abff3c23654d70f266d587b5aec37990260",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6fcbffff-fdeb-48e8-b7f9-39ec09aa7111-6",
+        "image": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/project/.hyperframes/artifacts/snapshots/ea12b14e-472a-484f-abc6-4a23e4c2171d/frame-06-at-50.77s.png",
+        "time": 50.77,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795493483483,
+        "contentHash": "1ce8e8b38a8a3696f351cb376d3144f58db2e51a303ec26e5dce0259fb967636",
+        "revision": null,
+        "inputFingerprint": "fd09bce75203f90cb58f93709aaa43725156b2c8d2c26b0347ee193d9e7f0895",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "c5aab6e5-e45c-49c7-9d1d-c4fe4b02ded1",
+      "completedAt": 1795493592963,
+      "output": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/episodes/e03/raw_video.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

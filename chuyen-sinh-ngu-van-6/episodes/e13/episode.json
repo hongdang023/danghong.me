@@ -1,0 +1,343 @@
+{
+ "id": "e13",
+ "n": 13,
+ "slug": "thuy-tinh",
+ "chip": "Tập 13 · Thủy Tinh",
+ "title": "Tỉnh dậy, tôi thành Thủy Tinh: năm nào cũng dâng nước, bạn có thắng được không?",
+ "description": "Hoạt hình ngắn về truyền thuyết \"Sơn Tinh, Thủy Tinh\" (Ngữ văn 6), nhìn từ Thủy Tinh. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#ThủyTinh",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Hình ảnh Thủy Tinh dâng nước hằng năm giải thích hiện tượng lũ lụt hằng năm. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "thuytinh",
+   "x": 380,
+   "y": 820,
+   "scale": 0.8,
+   "id": "hero",
+   "show": false
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "NƯỚC LŨ",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "THỦY TINH",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Bạn đến muộn, mất cả công chúa",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Giành lại công chúa",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Bạn rất tức giận",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Thần thoại",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "giải thích lũ lụt",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "hằng năm.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Thủy Tinh dâng nước hằng năm",
+   "giải thích điều gì?"
+  ],
+  "opts": [
+   "Triều cường ban đêm",
+   "Hiện tượng lũ lụt hằng năm",
+   "Núi lở"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "vua",
+  "label": "Vua Hùng"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là Thủy Tinh. Bạn đến muộn, mất cả công chúa.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: giành lại công chúa.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "ONG",
+   "text": "Ta là Thủy Tinh, chúa vùng nước thẳm. Ta đến muộn, mất cả công chúa!"
+  },
+  {
+   "id": "s2",
+   "who": "SYS2",
+   "text": "Thủy Tinh tức giận, hô mưa gọi gió, dâng nước đánh Sơn Tinh.",
+   "gap": 1.8
+  },
+  {
+   "id": "s3",
+   "who": "ONG",
+   "text": "Dâng lên! Nước ngập đồng ruộng, ngập cả thành!"
+  },
+  {
+   "id": "s4",
+   "who": "SYS2",
+   "text": "Nhưng nước dâng cao bao nhiêu, đồi núi cũng cao lên bấy nhiêu.",
+   "gap": 0.5
+  },
+  {
+   "id": "s5",
+   "who": "ONG",
+   "text": "Ta thua rồi... Năm nào ta cũng sẽ quay lại!"
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: người xưa giải thích lũ lụt hằng năm bằng hình ảnh thần thoại.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: hình ảnh Thủy Tinh dâng nước hằng năm giải thích điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Triều cường ban đêm.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Hiện tượng lũ lụt hằng năm.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Núi lở.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Tập sau: Vua Hùng."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s2",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s4",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/dragon.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s3",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s3",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

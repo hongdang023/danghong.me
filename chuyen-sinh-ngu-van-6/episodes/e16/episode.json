@@ -1,0 +1,349 @@
+{
+ "id": "e16",
+ "n": 16,
+ "slug": "ly-thong",
+ "chip": "Tập 16 · Lý Thông",
+ "title": "Tỉnh dậy, tôi thành Lý Thông: tham lam có được lợi không?",
+ "description": "Hoạt hình ngắn về truyện cổ tích \"Thạch Sanh\" (Ngữ văn 6), nhìn từ Lý Thông. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#LýThông",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Kết cục của Lý Thông: kẻ gian ác, tham lam sẽ bị trừng phạt. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "lythong",
+   "x": 420,
+   "y": 830,
+   "scale": 0.8,
+   "id": "hero",
+   "show": false
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "THAM LAM",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "LÝ THÔNG",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Bạn kết nghĩa chỉ để lợi dụng",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Cướp công",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Đừng để bị lộ",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Gian ác,",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "tham lam",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "bị trừng phạt.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Kết cục của Lý Thông",
+   "cho thấy điều gì?"
+  ],
+  "opts": [
+   "Phép lạ có thật",
+   "Kẻ gian ác bị trừng phạt",
+   "Lý Thông kém may mắn"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "congchua",
+  "label": "Công chúa"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là Lý Thông. Bạn kết nghĩa anh em chỉ để lợi dụng.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: cướp công mà không bị lộ.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "GIAN",
+   "text": "Ta là Lý Thông. Ta kết nghĩa với Thạch Sanh, chỉ để lợi dụng."
+  },
+  {
+   "id": "s2",
+   "who": "GIAN",
+   "text": "Đến lượt ta nộp mạng cho chằn tinh? Ta lừa Thạch Sanh đi thay!"
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Thạch Sanh giết chằn tinh. Lý Thông cướp công, nhận mình là người diệt chằn tinh.",
+   "gap": 0.4
+  },
+  {
+   "id": "s4",
+   "who": "GIAN",
+   "text": "Công lao này là của ta! Ta sẽ làm quan to!",
+   "gap": 1.8
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Sự thật bị phơi bày. Lý Thông bị sét đánh, hóa thành bọ hung.",
+   "gap": 1.6
+  },
+  {
+   "id": "s6",
+   "who": "GIAN",
+   "text": "Ta tham lam, gian ác, nên mới ra nông nỗi này."
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: kẻ gian ác, tham lam sẽ bị trừng phạt.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: kết cục của Lý Thông cho thấy điều gì?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Phép lạ có thật.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Kẻ gian ác, tham lam bị trừng phạt.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Lý Thông kém may mắn.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Tập sau: Công chúa."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s4",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s6",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/plain.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/dragon.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s5",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s5",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

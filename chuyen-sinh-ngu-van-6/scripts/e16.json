@@ -1,0 +1,148 @@
+{
+ "id": "e16",
+ "n": 16,
+ "slug": "ly-thong",
+ "chip": "Lý Thông",
+ "grade": 6,
+ "tag": "LýThông",
+ "work": "truyện cổ tích \"Thạch Sanh\"",
+ "pov": "Lý Thông",
+ "title": "Tỉnh dậy, tôi thành Lý Thông: tham lam có được lợi không?",
+ "answer_note": "Kết cục của Lý Thông: kẻ gian ác, tham lam sẽ bị trừng phạt.",
+ "hero": {
+  "type": "lythong",
+  "x": 420,
+  "y": 830,
+  "scale": 0.8
+ },
+ "chars": [],
+ "meter": {
+  "label": "THAM LAM"
+ },
+ "alert": {
+  "name": "LÝ THÔNG",
+  "size": 80,
+  "sub": "Bạn kết nghĩa chỉ để lợi dụng",
+  "say": "Lý Thông",
+  "say2": "Bạn kết nghĩa anh em chỉ để lợi dụng."
+ },
+ "quest": {
+  "title": "Cướp công",
+  "size": 70,
+  "sub": "Đừng để bị lộ",
+  "say": "cướp công mà không bị lộ."
+ },
+ "lesson": [
+  "Gian ác,",
+  "tham lam",
+  "bị trừng phạt."
+ ],
+ "lesson_keys": [
+  "kẻ",
+  "tham",
+  "bị"
+ ],
+ "lesson_say": "kẻ gian ác, tham lam sẽ bị trừng phạt.",
+ "quiz": {
+  "q": [
+   "Kết cục của Lý Thông",
+   "cho thấy điều gì?"
+  ],
+  "say": "kết cục của Lý Thông cho thấy điều gì?",
+  "opts": [
+   "Phép lạ có thật",
+   "Kẻ gian ác bị trừng phạt",
+   "Lý Thông kém may mắn"
+  ],
+  "opts_say": [
+   "Phép lạ có thật.",
+   "Kẻ gian ác, tham lam bị trừng phạt.",
+   "Lý Thông kém may mắn."
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "congchua",
+  "label": "Công chúa"
+ },
+ "next_say": "Tập sau: Công chúa.",
+ "next_key": "Tập",
+ "story": [
+  {
+   "id": "s1",
+   "who": "GIAN",
+   "text": "Ta là Lý Thông. Ta kết nghĩa với Thạch Sanh, chỉ để lợi dụng."
+  },
+  {
+   "id": "s2",
+   "who": "GIAN",
+   "text": "Đến lượt ta nộp mạng cho chằn tinh? Ta lừa Thạch Sanh đi thay!"
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Thạch Sanh giết chằn tinh. Lý Thông cướp công, nhận mình là người diệt chằn tinh.",
+   "gap": 0.4
+  },
+  {
+   "id": "s4",
+   "who": "GIAN",
+   "text": "Công lao này là của ta! Ta sẽ làm quan to!",
+   "gap": 1.8
+  },
+  {
+   "id": "s5",
+   "who": "SYS2",
+   "text": "Sự thật bị phơi bày. Lý Thông bị sét đánh, hóa thành bọ hung.",
+   "gap": 1.6
+  },
+  {
+   "id": "s6",
+   "who": "GIAN",
+   "text": "Ta tham lam, gian ác, nên mới ra nông nỗi này."
+  }
+ ],
+ "peak": "s5",
+ "music": [
+  {
+   "name": "a",
+   "to": "s4",
+   "track": "plain"
+  },
+  {
+   "name": "peak",
+   "to": "s6",
+   "track": "dragon"
+  },
+  {
+   "name": "end",
+   "to": "L",
+   "track": "farewell"
+  }
+ ],
+ "sfx": [
+  [
+   "riser",
+   "s5",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s5",
+   0,
+   0.5
+  ]
+ ],
+ "beats": "",
+ "meter_steps": [
+  [
+   "s2",
+   30
+  ],
+  [
+   "s4",
+   70
+  ]
+ ]
+}

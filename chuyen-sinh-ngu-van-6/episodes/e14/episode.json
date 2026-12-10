@@ -1,0 +1,343 @@
+{
+ "id": "e14",
+ "n": 14,
+ "slug": "vua-hung",
+ "chip": "Tập 14 · Vua Hùng",
+ "title": "Tỉnh dậy, tôi thành Vua Hùng: hai vị thần cùng cầu hôn, bạn chọn ai?",
+ "description": "Hoạt hình ngắn về truyền thuyết \"Sơn Tinh, Thủy Tinh\" (Ngữ văn 6), nhìn từ Vua Hùng. Có câu hỏi kiểm tra nhanh cuối video. Một số lời thoại được dựng lại cho hoạt hình. Giọng đọc và nhạc được tạo bằng AI. Thêm bài chia sẻ tại nguvan12.com",
+ "hashtags": [
+  "#ngữvăn",
+  "#VuaHùng",
+  "#ngữvăn6",
+  "#họcvăn"
+ ],
+ "pinned": "Đáp án: B. Truyện phản ánh công cuộc trị thủy, bảo vệ mùa màng và dựng nước của cha ông. Bạn chọn đáp án nào? Thêm bài chia sẻ tại nguvan12.com",
+ "bg": "meadow",
+ "gap": 0.24,
+ "tail": 0.7,
+ "voice_settings": {
+  "stability": 0.5
+ },
+ "voice_lufs": -19.0,
+ "chars": [
+  {
+   "id": "tron",
+   "type": "tron",
+   "x": 540,
+   "y": 900,
+   "scale": 0.62
+  },
+  {
+   "type": "vua",
+   "x": 380,
+   "y": 820,
+   "scale": 0.8,
+   "id": "hero",
+   "show": false
+  }
+ ],
+ "meter": {
+  "id": "k",
+  "label": "ĐÊ ĐIỀU",
+  "color": "#ff8e5a"
+ },
+ "panels": [
+  {
+   "id": "alert",
+   "kind": "alert",
+   "header": "CẢNH BÁO HỆ THỐNG",
+   "h": 300,
+   "lines": [
+    {
+     "t": "Bạn vừa trùng sinh thành",
+     "s": 42,
+     "dy": 125
+    },
+    {
+     "t": "VUA HÙNG",
+     "s": 80,
+     "dy": 215,
+     "c": "#ffd84d"
+    },
+    {
+     "t": "Hai vị thần cùng cầu hôn",
+     "s": 34,
+     "dy": 272,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "quest",
+   "kind": "quest",
+   "header": "NHIỆM VỤ MỚI",
+   "h": 250,
+   "lines": [
+    {
+     "t": "Giữ yên bờ cõi",
+     "s": 70,
+     "dy": 150
+    },
+    {
+     "t": "Nước lũ năm nào cũng về",
+     "s": 36,
+     "dy": 215,
+     "c": "#ff9a9a"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "kind": "info",
+   "header": "BÀI HỌC",
+   "h": 300,
+   "lines": [
+    {
+     "id": "l1",
+     "t": "Trị thủy",
+     "s": 80,
+     "dy": 150,
+     "c": "#ffd84d"
+    },
+    {
+     "id": "l2",
+     "t": "bảo vệ mùa màng",
+     "s": 54,
+     "dy": 218
+    },
+    {
+     "id": "l3",
+     "t": "và dựng nước.",
+     "s": 54,
+     "dy": 280,
+     "c": "#ff9a9a"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "q": [
+   "Truyện phản ánh",
+   "công cuộc nào của cha ông?"
+  ],
+  "opts": [
+   "Mở chợ buôn bán",
+   "Trị thủy và dựng nước",
+   "Đi buôn xa"
+  ],
+  "answer": "B"
+ },
+ "next": {
+  "type": "tron",
+  "label": "Màn 6"
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "who": "SYS2",
+   "text": "Cảnh báo! Bạn là Vua Hùng. Hai vị thần cùng cầu hôn con gái bạn.",
+   "gap": 0.35
+  },
+  {
+   "id": "H2",
+   "who": "SYS2",
+   "text": "Nhiệm vụ: giữ yên bờ cõi.",
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "who": "VUA",
+   "text": "Ta là Vua Hùng. Con gái ta đến tuổi lấy chồng, hai vị thần cùng cầu hôn."
+  },
+  {
+   "id": "s2",
+   "who": "VUA",
+   "text": "Ai mang sính lễ đến trước, ta gả con gái cho người đó."
+  },
+  {
+   "id": "s3",
+   "who": "SYS2",
+   "text": "Sơn Tinh đến trước. Thủy Tinh dâng nước đánh, năm nào cũng vậy.",
+   "gap": 1.8
+  },
+  {
+   "id": "s4",
+   "who": "VUA",
+   "text": "Dân ta phải đắp đê, giữ ruộng, giữ làng!",
+   "gap": 1.6
+  },
+  {
+   "id": "s5",
+   "who": "VUA",
+   "text": "Ta cùng dân trị thủy, dựng nước."
+  },
+  {
+   "id": "L",
+   "who": "SYS2",
+   "text": "Bài học: cha ông trị thủy, bảo vệ mùa màng và dựng nước.",
+   "gap": 0.5
+  },
+  {
+   "id": "Q",
+   "who": "SYS2",
+   "text": "Câu hỏi nhanh: truyện phản ánh công cuộc nào của cha ông?",
+   "gap": 0.25
+  },
+  {
+   "id": "QA",
+   "who": "SYS2",
+   "text": "A: Mở chợ buôn bán.",
+   "gap": 0.2
+  },
+  {
+   "id": "QB",
+   "who": "SYS2",
+   "text": "B: Trị thủy, bảo vệ mùa màng và dựng nước.",
+   "gap": 0.2
+  },
+  {
+   "id": "QC",
+   "who": "SYS2",
+   "text": "C: Đi buôn xa.",
+   "gap": 0.45
+  },
+  {
+   "id": "X",
+   "who": "SYS2",
+   "text": "Đáp án ở bình luận ghim. Hết Màn 5, hẹn gặp ở Màn 6."
+  }
+ ],
+ "score": {
+  "volume": 0.5,
+  "sections": [
+   {
+    "name": "boot",
+    "to": "H2@1.0",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "a",
+    "to": "s3",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "peak",
+    "to": "s5",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "end",
+    "to": "L",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "lesson",
+    "to": "Q",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "quiz",
+    "to": "X",
+    "styles": [],
+    "neg": []
+   },
+   {
+    "name": "outro",
+    "to": "end",
+    "styles": [],
+    "neg": []
+   }
+  ],
+  "kho": [
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3"
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/mountain.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 0
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/water.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/intro.mp3",
+    "ss": 30
+   },
+   {
+    "file": "/Users/danghong/Documents/Game/Con Rong Chau Tien/public/music/farewell.mp3",
+    "ss": 50
+   }
+  ]
+ },
+ "music": [],
+ "sfx": [
+  [
+   "system_alert",
+   "H1",
+   0,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "H2",
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "H1@1.0",
+   0.55,
+   0.5
+  ],
+  [
+   "ui_panel",
+   "L",
+   -0.05,
+   0.5
+  ],
+  [
+   "quiz_ding",
+   "Q",
+   -0.2,
+   0.6
+  ],
+  [
+   "follow_pop",
+   "X@1.0",
+   -0.9,
+   0.7
+  ],
+  [
+   "riser",
+   "s4",
+   -2.2,
+   0.5
+  ],
+  [
+   "impact_boom",
+   "s4",
+   0,
+   0.5
+  ]
+ ],
+ "thumb_at": "s1@0.5",
+ "tempo": {
+  "default": 1.04,
+  "SYS": 1.14
+ },
+ "use_head": true
+}

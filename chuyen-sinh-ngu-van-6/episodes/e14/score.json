@@ -1,0 +1,40 @@
+{
+ "file": "/Users/danghong/Documents/danghong.me/chuyen-sinh-ngu-van-6/assets/music/e14_score.kho.mp3",
+ "sections": [
+  [
+   "boot",
+   0.0,
+   5.38
+  ],
+  [
+   "a",
+   5.38,
+   13.88
+  ],
+  [
+   "peak",
+   13.88,
+   22.91
+  ],
+  [
+   "end",
+   22.91,
+   24.97
+  ],
+  [
+   "lesson",
+   24.97,
+   28.0
+  ],
+  [
+   "quiz",
+   28.0,
+   36.01
+  ],
+  [
+   "outro",
+   36.01,
+   39.93
+  ]
+ ]
+}
