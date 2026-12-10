@@ -3,22 +3,22 @@ id: nguvan-brief
 type: brief
 site: nguvan
 title: nguvan.danghong.me Brief
-description: "Brief của nguvan.danghong.me: Hồng là cô giáo Ngữ Văn tại Nemo12, đối tượng chính phụ huynh, phụ là học sinh; thông điệp, giọng văn, CTA. Bản nháp."
-description_en: "Brief for nguvan.danghong.me: Hồng as Literature teacher at Nemo12, parents first, students second; message, voice, CTA. Draft."
+description: "Brief của nguvan.danghong.me: Hồng là cô giáo Ngữ Văn tại Nemo12, đối tượng chính phụ huynh, phụ là học sinh; thông điệp, giọng văn, CTA."
+description_en: "Brief for nguvan.danghong.me: Hồng as Literature teacher at Nemo12, parents first, students second; message, voice, CTA."
 summary_en: >-
   nguvan.danghong.me is a static content site in the danghong identity. It positions Hồng as a Vietnamese Literature teacher at Nemo12
   and reassures parents that their child will really learn Literature through inquiry and competency-based methods, not rote learning.
   Secondary audience: students. CTA is direct contact with Hồng.
 owner: hong
-status: draft
-version: 0.1
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 
 # nguvan.danghong.me Brief
 
-**Site:** nguvan.danghong.me (code có trong `nguvan/`, chưa deploy, chưa có DNS) · **Theme:** [danghong](../../ecosystem/design-system/themes/danghong.md) · **Brand nơi Hồng dạy:** [Nemo12](https://nemo12.com), nguồn sự thật về sản phẩm và giá: https://docs.nemo12.com
+**Site:** https://nguvan.danghong.me (`nguvan/`) · **Theme:** [danghong](../../ecosystem/design-system/themes/danghong.md) · **Brand nơi Hồng dạy:** [Nemo12](https://nemo12.com), nguồn sự thật về sản phẩm và giá: https://docs.nemo12.com
 
 ## 1. Vai trò
 
@@ -64,4 +64,3 @@ Hồng là **cô giáo**: dùng "cô Hồng" khi nói về Hồng (không dùng 
 | NV5 | Hai câu chuyện đăng nguyên văn, có tên bạn Quốc Anh và chuyện thích một bạn lớp 12; hỏi ý các bạn trước khi lên mạng. |
 | NV6 | Sản phẩm tương tác thêm cho học sinh (hiện có 2 trò trong site và 5 trò theo tác phẩm ở `/co-hong/tac-pham/`). |
 | NV8 | Link và ảnh chụp màn hình các game ngoài site liên quan đến Văn (Hồng cung cấp URL). |
-| NV7 | Tạo Pages project và DNS (xem [ops](ops.md)). |

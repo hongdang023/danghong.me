@@ -3,12 +3,12 @@ id: ielts-content
 type: content
 site: ielts
 title: ielts.danghong.me Content
-description: "Nội dung của ielts.danghong.me theo từng trang, chứng chỉ của Hồng, Bậc 3, dữ liệu trường, chuẩn trích nguồn cho Newsletter. Bản nháp."
-description_en: "Content for ielts.danghong.me: Hồng's certificate, Level 3 and conversion (sources disagree), school data, articles, photos. Draft."
+description: "Nội dung của ielts.danghong.me theo từng trang, chứng chỉ của Hồng, Bậc 3, dữ liệu trường, chuẩn trích nguồn cho Newsletter."
+description_en: "Content for ielts.danghong.me: Hồng's certificate, Level 3 and conversion (sources disagree), school data, articles, photos."
 owner: hong
-status: draft
-version: 0.4
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

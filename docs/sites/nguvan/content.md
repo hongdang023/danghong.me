@@ -3,12 +3,12 @@ id: nguvan-content
 type: content
 site: nguvan
 title: nguvan.danghong.me Content
-description: "Nội dung của nguvan.danghong.me: số liệu của Hồng, 5 tác phẩm, 2 câu chuyện, 11 bài Newsletter dùng làm chất liệu. Bản nháp."
-description_en: "Content for nguvan.danghong.me: Hồng's facts, five favourite works, two stories, eleven Newsletter posts used as material. Draft."
+description: "Nội dung của nguvan.danghong.me: số liệu của Hồng, 5 tác phẩm, 2 câu chuyện, 11 bài Newsletter dùng làm chất liệu."
+description_en: "Content for nguvan.danghong.me: Hồng's facts, five favourite works, two stories, eleven Newsletter posts used as material."
 owner: hong
-status: draft
-version: 0.1
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

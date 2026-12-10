@@ -3,18 +3,18 @@ id: nguvan-sitemap
 type: sitemap
 site: nguvan
 title: nguvan.danghong.me Sitemap
-description: "Sitemap của nguvan.danghong.me: 8 trang tĩnh cho phụ huynh và học sinh, nav 6 mục, nút Nhắn Hồng. Bản nháp."
-description_en: "Sitemap of nguvan.danghong.me: 8 static pages for parents and students, six nav items, contact button. Draft."
+description: "Sitemap của nguvan.danghong.me: các trang tĩnh cho phụ huynh và học sinh, nav 6 mục, nút Nhắn cô Hồng."
+description_en: "Sitemap of nguvan.danghong.me: static pages for parents and students, six nav items, contact button."
 owner: hong
-status: draft
-version: 0.1
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 
 # nguvan.danghong.me Sitemap
 
-Route đã có trong `nguvan/` (chưa deploy).
+Các route đang chạy tại https://nguvan.danghong.me (`nguvan/`).
 
 ```text
 / .................... Trang chủ: "Xích lại gần văn hơn", animation bước lại gần Văn, so sánh, bài mới

@@ -3,12 +3,12 @@ id: ielts-design
 type: design
 site: ielts
 title: ielts.danghong.me Design
-description: "Thiết kế của ielts.danghong.me: theme Warm Reef (khung Nemo12, dấu riêng Hồng), luật tối giản, chọn vai trò và mục tiêu, lõi chung. Bản nháp."
-description_en: "ielts.danghong.me design: the Warm Reef theme (Nemo12 frame, Hồng's own marks), minimalism, role and goal picker, shared core. Draft."
+description: "Thiết kế của ielts.danghong.me: theme Warm Reef (khung Nemo12, dấu riêng Hồng), luật tối giản, chọn vai trò và mục tiêu, lõi chung."
+description_en: "ielts.danghong.me design: the Warm Reef theme (Nemo12 frame, Hồng's own marks), minimalism, role and goal picker, shared core."
 owner: hong
-status: draft
-version: 0.4
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

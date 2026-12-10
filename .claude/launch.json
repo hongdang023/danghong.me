@@ -36,18 +36,6 @@
         "3100"
       ],
       "port": 3100
-    },
-    {
-      "name": "mau",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": [
-        "-m",
-        "http.server",
-        "3200",
-        "--directory",
-        "mau"
-      ],
-      "port": 3200
     }
   ]
 }

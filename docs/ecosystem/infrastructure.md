@@ -8,7 +8,7 @@ description_en: "danghong.me infrastructure: where each subdomain runs, which fo
 owner: hong
 status: active
 version: 2.0
-last_reviewed: 2026-10-27
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 
@@ -64,9 +64,8 @@ Hệ quả:
 | `media.danghong.me` | `media/` | Pages | `danghong-media` | Pages kết nối Git, build khi push `main` |
 | `api.danghong.me` | `api/` | Worker | `api-danghong-me` | Tay: `cd api && npm run deploy` |
 | `ai.danghong.me` | (chưa có) | Kế hoạch | | [sites/ai](../sites/ai/ops.md) |
-| `ielts.danghong.me` | `danghong-ielts.pages.dev` | Đang chạy | | [sites/ielts](../sites/ielts/ops.md) |
-| `nguvan.danghong.me` | `danghong-nguvan.pages.dev` | Đang chạy | | [sites/nguvan](../sites/nguvan/ops.md) |
-| `mau.danghong.me` | `mau/` | Pages | `danghong-mau` | Pages kết nối Git, build khi `mau/*` đổi ([sites/mau](../sites/mau/ops.md)) |
+| `ielts.danghong.me` | `ielts/` | Pages | `danghong-ielts` | Pages kết nối Git, build khi `ielts/**` đổi ([sites/ielts](../sites/ielts/ops.md)) |
+| `nguvan.danghong.me` | `nguvan/` | Pages | `danghong-nguvan` | Pages kết nối Git, build khi `nguvan/**` đổi ([sites/nguvan](../sites/nguvan/ops.md)) |
 | `nextstep.danghong.me` | (chưa có) | Kế hoạch | | [sites/nextstep](../sites/nextstep/ops.md) |
 
 Chi tiết cách deploy và thiết lập token: [Deployment](deployment.md).
@@ -102,8 +101,10 @@ Chi tiết cách deploy và thiết lập token: [Deployment](deployment.md).
 | `docs.danghong.me` | CNAME | `danghong-docs.pages.dev` | Có |
 | `media.danghong.me` | CNAME | `danghong-media.pages.dev` | Có |
 | `api.danghong.me` | CNAME | `api-danghong-me.dangtuyethong2324.workers.dev` | Có (đang lỗi 1014) |
+| `nguvan.danghong.me` | CNAME | `danghong-nguvan.pages.dev` | Có |
+| `ielts.danghong.me` | CNAME | `danghong-ielts.pages.dev` | Có |
 
-Không có bản ghi `www` (không cần, Hồng quyết định 2026-10-27), `ai`, `ielts`, `nextstep`. Khi thêm hoặc đổi bản ghi, cập nhật bảng này trong cùng commit.
+Không có bản ghi `www` (không cần, Hồng quyết định 2026-10-27), `ai`, `nextstep`. Khi thêm hoặc đổi bản ghi, cập nhật bảng này trong cùng commit.
 
 ---
 
@@ -139,4 +140,4 @@ Sau khi chuyển: cấu hình cũ ở `Dac2205` mất hết, tên miền bị kh
 | I2 | Project cũ `docs-danghong-me` (bản docs trước audit) vẫn còn trên Cloudflare | Xoá sau khi `docs.danghong.me` đã trỏ sang `danghong-docs` |
 | I4 | R2 `danghong-media` chưa có bản sao lưu tự động (D1 có Time Travel 30 ngày) | Cron Worker sao chép bucket sang bucket backup, hoặc định kỳ `rclone sync` về máy |
 | I7 | `/admin/` của media không có xác thực: ai biết URL đều sửa/xoá nội dung, file R2 và bấm Xuất bản website | Chấp nhận (quyết định của Hồng, 27/10/2026); đóng lại bằng Cloudflare Access hoặc cổng mật khẩu khi cần |
-| I6 | Chưa có Pages project, DNS cho `ai`, `ielts`, `nextstep` | Tạo khi site có mã nguồn; cùng account `Dangtuyethong2324` và CNAME tay (mục 2) |
+| I6 | Chưa có Pages project, DNS cho `ai`, `nextstep` | Tạo khi site có mã nguồn; cùng account `Dangtuyethong2324` và CNAME tay (mục 2) |

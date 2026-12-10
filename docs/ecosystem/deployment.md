@@ -8,7 +8,7 @@ description_en: "How each danghong.me site is built and deployed to Cloudflare P
 owner: hong
 status: active
 version: 2.0
-last_reviewed: 2026-10-24
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 
@@ -16,14 +16,15 @@ ai_readable: true
 
 > **Hiện trạng 2026-10-24:** cả ba site (danghong.me, docs, media) dùng **Cloudflare Pages kết nối Git**: push `main` là Cloudflare tự build. Hai project `danghong-docs`, `danghong-media` đã được tạo lại theo mục 2.1 ngày 2026-10-24. Docs chỉ build khi `docs/**` đổi, media khi `media/**` đổi; không tạo preview cho nhánh khác.
 
-Ba site đều chạy trên Cloudflare Pages và được build từ cùng một repository. **Chỉ dùng Cloudflare**: Vercel đã bị tắt bằng `vercel.json` (`"git": { "deploymentEnabled": false }`) ở thư mục gốc và trong `website/`.
+Mọi site trong monorepo đều chạy trên **Cloudflare Pages kết nối Git** và được build từ cùng một repository.
 
 | Site | Thư mục | Pages project | Output | Cách deploy |
 | :--- | :--- | :--- | :--- | :--- |
-| danghong.me | `website/` | (đã có sẵn) | `website/out` | Cloudflare Pages kết nối Git (thiết lập trên Dashboard) |
+| danghong.me | `website/` | `danghong-me` | `website/out` | Cloudflare Pages kết nối Git (thiết lập trên Dashboard) |
+| nguvan.danghong.me | `nguvan/` | `danghong-nguvan` | `nguvan/out` | Cloudflare Pages kết nối Git, Root directory `nguvan` |
+| ielts.danghong.me | `ielts/` | `danghong-ielts` | `ielts/out` | Cloudflare Pages kết nối Git, Root directory `ielts` |
 | docs.danghong.me | `docs/` | `danghong-docs` | `docs/.vitepress/dist` | Cloudflare Pages kết nối Git (mục 2) |
 | media.danghong.me | `media/` | `danghong-media` | `media/public` + `media/functions` (D1, R2) | Cloudflare Pages kết nối Git (mục 2) |
-| mau.danghong.me | `mau/` | `danghong-mau` | `mau` (tĩnh, không build) | Cloudflare Pages kết nối Git (mục 2), Root directory `mau` |
 
 Không cần API token trong GitHub: Cloudflare tự lấy code từ repo qua GitHub App "Cloudflare Workers and Pages" đã cài cho danghong.me. CI trong `.github/workflows/ci.yml` chỉ kiểm (lint, test, check, build), không deploy.
 

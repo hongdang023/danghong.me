@@ -3,12 +3,12 @@ id: nguvan-design
 type: design
 site: nguvan
 title: nguvan.danghong.me Design
-description: "Thiết kế của nguvan.danghong.me: theme danghong, lõi design system chung, component riêng (bảng so sánh, trò nhỏ). Bản nháp."
-description_en: "nguvan.danghong.me design: danghong theme, shared core, site components (comparison table, small games). Draft."
+description: "Thiết kế của nguvan.danghong.me: theme Màu nước & Phòng tranh sơn mài, lõi design system chung, component riêng (bảng so sánh, trò nhỏ)."
+description_en: "nguvan.danghong.me design: Watercolor & Lacquer Gallery theme, shared core, site components (comparison table, small games)."
 owner: hong
-status: draft
-version: 0.1
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

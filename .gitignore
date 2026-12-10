@@ -1,19 +1,16 @@
 # Dependencies
 node_modules/
-website/node_modules/
+*/node_modules/
 
-# Next.js
-website/.next/
-website/out/
+# Next.js (website, ielts, nguvan)
+*/.next/
+*/out/
+website/.open-next/
+website/build/
+website/coverage/
 
 # API (Cloudflare Worker)
 api/.dev.vars
-
-# Production
-website/build/
-
-# Testing
-website/coverage/
 
 # Misc
 .DS_Store
@@ -25,35 +22,21 @@ yarn-error.log*
 
 # Env files
 .env*
-website/.env*
-
-# Vercel
-website/.vercel
+*/.env*
 
 # TypeScript
 *.tsbuildinfo
-website/next-env.d.ts
+*/next-env.d.ts
 
 # Project specific
-Input/
+media/Media/
 
 # Docs (VitePress)
 docs/.vitepress/dist/
 docs/.vitepress/cache/
 
-# Media
-media/dist/
-
-# Wrangler
+# Wrangler & Media (Cloudflare Pages + D1/R2)
 .wrangler/
-
-# Media (Cloudflare Pages + D1/R2)
+*/.wrangler/
 media/.dev.vars
-media/.wrangler/
 media/dist/
-
-# Media nặng của chuyen-sinh-ngu-van-6 (không đưa lên git)
-chuyen-sinh-ngu-van-6/**/*.mp4
-chuyen-sinh-ngu-van-6/**/*.mp3
-chuyen-sinh-ngu-van-6/**/*.wav
-chuyen-sinh-ngu-van-6/out/

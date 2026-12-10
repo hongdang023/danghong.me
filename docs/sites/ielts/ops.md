@@ -3,12 +3,12 @@ id: ielts-ops
 type: ops
 site: ielts
 title: ielts.danghong.me Ops
-description: "Vận hành dự kiến của ielts.danghong.me: static export như danghong.me, chưa có mã nguồn, Pages project hay DNS; các bước để dựng site."
-description_en: "Planned operations for ielts.danghong.me: static export like danghong.me; no code, Pages project or DNS yet; the steps to stand the site up."
+description: "Vận hành của ielts.danghong.me: static export Next.js trên Cloudflare Pages (danghong-ielts), CNAME ielts.danghong.me."
+description_en: "Operations for ielts.danghong.me: Next.js static export on Cloudflare Pages (danghong-ielts)."
 owner: hong
-status: draft
-version: 0.2
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

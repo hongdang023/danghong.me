@@ -3,15 +3,15 @@ id: ielts-brief
 type: brief
 site: ielts
 title: ielts.danghong.me Brief
-description: "Brief của ielts.danghong.me: trang xây niềm tin cho Hồng, IELTS Mentor tại Nemo12; ba nhóm người đọc, lời hứa theo mục tiêu, chuẩn trích nguồn. Bản nháp."
-description_en: "Brief for ielts.danghong.me: a trust-building site for Hồng, IELTS Mentor at Nemo12; three audiences, goal-based promises, citation standard. Draft."
+description: "Brief của ielts.danghong.me: trang xây niềm tin cho Hồng, IELTS Mentor tại Nemo12; ba nhóm người đọc, lời hứa theo mục tiêu, chuẩn trích nguồn."
+description_en: "Brief for ielts.danghong.me: a trust-building site for Hồng, IELTS Mentor at Nemo12; three audiences, goal-based promises, citation standard."
 summary_en: >-
   ielts.danghong.me builds trust in Hồng as an IELTS teacher. Six sections: Landing, About Hồng, Teaching Method, Resources,
-  Students and Newsletter. It uses the Warm Reef theme (Nemo12 frame, Hồng's own marks) and ends in direct contact with Hồng. Draft: not live.
+  Students and Newsletter. It uses the Warm Reef theme (Nemo12 frame, Hồng's own marks) and ends in direct contact with Hồng.
 owner: hong
-status: draft
-version: 0.4
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

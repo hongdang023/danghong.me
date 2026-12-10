@@ -3,12 +3,12 @@ id: ielts-sitemap
 type: sitemap
 site: ielts
 title: ielts.danghong.me Sitemap
-description: "Sitemap của ielts.danghong.me: Landing, About Hồng, Teaching Method, Resources, Students, Newsletter; mega-menu theo kiểu danghong.me. Bản nháp."
-description_en: "Sitemap for ielts.danghong.me: Landing, About Hồng, Teaching Method, Resources, Students, Newsletter; danghong.me-style mega-menu. Draft."
+description: "Sitemap của ielts.danghong.me: Landing, About Hồng, Teaching Method, Resources, Students, Newsletter; mega-menu theo kiểu danghong.me."
+description_en: "Sitemap for ielts.danghong.me: Landing, About Hồng, Teaching Method, Resources, Students, Newsletter; danghong.me-style mega-menu."
 owner: hong
-status: draft
-version: 0.4
-last_reviewed: 2026-11-11
+status: active
+version: 1.0
+last_reviewed: 2026-12-10
 ai_readable: true
 ---
 

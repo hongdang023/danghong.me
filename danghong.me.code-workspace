@@ -1,11 +1,42 @@
 {
 	"folders": [
 		{
-			"path": "."
+			"name": "🌐 danghong.me (website)",
+			"path": "website"
 		},
 		{
-			"path": "Input"
+			"name": "📚 nguvan.danghong.me (nguvan)",
+			"path": "nguvan"
+		},
+		{
+			"name": "🎯 ielts.danghong.me (ielts)",
+			"path": "ielts"
+		},
+		{
+			"name": "🗂️ media.danghong.me (media)",
+			"path": "media"
+		},
+		{
+			"name": "📖 docs.danghong.me (docs)",
+			"path": "docs"
+		},
+		{
+			"name": "⚡ api.danghong.me (api)",
+			"path": "api"
+		},
+		{
+			"name": "⚙️ danghong.me (monorepo root)",
+			"path": "."
 		}
 	],
-	"settings": {}
+	"settings": {
+		"files.exclude": {
+			"**/.DS_Store": true,
+			"**/.next": true,
+			"**/out": true,
+			"**/.wrangler": true,
+			"docs/.vitepress/cache": true,
+			"docs/.vitepress/dist": true
+		}
+	}
 }
