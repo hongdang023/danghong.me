@@ -76,7 +76,7 @@ Từ [Components và minimal](https://docs.nemo12.com/design-system/components-a
 
 | # | Việc |
 | :--- | :--- |
-| TN1 | Xác nhận với Nemo12 cách dùng gói token (import từ nguồn chung hay copy CSS). Hiện `ielts/` khai token tay. |
-| TN2 | Trang chữ của DS-001 không công bố giá trị `coral-deep` (màu nút đặc). `ielts/` đang dùng giá trị tạm đạt 4.5:1 với chữ trắng; thay bằng giá trị thật từ file token. |
+| TN1 | Xác nhận với Nemo12 cách dùng gói token (import từ nguồn chung hay copy CSS). Hiện `ielts.danghong.me/` khai token tay. |
+| TN2 | Trang chữ của DS-001 không công bố giá trị `coral-deep` (màu nút đặc). `ielts.danghong.me/` đang dùng giá trị tạm đạt 4.5:1 với chữ trắng; thay bằng giá trị thật từ file token. |
 | TN3 | Xin bộ hình N12Art và dải trang trí của Nemo12 nếu muốn dùng. Ảnh bằng chứng (Hồng, phiếu điểm) vẫn phải là ảnh thật. |
-| TN4 | Font tự host qua `@fontsource` ghim bản như DS-001; `ielts/` hiện nạp Nunito và Inter qua `next/font/google`. |
+| TN4 | Font tự host qua `@fontsource` ghim bản như DS-001; `ielts.danghong.me/` hiện nạp Nunito và Inter qua `next/font/google`. |

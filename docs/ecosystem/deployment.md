@@ -21,8 +21,8 @@ Mọi site trong monorepo đều chạy trên **Cloudflare Pages kết nối Git
 | Site | Thư mục | Pages project | Output | Cách deploy |
 | :--- | :--- | :--- | :--- | :--- |
 | danghong.me | `website/` | `danghong-me` | `website/out` | Cloudflare Pages kết nối Git (thiết lập trên Dashboard) |
-| nguvan.danghong.me | `nguvan/` | `danghong-nguvan` | `nguvan/out` | Cloudflare Pages kết nối Git, Root directory `nguvan` |
-| ielts.danghong.me | `ielts/` | `danghong-ielts` | `ielts/out` | Cloudflare Pages kết nối Git, Root directory `ielts` |
+| nguvan.danghong.me | `nguvan.danghong.me/` | `danghong-nguvan` | `nguvan.danghong.me/out` | Cloudflare Pages kết nối Git, Root directory `nguvan.danghong.me` |
+| ielts.danghong.me | `ielts.danghong.me/` | `danghong-ielts` | `ielts.danghong.me/out` | Cloudflare Pages kết nối Git, Root directory `ielts.danghong.me` |
 | docs.danghong.me | `docs/` | `danghong-docs` | `docs/.vitepress/dist` | Cloudflare Pages kết nối Git (mục 2) |
 | media.danghong.me | `media/` | `danghong-media` | `media/public` + `media/functions` (D1, R2) | Cloudflare Pages kết nối Git (mục 2) |
 

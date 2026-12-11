@@ -64,8 +64,8 @@ Hệ quả:
 | `media.danghong.me` | `media/` | Pages | `danghong-media` | Pages kết nối Git, build khi push `main` |
 | `api.danghong.me` | `api/` | Worker | `api-danghong-me` | Tay: `cd api && npm run deploy` |
 | `ai.danghong.me` | (chưa có) | Kế hoạch | | [sites/ai](../sites/ai/ops.md) |
-| `ielts.danghong.me` | `ielts/` | Pages | `danghong-ielts` | Pages kết nối Git, build khi `ielts/**` đổi ([sites/ielts](../sites/ielts/ops.md)) |
-| `nguvan.danghong.me` | `nguvan/` | Pages | `danghong-nguvan` | Pages kết nối Git, build khi `nguvan/**` đổi ([sites/nguvan](../sites/nguvan/ops.md)) |
+| `ielts.danghong.me` | `ielts.danghong.me/` | Pages | `danghong-ielts` | Pages kết nối Git, build khi `ielts.danghong.me/**` đổi ([sites/ielts](../sites/ielts/ops.md)) |
+| `nguvan.danghong.me` | `nguvan.danghong.me/` | Pages | `danghong-nguvan` | Pages kết nối Git, build khi `nguvan.danghong.me/**` đổi ([sites/nguvan](../sites/nguvan/ops.md)) |
 | `nextstep.danghong.me` | (chưa có) | Kế hoạch | | [sites/nextstep](../sites/nextstep/ops.md) |
 
 Chi tiết cách deploy và thiết lập token: [Deployment](deployment.md).
