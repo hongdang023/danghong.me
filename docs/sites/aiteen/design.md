@@ -37,7 +37,7 @@ ai_readable: true
 | Khối | `.bg-card`: viền 3px `--ink` + bóng cứng 6px; nút `.bg-accent`: **cam `#E8641B`**, chữ trắng đậm, viền 3px, sáng trên-trái, tối dưới-phải |
 | Chữ phụ | Chữ mờ (`text-foreground/…`, `opacity-40…60`) ép về `#3A3F52` cho đủ tương phản |
 | Ảnh | `.pixel-img`: viền + bóng cứng; lưới `Mosaic` (ảnh đầu 2×2) |
-| Ảnh preview link | `public/og.jpg` (1200×630, ảnh Lớp AI Teen 2026), khai báo `openGraph` + `twitter` trong `layout.tsx` cho mọi trang |
+| Ảnh preview link | `public/og.jpg` (1200×630, mặt mentor Hồng, cắt từ ảnh album Hạnh Chi), khai báo `openGraph` + `twitter` trong `layout.tsx` cho mọi trang |
 
 | Thành phần | Nguồn |
 | :--- | :--- |
