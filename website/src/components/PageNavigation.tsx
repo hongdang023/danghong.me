@@ -21,7 +21,7 @@ export const NAV_ITEMS_SEQUENCE: NavSequenceItem[] = [
   { title: "Life Mentors", href: "/masters#life-mentors" },
 
   // Phân vùng Products
-  { title: "AI Websites", href: "/products-hub?cat=ai-websites" },
+  { title: "Products", href: "/products-hub" },
   { title: "AI Assistants", href: "/products-hub?cat=gems" },
   { title: "Books", href: "/books" },
   { title: "Tools", href: "/tools" },

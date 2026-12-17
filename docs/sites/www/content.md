@@ -161,4 +161,4 @@ _Danh sách này sẽ được cập nhật liên tục khi có sản phẩm m�
 
 - **Mô tả**: Chuỗi game Hồng làm cho học sinh lớp 4–12, mỗi game đưa người chơi vào vai nhân vật một tác phẩm trong SGK (Tiểu học 4 game, THCS 10, THPT 9 đã ra mắt).
 - **Nguồn danh sách**: https://gdd.danghong.me (chỉ lấy game "Đã ra mắt"). Dữ liệu chép tay vào `website/src/lib/story-games.ts` (không nằm trong D1); gdd thêm game thì cập nhật file này và `nguvan.danghong.me/src/lib/story-games.ts`.
-- **Hiển thị**: mục riêng cuối `/products-hub`, nhóm theo cấp học, bộ lọc `?cat=games` (thêm 2026-12-17).
+- **Hiển thị**: card Education trong `/products-hub` (cùng format OutcomeCard, xếp trước các sản phẩm cũ), ảnh chụp thật của từng game ở `website/public/games/<slug>.jpg` (chụp 2026-12-17). Bộ lọc AI Websites đã bỏ; Haru Reboot Substack ẩn khỏi Products Hub bằng danh sách `HIDDEN` trong `products-hub/page.tsx` (vẫn còn trong D1).

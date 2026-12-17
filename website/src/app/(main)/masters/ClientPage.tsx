@@ -242,7 +242,7 @@ export default function MastersClientPage({ masterOrganizations, lifeMentors }: 
         }
         next={
           activeTab === "organizations" ? { title: "Life Mentors", href: "/masters#life-mentors" } :
-          { title: "AI Websites", href: "/products-hub?cat=ai-websites" }
+          { title: "Products", href: "/products-hub" }
         }
       />
     </div>

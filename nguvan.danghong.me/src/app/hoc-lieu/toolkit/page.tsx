@@ -24,7 +24,7 @@ export default function Toolkit() {
             <h3 className="mb-6 font-display text-2xl font-normal">{lv}</h3>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {STORY_GAMES.filter((g) => g.level === lv).map((g) => (
-                <MediaCard key={g.slug} href={g.href} tags={[`Lớp ${g.grade}`, g.work]} title={g.title} text={g.genre ? `Tác phẩm: ${g.work}. Thể loại: ${g.genre}.` : `Tác phẩm: ${g.work}.`} cta="Chơi ngay" external />
+                <MediaCard key={g.slug} href={g.href} image={`/games/${g.slug}.jpg`} tags={[`Lớp ${g.grade}`, g.work]} title={g.title} text={g.genre ? `Tác phẩm: ${g.work}. Thể loại: ${g.genre}.` : `Tác phẩm: ${g.work}.`} cta="Chơi ngay" external />
               ))}
             </div>
           </div>

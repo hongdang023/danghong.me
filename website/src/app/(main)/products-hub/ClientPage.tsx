@@ -6,17 +6,15 @@ import { OutcomeCard } from "@/components/OutcomeCard";
 import { ProductDetail } from "@/components/ProductDetail";
 import * as motion from "framer-motion/client";
 import type { Product } from "@/lib/content";
-import { GDD_URL, STORY_GAMES, STORY_LEVELS } from "@/lib/story-games";
 
-type HubItem = Omit<Product, "slug"> & { id: string };
+type HubItem = Omit<Product, "slug" | "jtbd"> & { id: string; jtbd?: Product["jtbd"] };
 
 const FILTERS = [
   { id: "all", label: "Tất cả" },
-  { id: "ai-websites", label: "AI Websites" },
-  { id: "ai-assistants", label: "AI Assistants (Gems)" },
   { id: "education", label: "Education" },
+  { id: "operations", label: "Operations" },
+  { id: "ai-assistants", label: "AI Assistants" },
   { id: "life", label: "Life" },
-  { id: "games", label: "Games Ngữ văn" },
 ];
 
 export default function ProductsHubClient({ initialItems }: { initialItems: HubItem[] }) {
@@ -38,7 +36,7 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
       const hash = hashSegments.length > 0 ? hashSegments[hashSegments.length - 1] : "";
       const targetFilter = catParam || hash;
 
-      if (targetFilter && ["all", "ai-websites", "ai-assistants", "life", "education", "gems", "games"].includes(targetFilter)) {
+      if (targetFilter && ["all", "ai-assistants", "life", "education", "gems", "operations", "tools"].includes(targetFilter)) {
         setActiveFilter(targetFilter);
       }
     };
@@ -68,12 +66,10 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
     setIsModalOpen(true);
   };
 
-  const filteredItems = activeFilter === "games"
-    ? []
-    : activeFilter === "all" 
+  const filteredItems = activeFilter === "all" 
     ? initialItems 
-    : activeFilter === "ai-websites"
-    ? initialItems.filter(item => item.category === "education" || item.category === "life" || item.category === "ai-websites")
+    : activeFilter === "operations" || activeFilter === "tools"
+    ? initialItems.filter(item => item.category === "tools" || item.category === "operations")
     : activeFilter === "ai-assistants" || activeFilter === "gems"
     ? initialItems.filter(item => item.category === "gems" || item.category === "ai-assistants")
     : initialItems.filter(item => item.category === activeFilter);
@@ -137,38 +133,12 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
             ))}
           </div>
           
-          {filteredItems.length === 0 && activeFilter !== "games" && (
+          {filteredItems.length === 0 && (
             <div className="text-center py-20 opacity-40">
               Không tìm thấy sản phẩm nào trong danh mục này.
             </div>
           )}
         </section>
-        {(activeFilter === "all" || activeFilter === "games") && (
-          <section id="games" className="mt-20 scroll-mt-24">
-            <div className="text-center max-w-2xl mx-auto mb-10">
-              <span className="text-[10px] font-bold uppercase tracking-widest opacity-40">Chuỗi game · {STORY_GAMES.length} game đã ra mắt</span>
-              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mt-2">Trùng sinh vào trang sách</h2>
-              <p className="opacity-60 mt-3 leading-relaxed">
-                Game Ngữ văn Hồng làm cho học sinh từ lớp 4 đến lớp 12: mỗi game đưa người chơi vào vai một nhân vật trong sách giáo khoa. Tài liệu thiết kế công khai tại{" "}
-                <a href={GDD_URL} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4">gdd.danghong.me</a>.
-              </p>
-            </div>
-            {STORY_LEVELS.map((lv) => (
-              <div key={lv} className="mb-10">
-                <h3 className="text-lg font-extrabold mb-4">{lv}</h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {STORY_GAMES.filter((g) => g.level === lv).map((g) => (
-                    <a key={g.slug} href={g.href} target="_blank" rel="noopener noreferrer" className="group block p-5 rounded-xl border-thin border-border-custom bg-background hover:border-accent transition-colors">
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-accent">Lớp {g.grade}</span>
-                      <h4 className="font-extrabold mt-1 group-hover:text-accent transition-colors">{g.title}</h4>
-                      <p className="text-sm opacity-60 mt-1">{g.work}{g.genre ? ` · ${g.genre}` : ""}</p>
-                    </a>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </section>
-        )}
         <PageNavigation prev={{ title: "Masters", href: "/masters" }} next={{ title: "Hồng's List", href: "/list" }} />
 </div>
 

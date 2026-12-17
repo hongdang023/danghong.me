@@ -109,7 +109,7 @@ const MEGA_MENU_DATA: MegaCategory[] = [
       {
         title: "Sản phẩm & Giải pháp",
         items: [
-          { title: "AI Websites", desc: "Các ứng dụng Web Applications & Live Demos", href: "/products-hub?cat=ai-websites", icon: <Globe size={16} /> },
+          { title: "Education", desc: "Sản phẩm giáo dục, gồm chuỗi game Ngữ văn", href: "/products-hub?cat=education", icon: <Globe size={16} /> },
           { title: "AI Assistants", desc: "Gemini Gems & Trợ lý AI cá nhân hóa", href: "/products-hub?cat=gems", icon: <Bot size={16} /> },
           { title: "Newsletter", desc: "Bài viết chuyên sâu trên Substack", href: "https://harureboot.substack.com/", icon: <Newspaper size={16} />, isExternal: true },
           { title: "Books", desc: "Tủ sách tuyển chọn & Interactive Reader", href: "/books", icon: <BookOpen size={16} /> },
@@ -119,7 +119,7 @@ const MEGA_MENU_DATA: MegaCategory[] = [
     ],
     featured: {
       title: "LightMS & Pregrad Showcase",
-      desc: "Trải nghiệm các sản phẩm AI Websites mới nhất của Hồng.",
+      desc: "Trải nghiệm các sản phẩm mới nhất của Hồng.",
       href: "/products-hub",
       tag: "Live Apps"
     }
