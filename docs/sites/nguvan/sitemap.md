@@ -31,7 +31,7 @@ Các route đang chạy tại https://nguvan.danghong.me (`nguvan/`).
 ├── /lop-hoc/ ........ Con tiến bộ + 5 câu hỏi cho bố mẹ ("Học trò nói", "Bài làm": chờ chất liệu thật)
 │   └── /lop-hoc/mot-buoi-hoc/ . Learning Cycle của reDesign (2016): bấm từng vòng để xem em và cô làm gì (nháp)
 ├── /hoc-lieu/ ....... Hub
-│   ├── /hoc-lieu/toolkit/ ..... Trò nhỏ: 5 module (link Gemini, tạm), 2 trò trong site (doi-tu, dau-cau)
+│   ├── /hoc-lieu/toolkit/ ..... Trò nhỏ: 5 module (link Gemini, tạm), 2 trò trong site (doi-tu, dau-cau), mục #trung-sinh: 23 game "Trùng sinh vào trang sách" theo cấp học
 │   └── Curriculum ............. Link ngoài https://pearl.nemo12.com/curriculum/van/
 ├── /bai-viet/ ....... 11 bài Newsletter dạng card, lọc theo chủ đề
 ├── /hoi-dap/

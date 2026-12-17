@@ -7,13 +7,13 @@ import { ProductDetail } from "@/components/ProductDetail";
 import * as motion from "framer-motion/client";
 import type { Product } from "@/lib/content";
 
-type HubItem = Omit<Product, "slug"> & { id: string };
+type HubItem = Omit<Product, "slug" | "jtbd"> & { id: string; jtbd?: Product["jtbd"] };
 
 const FILTERS = [
   { id: "all", label: "Tất cả" },
-  { id: "ai-websites", label: "AI Websites" },
-  { id: "ai-assistants", label: "AI Assistants (Gems)" },
   { id: "education", label: "Education" },
+  { id: "operations", label: "Operations" },
+  { id: "ai-assistants", label: "AI Assistants" },
   { id: "life", label: "Life" },
 ];
 
@@ -36,7 +36,7 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
       const hash = hashSegments.length > 0 ? hashSegments[hashSegments.length - 1] : "";
       const targetFilter = catParam || hash;
 
-      if (targetFilter && ["all", "ai-websites", "ai-assistants", "life", "education", "gems"].includes(targetFilter)) {
+      if (targetFilter && ["all", "ai-assistants", "life", "education", "gems", "operations", "tools"].includes(targetFilter)) {
         setActiveFilter(targetFilter);
       }
     };
@@ -68,8 +68,8 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
 
   const filteredItems = activeFilter === "all" 
     ? initialItems 
-    : activeFilter === "ai-websites"
-    ? initialItems.filter(item => item.category === "education" || item.category === "life" || item.category === "ai-websites")
+    : activeFilter === "operations" || activeFilter === "tools"
+    ? initialItems.filter(item => item.category === "tools" || item.category === "operations")
     : activeFilter === "ai-assistants" || activeFilter === "gems"
     ? initialItems.filter(item => item.category === "gems" || item.category === "ai-assistants")
     : initialItems.filter(item => item.category === activeFilter);

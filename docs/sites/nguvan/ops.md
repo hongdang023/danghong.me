@@ -14,7 +14,7 @@ ai_readable: true
 
 # nguvan.danghong.me Ops
 
-**Trạng thái (2026-11-11):** có mã nguồn `nguvan/` (lint, build qua; job CI `nguvan`). Đã deploy: Pages project `danghong-nguvan` (Connect to Git, repo `hongdang023/danghong.me`, nhánh `main`, Root directory `nguvan`, build `npm run build`, output `out`, `NODE_VERSION=22`), tài khoản Cloudflare chứa các Pages project; CNAME `nguvan` (proxied) trong zone `danghong.me` trỏ `danghong-nguvan.pages.dev`. Tạo ngày 2026-11-11 qua Cloudflare API, cấu hình giống `danghong-me`.
+**Trạng thái (2026-11-11):** có mã nguồn `nguvan/` (lint, build qua; job CI `nguvan`). Đã deploy: Pages project `danghong-nguvan` (Connect to Git, repo `hongdang023/danghong.me`, nhánh `main`, Root directory `nguvan.danghong.me` (đổi từ `nguvan` ngày 2026-12-17), build `npm run build`, output `out`, `NODE_VERSION=22`), tài khoản Cloudflare chứa các Pages project; CNAME `nguvan` (proxied) trong zone `danghong.me` trỏ `danghong-nguvan.pages.dev`. Tạo ngày 2026-11-11 qua Cloudflare API, cấu hình giống `danghong-me`.
 
 ## Stack
 

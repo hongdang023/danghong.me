@@ -40,9 +40,11 @@ ai_readable: true
 │   ├── 🧬 Life Mentors       /masters#life-mentors  → /life-mentors/[id]
 │   └── ⭐ IB                 /masters/ib            (Featured card)
 │
-├── 🚀 Products (/products-hub)
-│   ├── 🌐 AI Websites        /products-hub?cat=ai-websites
+├── 🚀 Products (/products-hub) — bộ lọc: Tất cả · Education · Operations · AI Assistants · Life
+│   ├── 📚 Education          /products-hub?cat=education (gồm 23 card game Ngữ văn)
+│   ├── ⚙️ Operations         /products-hub?cat=operations (category `tools` trong D1)
 │   ├── 🤖 AI Assistants      /products-hub?cat=gems
+│   ├── 🌿 Life               /products-hub?cat=life
 │   ├── 📰 Newsletter         https://harureboot.substack.com/ (external)
 │   ├── 📚 Books              /books → /books/viewer/[id]
 │   └── 🛠️ Tools              /tools
