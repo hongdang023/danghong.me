@@ -14,7 +14,7 @@ ai_readable: true
 
 # aiteen.danghong.me Ops
 
-**Trạng thái (2026-12-17):** có mã nguồn `aiteen.danghong.me/` (lint, build qua; job CI `aiteen`). **Chưa deploy:** chưa có Pages project, chưa có CNAME. Thay cho kế hoạch `ai.danghong.me` cũ (Hồng quyết định 2026-12-17).
+**Trạng thái (2026-12-17):** đã deploy lên Pages project `danghong-aiteen` (account Dangtuyethong2324, Connect to Git, repo `hongdang023/danghong.me`, nhánh `main`, Root directory `aiteen.danghong.me`, build `npm run build`, output `out`, `NODE_VERSION=22`, chỉ build khi `aiteen.danghong.me/**` đổi, không tạo preview). Chạy tại https://danghong-aiteen.pages.dev. Custom domain `aiteen.danghong.me` đã gắn vào project, **chờ CNAME** `aiteen` → `danghong-aiteen.pages.dev` (proxied) trong zone `danghong.me` (account Dac2205). Thay cho kế hoạch `ai.danghong.me` cũ (Hồng quyết định 2026-12-17).
 
 ## Stack
 
@@ -25,13 +25,7 @@ cd aiteen.danghong.me && npm ci && npm run dev    # :3000
 npm run lint && npm run build                     # static export ra out/
 ```
 
-## Các bước deploy
-
-1. Tạo Pages project `danghong-aiteen` bằng **Connect to Git** (repo `hongdang023/danghong.me`, nhánh `main`, Root directory `aiteen.danghong.me`, build `npm run build`, output `out`, `NODE_VERSION=22`), theo [Deployment](../../ecosystem/deployment.md) §2.1. Không tạo bằng `wrangler pages project create`: project Direct Upload không nối Git được.
-2. Tạo CNAME `aiteen` (proxied) trong zone `danghong.me` trỏ `danghong-aiteen.pages.dev` ([Infrastructure](../../ecosystem/infrastructure.md) §2).
-3. Cập nhật bảng thành phần trong [Infrastructure](../../ecosystem/infrastructure.md), trang này, và đổi `status` các trang của site sang `active`.
-
 ## Việc còn mở
 
-- Deploy theo các bước trên (cần Hồng đồng ý).
+- Tạo CNAME `aiteen` trong zone `danghong.me`, rồi đổi `status` các trang của site sang `active`.
 - Điền bằng chứng thật: xem [Content](content.md) mục "Việc còn mở".

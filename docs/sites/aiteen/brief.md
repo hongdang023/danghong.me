@@ -17,11 +17,11 @@ ai_readable: true
 
 # aiteen.danghong.me Brief
 
-**Site:** aiteen.danghong.me (có mã nguồn, chưa deploy) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
+**Site:** aiteen.danghong.me (đã deploy lên danghong-aiteen.pages.dev, chờ DNS) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
 
 ## 1. Trạng thái hôm nay
 
-**Có mã nguồn, chưa deploy.** Thư mục `aiteen.danghong.me/` dựng ngày 2026-12-17, thay cho kế hoạch `ai.danghong.me` (Hồng quyết định 2026-12-17). Chưa có Pages project hay DNS ([Ops](ops.md)). Bằng chứng thật còn thiếu: [Content](content.md).
+**Đã deploy, chờ DNS.** Thư mục `aiteen.danghong.me/` dựng ngày 2026-12-17, thay cho kế hoạch `ai.danghong.me` (Hồng quyết định 2026-12-17). Pages project `danghong-aiteen` đã chạy; còn thiếu CNAME ([Ops](ops.md)). Bằng chứng thật còn thiếu: [Content](content.md).
 
 ## 2. Vai trò
 
