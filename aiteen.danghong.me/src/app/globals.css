@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  /* aiteen "Thế giới khối": nền đêm, khối pixel, viền đậm, bóng cứng. Ghi tại docs/sites/aiteen/design.md */
-  --background: #0F1220;
-  --foreground: #F2F4F8;
-  --secondary: #1B2036;
-  --accent: #6CC24A;      /* cỏ */
+  /* aiteen "Thế giới khối": nền trời sáng, khối pixel, viền đậm, bóng cứng. Ghi tại docs/sites/aiteen/design.md */
+  --background: #EAF6FF;  /* trời */
+  --foreground: #1A1D2B;
+  --secondary: #FFF4D6;
+  --accent: #5DB33A;      /* cỏ */
   --gold: #F2C14E;        /* vàng */
   --dirt: #9A6B3F;        /* đất */
   --sky: #4A90D9;         /* nước */
   --lava: #F07A3A;        /* dung nham */
   --ink: #05060B;         /* viền khối */
-  --border: #2A3050;
-  --card: #171B2E;
+  --border: #1A1D2B;
+  --card: #FFFFFF;
   --font-sans: var(--font-body), system-ui, sans-serif;
   --font-mono: var(--font-vt323), ui-monospace, monospace;
 }
@@ -99,3 +99,9 @@ h2, h3, h4 { line-height: 1.05 !important; }
 .block-top.lava { border-top-color: var(--lava) !important; }
 .tag-block { font-family: var(--font-mono); font-size: 1rem; background: var(--gold); color: var(--ink); padding: 0 .5rem; display: inline-block; }
 .pixel-img { image-rendering: auto; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+
+/* Nền sáng: dải cỏ-đất dưới header như mặt đất khối */
+body { background-image: linear-gradient(var(--background), var(--background)); }
+header.sticky { border-bottom: 6px solid var(--accent) !important; box-shadow: 0 6px 0 var(--dirt); }
+footer { background: var(--dirt); color: #FFF8E7; border-top: 8px solid var(--accent); }
+footer > div { opacity: 1 !important; }

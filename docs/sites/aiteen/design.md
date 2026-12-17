@@ -20,13 +20,13 @@ ai_readable: true
 | Lõi | [Core](../../ecosystem/design-system/core.md): lưới, truy cập, tên token, footer hệ sinh thái |
 | Ngoại lệ của site | Chưa có |
 
-**Hiện trạng (2026-12-17): "Thế giới khối".** Hồng chọn phong cách khối pixel kiểu game xây dựng, lấy cảm hứng từ https://www.tin12.com/student/grade-10. Bố cục và nội dung vẫn chép từ danghong.me (mega menu, About, Masters, Products), nhưng toàn site đổi sang bộ token dưới đây trong `src/app/globals.css`. Theme [sutucon](../../ecosystem/design-system/themes/sutucon.md) chỉ áp cho nội dung brand (tên, slogan, link); sutucon.com/brand chưa công bố token (TS1).
+**Hiện trạng (2026-12-17): "Thế giới khối", nền sáng** (Hồng không muốn nền tối). Header có dải cỏ-đất, footer màu đất. Hồng chọn phong cách khối pixel kiểu game xây dựng, lấy cảm hứng từ https://www.tin12.com/student/grade-10. Bố cục và nội dung vẫn chép từ danghong.me (mega menu, About, Masters, Products), nhưng toàn site đổi sang bộ token dưới đây trong `src/app/globals.css`. Theme [sutucon](../../ecosystem/design-system/themes/sutucon.md) chỉ áp cho nội dung brand (tên, slogan, link); sutucon.com/brand chưa công bố token (TS1).
 
 | Token | Giá trị | Dùng cho |
 | :--- | :--- | :--- |
-| `--background` / `--card` / `--secondary` | `#0F1220` / `#171B2E` / `#1B2036` | Nền đêm, khối |
-| `--foreground` | `#F2F4F8` | Chữ |
-| `--accent` (cỏ) | `#6CC24A` | Nút chính, chữ nhấn |
+| `--background` / `--card` / `--secondary` | `#EAF6FF` / `#FFFFFF` / `#FFF4D6` | Nền trời sáng, khối trắng, khối kem |
+| `--foreground` | `#1A1D2B` | Chữ, viền |
+| `--accent` (cỏ) | `#5DB33A` | Nút chính, chữ nhấn |
 | `--gold` · `--sky` · `--dirt` · `--lava` | `#F2C14E` · `#4A90D9` · `#9A6B3F` · `#F07A3A` | Thanh màu đầu thẻ (`.block-top`), nhãn (`.tag-block`) |
 | `--ink` | `#05060B` | Viền khối, bóng cứng |
 

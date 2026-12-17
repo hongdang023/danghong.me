@@ -46,7 +46,7 @@ export default function Home() {
       <section className="editorial-spacing py-24">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
           <div className="w-full md:w-1/2 flex justify-center">
-            <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-secondary shadow-2xl">
+            <div className="relative w-64 h-64 md:w-80 md:h-80 overflow-hidden pixel-img">
               <Image src="/images/avatar.webp" alt="Hồng Đặng" fill className="object-cover scale-[1.7]" style={{ objectPosition: "43% 35%", transformOrigin: "33% 25%" }} priority unoptimized />
             </div>
           </div>
