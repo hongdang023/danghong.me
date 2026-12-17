@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://aiteen.danghong.me"),
   title: { default: "Hồng · Mentor AI Teen", template: "%s | AI Teen cùng Hồng" },
   description: "Hồng Đặng, mentor AI Teen tại Sư Tử Con: học sinh cấp 1, 2, 3 học AI qua dự án và tự làm ra sản phẩm thật.",
-  // Ảnh preview khi chia sẻ link: mặt mentor Hồng (public/og.jpg, 1200x630, cắt từ album dolphin).
+  // Ảnh preview khi chia sẻ link: mặt mentor Hồng (public/og.jpg, 1200x630, cắt từ public/images/avatar.webp).
   openGraph: {
     type: "website",
     siteName: "AI Teen cùng Hồng",
