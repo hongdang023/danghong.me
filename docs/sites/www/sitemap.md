@@ -43,6 +43,7 @@ ai_readable: true
 ├── 🚀 Products (/products-hub)
 │   ├── 🌐 AI Websites        /products-hub?cat=ai-websites
 │   ├── 🤖 AI Assistants      /products-hub?cat=gems
+│   ├── 🎮 Games Ngữ văn      /products-hub?cat=games (chuỗi "Trùng sinh vào trang sách", cũng hiện dưới "Tất cả")
 │   ├── 📰 Newsletter         https://harureboot.substack.com/ (external)
 │   ├── 📚 Books              /books → /books/viewer/[id]
 │   └── 🛠️ Tools              /tools
