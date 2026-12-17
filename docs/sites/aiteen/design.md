@@ -32,9 +32,10 @@ ai_readable: true
 
 | Quy tắc | Cách làm |
 | :--- | :--- |
-| Font | Tiêu đề VT323 (pixel, có tiếng Việt), thân bài Be Vietnam Pro |
+| Font | Chỉ `h1`, `h2` dùng VT323 (pixel, có tiếng Việt); `h3`, `h4`, nhãn, nút và thân bài dùng Be Vietnam Pro đậm, cỡ 17px cho dễ đọc |
 | Góc | Mọi bo góc về 0 |
-| Khối | `.bg-card`: viền 3px `--ink` + bóng cứng 6px; nút `.bg-accent`: viền 4px, sáng trên-trái, tối dưới-phải |
+| Khối | `.bg-card`: viền 3px `--ink` + bóng cứng 6px; nút `.bg-accent`: **cam `#E8641B`**, chữ trắng đậm, viền 3px, sáng trên-trái, tối dưới-phải |
+| Chữ phụ | Chữ mờ (`text-foreground/…`, `opacity-40…60`) ép về `#3A3F52` cho đủ tương phản |
 | Ảnh | `.pixel-img`: viền + bóng cứng; lưới `Mosaic` (ảnh đầu 2×2) |
 
 | Thành phần | Nguồn |

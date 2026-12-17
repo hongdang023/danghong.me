@@ -82,16 +82,25 @@ body {
 
 /* ---------- Thế giới khối ---------- */
 * { border-radius: 0 !important; }
-h1, h2, h3, h4, .pixel { font-family: var(--font-mono); font-weight: 400 !important; letter-spacing: 0 !important; }
+h1, h2 { font-family: var(--font-mono); font-weight: 400 !important; letter-spacing: 0 !important; }
+/* Tiêu đề nhỏ, nhãn, nút: chữ thường đậm cho dễ đọc */
+h3, h4, .pixel { font-family: var(--font-sans); font-weight: 800 !important; letter-spacing: -0.01em; }
 h1 { line-height: 1 !important; }
 h2, h3, h4 { line-height: 1.05 !important; }
 /* Bóng cứng cho mọi khối nổi */
 .shadow-sm, .shadow-xl, .shadow-2xl, .shadow-lg, .shadow-md { box-shadow: 6px 6px 0 0 var(--ink) !important; }
 .bg-card { border: 3px solid var(--ink) !important; box-shadow: 6px 6px 0 0 var(--ink); }
 /* Nút khối: viền đen, sáng trên-trái, tối dưới-phải */
-.bg-accent { background: var(--accent); color: #0B1A06 !important; border: 4px solid var(--ink);
-  box-shadow: inset -4px -4px 0 rgba(0,0,0,.25), inset 4px 4px 0 rgba(255,255,255,.35), 4px 4px 0 rgba(0,0,0,.45) !important; font-family: var(--font-mono); font-size: 1.25rem !important; }
-.bg-accent:active { transform: translate(2px,2px); }
+/* Nút khối màu cam: viền đen, sáng trên-trái, tối dưới-phải, chữ trắng đậm */
+.bg-accent { background: #E8641B !important; color: #FFFFFF !important; border: 3px solid var(--ink);
+  box-shadow: inset -4px -4px 0 rgba(0,0,0,.22), inset 4px 4px 0 rgba(255,255,255,.3), 4px 4px 0 var(--ink) !important;
+  font-family: var(--font-sans); font-weight: 800 !important; font-size: 15px !important; letter-spacing: .02em; }
+.bg-accent:hover { background: #D45510 !important; }
+.bg-accent:active { transform: translate(2px,2px); box-shadow: inset -4px -4px 0 rgba(0,0,0,.22), 2px 2px 0 var(--ink) !important; }
+/* Chữ phụ đậm hơn: chữ mờ dưới 75% khó đọc trên nền sáng */
+[class*="text-foreground/"], [class*="opacity-40"], [class*="opacity-50"], [class*="opacity-60"] { color: #3A3F52 !important; opacity: 1 !important; }
+.tag-block { font-family: var(--font-sans) !important; font-weight: 700; font-size: .85rem !important; padding: .15rem .6rem !important; }
+body { font-size: 17px; }
 .block-top { border-top: 8px solid var(--accent) !important; }
 .block-top.gold { border-top-color: var(--gold) !important; }
 .block-top.dirt { border-top-color: var(--dirt) !important; }
