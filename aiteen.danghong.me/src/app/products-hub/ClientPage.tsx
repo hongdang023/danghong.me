@@ -139,7 +139,7 @@ export default function ProductsHubClient({ initialItems }: { initialItems: HubI
             </div>
           )}
         </section>
-        <PageNavigation prev={{ title: "Masters", href: "/masters" }} next={{ title: "AI Teen", href: "/" }} />
+        <PageNavigation prev={{ title: "Masters", href: "/masters" }} next={{ title: "Lớp AI Teen", href: "/lop-hoc" }} />
 </div>
 
       <ProductDetail

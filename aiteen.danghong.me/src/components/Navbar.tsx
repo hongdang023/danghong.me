@@ -54,15 +54,15 @@ const MEGA_MENU_DATA: MegaCategory[] = [
       {
         title: "Lớp học & Phương pháp",
         items: [
-          { title: "Lớp AI Teen", desc: "Học AI qua dự án, có mentor đồng hành", href: "/#lop-hoc", icon: <GraduationCap size={16} /> },
-          { title: "Ảnh lớp học", desc: "Album Lớp AI Teen 2026", href: "/#anh-lop", icon: <ImageIcon size={16} /> }
+          { title: "Lớp AI Teen", desc: "Học AI qua dự án, có mentor đồng hành", href: "/lop-hoc", icon: <GraduationCap size={16} /> },
+          { title: "Ảnh lớp học", desc: "Album Lớp AI Teen 2026", href: "/anh-lop", icon: <ImageIcon size={16} /> }
         ]
       },
       {
         title: "Bằng chứng",
         items: [
-          { title: "Sản phẩm học sinh", desc: "My Personal Website Challenge", href: "/#san-pham", icon: <Trophy size={16} /> },
-          { title: "Video", desc: "Học sinh, phụ huynh và mentor kể", href: "/#video", icon: <Video size={16} /> }
+          { title: "Sản phẩm học sinh", desc: "My Personal Website Challenge", href: "/san-pham", icon: <Trophy size={16} /> },
+          { title: "Video", desc: "Học sinh, phụ huynh và mentor kể", href: "/video", icon: <Video size={16} /> }
         ]
       }
     ],

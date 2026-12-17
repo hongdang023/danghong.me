@@ -9,7 +9,10 @@ export interface NavSequenceItem {
 
 // Bảng trình tự điều hướng tuần tự mượt mà qua từng NavItem nhỏ trong Mega Menu
 export const NAV_ITEMS_SEQUENCE: NavSequenceItem[] = [
-  { title: "AI Teen", href: "/" },
+  { title: "Lớp AI Teen", href: "/lop-hoc" },
+  { title: "Ảnh lớp học", href: "/anh-lop" },
+  { title: "Sản phẩm học sinh", href: "/san-pham" },
+  { title: "Video", href: "/video" },
   { title: "My Journey", href: "/about#journey" },
   { title: "Core Beliefs", href: "/about#beliefs" },
   { title: "Education", href: "/about#education" },

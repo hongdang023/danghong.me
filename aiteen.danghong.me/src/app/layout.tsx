@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Be_Vietnam_Pro, VT323 } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 
-const inter = Inter({ variable: "--font-inter", subsets: ["latin", "vietnamese"] });
-const jetbrainsMono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
+const body = Be_Vietnam_Pro({ variable: "--font-body", subsets: ["latin", "vietnamese"], weight: ["400", "500", "600", "700"] });
+const pixel = VT323({ variable: "--font-vt323", subsets: ["latin", "vietnamese"], weight: "400" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aiteen.danghong.me"),
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`${inter.variable} ${jetbrainsMono.variable} h-full selection:bg-orange-100/30`}>
+    <html lang="vi" className={`${body.variable} ${pixel.variable} h-full selection:bg-accent/40`}>
       <body className="min-h-full flex flex-col font-sans antialiased text-foreground bg-background">
         <Navbar />
         <main className="flex-grow">{children}</main>

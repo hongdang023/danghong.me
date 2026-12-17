@@ -32,6 +32,7 @@ export const photos = Array.from({ length: 22 }, (_, i) => `/photos/lop-${String
 
 // Nguồn: https://challenge.sutucon.com (My Personal Website Challenge), đối chiếu 2026-12-17.
 export type StudentWork = {
+  slug: string;
   name: string;
   grade: string;
   award?: string;
@@ -42,6 +43,7 @@ export type StudentWork = {
 };
 export const studentWorks: StudentWork[] = [
   {
+    slug: "anh-tu",
     name: "Anh Tú",
     grade: "Lớp 6 · THCS Thái Thịnh, Hà Nội",
     award: "Best Website Experience",
@@ -51,6 +53,7 @@ export const studentWorks: StudentWork[] = [
     video: "TXSk6XmaCTE",
   },
   {
+    slug: "hanh-chi",
     name: "Hạnh Chi",
     grade: "Lớp 8 · THCS Tân Định, Hà Nội",
     award: "Best Website Story",
@@ -60,6 +63,7 @@ export const studentWorks: StudentWork[] = [
     video: "GLCWyj3yNd0",
   },
   {
+    slug: "phuc-khanh",
     name: "Phúc Khánh",
     grade: "Lớp 8 · THCS Linh Đàm, Hà Nội",
     award: "Best Reflection",
@@ -69,6 +73,7 @@ export const studentWorks: StudentWork[] = [
     video: "qESO-np6MxI",
   },
   {
+    slug: "minh-khang",
     name: "Minh Khang",
     grade: "Lớp 7 · THCS Nhân Chính, Hà Nội",
     summary: "Website giúp người khác hiểu hơn về bản thân em; em còn tự làm game nhiều người chơi có server.",
@@ -77,6 +82,7 @@ export const studentWorks: StudentWork[] = [
     video: "87UEG4zndFM",
   },
   {
+    slug: "tri-minh",
     name: "Trí Minh",
     grade: "Lớp 7 · THCS Marie Curie, Hà Nội",
     summary: "Kết hợp thông tin cá nhân với trò chơi tương tác; website giúp mẹ thư giãn sau giờ làm.",
@@ -99,3 +105,24 @@ export const parentClips: Clip[] = [
 export const studentClips: Clip[] = [
   { id: "eJd3MSnQjGc", title: "“Tự làm mà được điểm cao thì con vui hơn” – Khánh Linh, lớp 7" },
 ];
+
+// Ảnh riêng của từng em. Nguồn: album "<Tên> (Nemo AI)" trên dolphin.nemo12.com, tải về public/students/<slug>/NN.jpg.
+// Hồng đồng ý đăng công khai (2026-12-17). Đã BỎ ảnh chụp tin nhắn, chuyển khoản, trang quản trị.
+// faces = ảnh có mặt em; works = ảnh chụp website/sản phẩm, chứng nhận; reflections = bài phản tư 4F.
+type StudentAlbum = { faces: string[]; works: string[]; reflections: string[] };
+export const studentAlbums: Record<string, StudentAlbum> = {
+  "anh-tu": { faces: ["01", "24", "25", "03"], works: ["15", "16", "17", "18", "19", "20", "23", "05", "09"], reflections: ["12", "13", "14", "22"] },
+  "hanh-chi": { faces: ["20", "21"], works: ["01", "03", "04", "12", "13", "14", "15", "16", "17", "18", "19", "02"], reflections: ["08", "09", "10", "11"] },
+  "phuc-khanh": { faces: ["08"], works: ["04", "05", "06"], reflections: ["01", "02", "03"] },
+  "minh-khang": { faces: ["01"], works: ["07", "08"], reflections: ["04", "05", "06"] },
+  "tri-minh": { faces: ["01"], works: ["03", "04"], reflections: ["05", "06", "07"] },
+  "hoang-bach": { faces: ["01", "04", "02", "03", "05"], works: [], reflections: [] },
+};
+const toPath = (slug: string) => (n: string) => `/students/${slug}/${n}.jpg`;
+export const studentFaces = (slug: string) => (studentAlbums[slug]?.faces ?? []).map(toPath(slug));
+export const studentWorkShots = (slug: string) => (studentAlbums[slug]?.works ?? []).map(toPath(slug));
+export const studentReflections = (slug: string) => (studentAlbums[slug]?.reflections ?? []).map(toPath(slug));
+export const studentPhotos = (slug: string) => [...studentFaces(slug), ...studentWorkShots(slug), ...studentReflections(slug)];
+
+// Học sinh có album ảnh nhưng chưa có trong Website Challenge.
+export const otherStudents = [{ slug: "hoang-bach", name: "Hoàng Bách", grade: "Lớp AI Teen · TP.HCM" }];

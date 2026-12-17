@@ -1,147 +1,117 @@
-import { ArrowRight, ExternalLink, Trophy } from "lucide-react";
-import PageNavigation from "@/components/PageNavigation";
-import {
-  CHALLENGE_URL, LEVELS, METHOD, ROLE, SUTUCON_URL, YOUTUBE_URL, ZALO_URL,
-  mentorClips, parentClips, photos, stats, studentClips, studentWorks, type Clip,
-} from "@/lib/evidence";
+import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { METHOD, ROLE, ZALO_URL, photos, studentPhotos, studentWorkShots, studentWorks } from "@/lib/evidence";
 
-function SectionHead({ id, title, sub }: { id: string; title: string; sub?: string }) {
-  return (
-    <div id={id} className="text-center mb-12 scroll-mt-28">
-      <h2 className="text-3xl font-black uppercase tracking-tight mb-3">{title}</h2>
-      {sub && <p className="text-foreground/60 text-sm max-w-2xl mx-auto">{sub}</p>}
-    </div>
-  );
-}
+const FACES = [
+  studentPhotos("hanh-chi")[0], studentPhotos("anh-tu")[0], studentPhotos("minh-khang")[0], studentPhotos("phuc-khanh")[0],
+  studentPhotos("tri-minh")[0], studentPhotos("hoang-bach")[0], photos[3], studentPhotos("anh-tu")[1], studentPhotos("hoang-bach")[1],
+];
 
-function YouTube({ clip }: { clip: Clip }) {
-  return (
-    <figure className="bg-card border-thin border-border-custom rounded-2xl overflow-hidden shadow-sm">
-      <div className="aspect-video">
-        <iframe
-          className="w-full h-full"
-          src={`https://www.youtube-nocookie.com/embed/${clip.id}`}
-          title={clip.title}
-          loading="lazy"
-          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        />
-      </div>
-      <figcaption className="p-4 text-sm font-semibold">{clip.title}</figcaption>
-    </figure>
-  );
-}
+const SECTIONS = [
+  { title: "Lớp AI Teen", role: "Lớp học & phương pháp", desc: METHOD.summary, href: "/lop-hoc", image: photos[0] },
+  { title: "Ảnh lớp học", role: `${photos.length} ảnh`, desc: "Khoảnh khắc trong Lớp AI Teen 2026.", href: "/anh-lop", image: photos[5] },
+  { title: "Sản phẩm học sinh", role: `${studentWorks.length} website`, desc: "My Personal Website Challenge: website, phản tư 4F, video và nhận xét của mentor.", href: "/san-pham", image: studentWorkShots("anh-tu")[0] },
+  { title: "Video", role: "Mentor · Phụ huynh · Học sinh", desc: "Hồng, phụ huynh và các em kể về hành trình học AI.", href: "/video", image: "https://i.ytimg.com/vi/Wil_AqMHtLA/hqdefault.jpg" },
+];
+
+const btn = "group flex items-center space-x-2 px-10 py-5 bg-accent text-white text-[13px] font-bold tracking-tight uppercase rounded-full hover:scale-105 hover:shadow-xl hover:shadow-accent/20 transition-all";
 
 export default function Home() {
   return (
-    <div>
+    <div className="flex flex-col">
       {/* Hero */}
-      <section className="pt-16 pb-12 px-6">
-        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-          <div>
-            <p className="text-[11px] font-bold tracking-widest uppercase text-accent mb-4">AI Teen · Sư Tử Con</p>
-            <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight mb-5">Hồng Đặng<br />{ROLE}</h1>
-            <p className="text-foreground/70 text-lg mb-2">{LEVELS} học AI qua dự án và tự làm ra sản phẩm thật.</p>
-            <p className="text-foreground/50 text-sm mb-8">“{METHOD.slogan}”</p>
-            <div className="flex flex-wrap gap-3">
-              <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[13px] font-bold uppercase bg-accent text-white px-6 py-3 rounded-full hover:bg-accent/90 transition-all">
-                Đăng ký học thử <ArrowRight size={14} />
-              </a>
-              <a href="#san-pham" className="text-[13px] font-bold uppercase border-thin border-border-custom px-6 py-3 rounded-full hover:bg-secondary/40 transition-all">Xem sản phẩm học sinh</a>
-            </div>
+      <section className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p className="tag-block mb-6">AI Teen · Sư Tử Con · Cấp 1, 2, 3</p>
+          <h1 className="text-6xl md:text-8xl mb-6">Học AI như <span className="text-accent">xây thế giới khối</span></h1>
+          <p className="text-lg text-foreground/80 max-w-xl mb-10">
+            Lớp AI Teen: các em học AI, tư duy phản biện và giải quyết vấn đề qua dự án, tự tay làm website, game và video của riêng mình, có mentor đồng hành.
+          </p>
+          <div className="flex flex-wrap gap-4">
+            <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className="bg-accent px-8 py-3 inline-flex items-center gap-2">Học thử ngay <ArrowRight size={16} /></a>
+            <Link href="/san-pham" className="pixel text-xl bg-[#F3E9D2] text-ink border-4 border-ink px-8 py-3 shadow-[4px_4px_0_rgba(0,0,0,.45)] hover:-translate-y-0.5 transition-transform">Xem sản phẩm học sinh</Link>
           </div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={photos[0]} alt="Lớp AI Teen 2026" className="rounded-2xl shadow-sm w-full aspect-[4/3] object-cover" />
         </div>
-      </section>
-
-      {/* Stats */}
-      <section className="py-10 px-6 bg-foreground/[0.01] border-y-thin border-border-custom">
-        <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
-          {stats.map((s) => (
-            <div key={s.label} className={s.value ? "bg-card border-thin border-border-custom rounded-2xl p-6" : "todo rounded-2xl p-6"}>
-              <div className="text-3xl font-black">{s.value ?? "—"}</div>
-              <div className="mt-1 text-xs text-foreground/60">{s.label}{!s.value && " · đang cập nhật"}</div>
-            </div>
+        {/* Bức tường khối ảnh các em */}
+        <div className="grid grid-cols-4 gap-2 rotate-[-2deg]">
+          {FACES.map((src, i) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img key={src} src={src} alt="Học sinh AI Teen" className={`pixel-img w-full aspect-square object-cover ${i === 0 ? "col-span-2 row-span-2" : ""} ${i % 3 === 1 ? "translate-y-3" : ""}`} />
           ))}
         </div>
       </section>
 
-      {/* Lớp học */}
-      <section className="py-14 px-6">
-        <div className="max-w-4xl mx-auto">
-          <SectionHead id="lop-hoc" title="Lớp AI Teen" sub={METHOD.tagline} />
-          <div className="bg-card border-thin border-border-custom p-8 md:p-10 rounded-2xl shadow-sm">
-            <p className="text-lg leading-relaxed">{METHOD.summary}</p>
-            <p className="mt-4 text-foreground/60 text-sm">
-              Lịch học, học phí và chương trình chi tiết do Sư Tử Con quản lý:{" "}
-              <a href={SUTUCON_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-semibold hover:underline">sutucon.com</a>.
-            </p>
+      {/* About */}
+      <section className="editorial-spacing py-24">
+        <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+          <div className="w-full md:w-1/2 flex justify-center">
+            <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-secondary shadow-2xl">
+              <Image src="/images/avatar.webp" alt="Hồng Đặng" fill className="object-cover scale-[1.7]" style={{ objectPosition: "43% 35%", transformOrigin: "33% 25%" }} priority unoptimized />
+            </div>
+          </div>
+          <div className="w-full md:w-1/2 text-center md:text-left">
+            <h2 className="text-sm font-bold tracking-widest uppercase text-accent mb-4">About Hồng</h2>
+            <h3 className="text-5xl md:text-6xl mb-8">{ROLE}.</h3>
+            <div className="p-8 bg-secondary rounded-[24px] border-thin border-border-custom relative">
+              <div className="absolute -top-4 -left-4 text-6xl text-accent opacity-20 font-serif">&quot;</div>
+              <p className="text-lg md:text-xl font-medium leading-relaxed italic relative z-10">{METHOD.slogan}</p>
+              <div className="mt-4 flex items-center gap-3">
+                <div className="h-0.5 w-8 bg-accent"></div>
+                <span className="text-sm font-bold uppercase tracking-widest opacity-60">Sư Tử Con</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Ảnh lớp */}
-      <section className="py-14 px-6">
-        <div className="max-w-6xl mx-auto">
-          <SectionHead id="anh-lop" title="Ảnh lớp học" sub="Album Lớp AI Teen 2026" />
-          <div className="columns-2 md:columns-3 lg:columns-4 gap-3 [&>img]:mb-3">
-            {photos.map((src, i) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img key={src} src={src} alt={`Lớp AI Teen 2026, ảnh ${i + 1}`} loading="lazy" className="w-full rounded-xl" />
-            ))}
-          </div>
+      {/* CTA */}
+      <section className="editorial-spacing pb-24">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className={btn}>
+            <span>Đăng ký học thử AI Teen</span>
+            <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </a>
+          <Link href="/san-pham" className={btn}>
+            <span>Xem sản phẩm học sinh</span>
+            <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </Link>
         </div>
       </section>
 
-      {/* Sản phẩm học sinh */}
-      <section className="py-14 px-6 bg-foreground/[0.01] border-y-thin border-border-custom">
+      {/* Khám phá AI Teen */}
+      <section className="editorial-spacing py-24 border-t-thin border-border-custom bg-foreground/[0.01]">
         <div className="max-w-6xl mx-auto">
-          <SectionHead id="san-pham" title="Sản phẩm của học sinh" sub="My Personal Website Challenge: mỗi em tự làm website, viết phản tư 4F và quay video, rồi nhận nhận xét chi tiết từ mentor." />
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {studentWorks.map((w) => (
-              <article key={w.name} className="bg-card border-thin border-border-custom rounded-2xl p-6 shadow-sm flex flex-col">
-                {w.award && (
-                  <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-accent mb-2"><Trophy size={13} /> {w.award}</p>
-                )}
-                <h3 className="text-xl font-black">{w.name}</h3>
-                <p className="text-xs text-foreground/50 mb-3">{w.grade}</p>
-                <p className="text-sm text-foreground/80 flex-grow">{w.summary}</p>
-                <div className="mt-5 flex flex-wrap gap-4 text-[13px] font-bold">
-                  <a href={w.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-accent hover:underline">Website <ExternalLink size={12} /></a>
-                  <a href={w.feedback} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:underline">Nhận xét mentor <ExternalLink size={12} /></a>
-                  {w.video && (
-                    <a href={`https://www.youtube.com/watch?v=${w.video}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:underline">Video <ExternalLink size={12} /></a>
-                  )}
+          <div className="text-center mb-16">
+            <h2 className="text-sm font-bold tracking-widest uppercase text-accent mb-4">AI Teen</h2>
+            <h3 className="text-5xl md:text-6xl mb-4">Bằng chứng từ lớp học</h3>
+            <p className="text-foreground/60 max-w-2xl mx-auto text-sm font-medium">Lớp học, ảnh, sản phẩm và lời kể của chính học sinh, phụ huynh.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {SECTIONS.map((s, i) => (
+              <Link key={s.href} href={s.href} className={`group flex flex-col bg-card block-top ${["", "gold", "sky", "lava"][i]} overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/5 hover:border-accent/30`}>
+                <div className="relative aspect-[16/9] w-full overflow-hidden border-b-thin border-border-custom">
+                  <Image src={s.image} alt={s.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" unoptimized />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
+                    <span className="text-[12px] font-bold uppercase tracking-widest text-white flex items-center gap-1.5">Xem <ArrowRight size={14} /></span>
+                  </div>
                 </div>
-              </article>
+                <div className="p-8 flex flex-col flex-grow">
+                  <h4 className="text-4xl mb-2 group-hover:text-accent transition-colors duration-300">{s.title}</h4>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent bg-accent/5 border border-accent/15 px-3 py-1 rounded-full w-fit mb-4">{s.role}</span>
+                  <p className="text-[14px] text-foreground/75 leading-relaxed font-medium">{s.desc}</p>
+                </div>
+              </Link>
             ))}
           </div>
-          <p className="text-center mt-8 text-sm">
-            <a href={CHALLENGE_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">Xem toàn bộ Challenge →</a>
-          </p>
-        </div>
-      </section>
-
-      {/* Video */}
-      <section className="py-14 px-6">
-        <div className="max-w-6xl mx-auto">
-          <SectionHead id="video" title="Video" sub="Mentor, phụ huynh và học sinh kể về hành trình học AI." />
-          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Hồng kể về học sinh</h3>
-          <div className="grid md:grid-cols-2 gap-6 mb-12">{mentorClips.map((c) => <YouTube key={c.id} clip={c} />)}</div>
-          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Phụ huynh nói về con</h3>
-          <div className="grid md:grid-cols-3 gap-6 mb-12">{parentClips.map((c) => <YouTube key={c.id} clip={c} />)}</div>
-          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Học sinh kể</h3>
-          <div className="grid md:grid-cols-3 gap-6">
-            {[...studentClips, ...studentWorks.filter((w) => w.video).map((w) => ({ id: w.video!, title: `${w.name} · ${w.grade.split(" · ")[0]}` }))].map((c) => <YouTube key={c.id} clip={c} />)}
+          <div className="flex justify-center mt-16">
+            <Link href="/about" className={btn}>
+              <span>Tìm hiểu thêm về Hồng</span>
+              <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+            </Link>
           </div>
-          <p className="text-center mt-8 text-sm">
-            <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">Kênh YouTube Sư Tử Con →</a>
-          </p>
         </div>
       </section>
-
-      <PageNavigation currentHref="/" />
     </div>
   );
 }

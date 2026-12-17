@@ -20,10 +20,25 @@ ai_readable: true
 | Lõi | [Core](../../ecosystem/design-system/core.md): lưới, truy cập, tên token, footer hệ sinh thái |
 | Ngoại lệ của site | Chưa có |
 
-**Hiện trạng (2026-12-17):** Hồng quyết định lấy nguyên **cách trình bày của danghong.me** (mega menu, thẻ, typography Inter, bảng màu Warm Apple) cho cả site, kể cả trang AI Teen; `globals.css` chép từ `website/`. Theme [sutucon](../../ecosystem/design-system/themes/sutucon.md) chỉ áp cho nội dung brand (tên, slogan, link). Lý do phụ: https://sutucon.com/brand chưa công bố token (TS1).
+**Hiện trạng (2026-12-17): "Thế giới khối".** Hồng chọn phong cách khối pixel kiểu game xây dựng, lấy cảm hứng từ https://www.tin12.com/student/grade-10. Bố cục và nội dung vẫn chép từ danghong.me (mega menu, About, Masters, Products), nhưng toàn site đổi sang bộ token dưới đây trong `src/app/globals.css`. Theme [sutucon](../../ecosystem/design-system/themes/sutucon.md) chỉ áp cho nội dung brand (tên, slogan, link); sutucon.com/brand chưa công bố token (TS1).
+
+| Token | Giá trị | Dùng cho |
+| :--- | :--- | :--- |
+| `--background` / `--card` / `--secondary` | `#0F1220` / `#171B2E` / `#1B2036` | Nền đêm, khối |
+| `--foreground` | `#F2F4F8` | Chữ |
+| `--accent` (cỏ) | `#6CC24A` | Nút chính, chữ nhấn |
+| `--gold` · `--sky` · `--dirt` · `--lava` | `#F2C14E` · `#4A90D9` · `#9A6B3F` · `#F07A3A` | Thanh màu đầu thẻ (`.block-top`), nhãn (`.tag-block`) |
+| `--ink` | `#05060B` | Viền khối, bóng cứng |
+
+| Quy tắc | Cách làm |
+| :--- | :--- |
+| Font | Tiêu đề VT323 (pixel, có tiếng Việt), thân bài Be Vietnam Pro |
+| Góc | Mọi bo góc về 0 |
+| Khối | `.bg-card`: viền 3px `--ink` + bóng cứng 6px; nút `.bg-accent`: viền 4px, sáng trên-trái, tối dưới-phải |
+| Ảnh | `.pixel-img`: viền + bóng cứng; lưới `Mosaic` (ảnh đầu 2×2) |
 
 | Thành phần | Nguồn |
 | :--- | :--- |
 | Navbar (mega menu), PageNavigation, OutcomeCard, ProductDetail | Chép từ `website/src/components/` |
-| Thẻ sản phẩm học sinh, khối video YouTube, lưới ảnh dạng masonry | Riêng aiteen (`src/app/page.tsx`) |
+| `AiTeen.tsx` (PageHeader, YouTube), `Gallery.tsx` (Mosaic) | Riêng aiteen |
 | Ô thiếu dữ liệu | Khung viền đứt `.todo` |
