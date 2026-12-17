@@ -23,7 +23,7 @@ ADR-002 quy định theme brand khác lấy nguyên từ brand gốc. Với ielt
 ## Quyết định
 
 - ielts.danghong.me dùng [Warm Reef](../ecosystem/design-system/themes/warm-reef.md): khung, component và luật tối giản của Nemo12 (DS-001), cộng nền ấm, Inter, và nét bút chữa bài.
-- ADR-002 vẫn áp cho ai.danghong.me và nextstep.danghong.me. Đây là ngoại lệ **chỉ cho ielts**.
+- ADR-002 vẫn áp cho aiteen.danghong.me và nextstep.danghong.me. Đây là ngoại lệ **chỉ cho ielts**.
 - Giá trị riêng của Warm Reef được ghi trong trang theme (khác ADR-002, vì đây là giá trị của Hồng, không phải bản sao của brand khác).
 
 ## Hệ quả

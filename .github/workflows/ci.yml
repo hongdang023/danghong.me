@@ -57,6 +57,23 @@ jobs:
       - run: npm run lint
       - run: npm run build
 
+  aiteen:
+    name: Aiteen (lint + build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: aiteen.danghong.me
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: aiteen.danghong.me/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+
   docs:
     name: Docs (build)
     runs-on: ubuntu-latest
@@ -107,7 +124,7 @@ jobs:
           PR_BODY: ${{ github.event.pull_request.body }}
         run: |
           changed=$(git diff --name-only "$BASE" "$HEAD")
-          code=$(echo "$changed" | grep -E '^(website|media|api|ielts\.danghong\.me|nguvan\.danghong\.me)/' || true)
+          code=$(echo "$changed" | grep -E '^(website|media|api|ielts\.danghong\.me|nguvan\.danghong\.me|aiteen\.danghong\.me)/' || true)
           docs=$(echo "$changed" | grep -E '^docs/' || true)
           if [ -z "$code" ] || [ -n "$docs" ]; then echo "OK"; exit 0; fi
           if echo "$PR_BODY" | grep -qF '[no-docs]'; then echo "Bỏ qua: PR có [no-docs]"; exit 0; fi

@@ -56,7 +56,7 @@ Với mình, một hệ thống giáo dục tốt không chỉ khiến người 
 | Brand | Vai trò của Hồng | Site |
 | :--- | :--- | :--- |
 | danghong.me | Chủ sở hữu, Learning Architect | danghong.me |
-| Sư Tử Con | Mentor lớp AI Teen (học sinh cấp 2–3) | ai.danghong.me |
+| Sư Tử Con | Mentor lớp AI Teen (học sinh cấp 2–3) | aiteen.danghong.me |
 | Nemo12 | IELTS Mentor, IELTS Teacher; cô giáo Ngữ Văn | ielts.danghong.me, nguvan.danghong.me |
 | Next Step | Community Facilitator (cộng đồng offline tại Hà Nội hỗ trợ người trẻ tìm việc và định hướng nghề nghiệp) | nextstep.danghong.me |
 
@@ -76,7 +76,7 @@ Với mình, một hệ thống giáo dục tốt không chỉ khiến người 
 | 2026-10-09 | An Ninh Thủ Đô | [Trí tuệ nhân tạo (AI) vào trường học: Thầy và trò phải thay đổi ra sao?](https://anninhthudo.vn/tri-tue-nhan-tao-ai-vao-truong-hoc-thay-va-tro-phai-thay-doi-ra-sao-post671418.antd) | AI trong giáo dục; Hồng chia sẻ từ thực tế dạy AI cho học sinh |
 | 2026-10-22 | An Ninh Thủ Đô | [Thí điểm dạy các môn học bằng tiếng Anh: Cần lộ trình phù hợp](https://anninhthudo.vn/thi-diem-day-cac-mon-hoc-bang-tieng-anh-can-lo-trinh-phu-hop-post672941.antd) | Dạy môn học bằng tiếng Anh |
 
-Danh sách sống nằm trong D1 (`items`, collection `links`, nhóm "Báo chí"), hiện trên https://media.danghong.me/links/. Bài AI dùng cho ai.danghong.me, bài tiếng Anh dùng cho ielts.danghong.me.
+Danh sách sống nằm trong D1 (`items`, collection `links`, nhóm "Báo chí"), hiện trên https://media.danghong.me/links/. Bài AI dùng cho aiteen.danghong.me, bài tiếng Anh dùng cho ielts.danghong.me.
 
 ## Việc còn mở
 

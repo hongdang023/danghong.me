@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Theme sutucon (docs/ecosystem/design-system/themes/sutucon.md).
+   TODO TS1: sutucon.com/brand chưa công bố màu/font (đối chiếu 2026-12-17). Các giá trị dưới đây là
+   GIÁ TRỊ TẠM, trung tính; thay bằng token chính thức khi Hồng gửi Brand Guidelines. Tên token theo Core §4. */
+:root {
+  --background: #FFFBF3;
+  --foreground: #1F1A14;
+  --secondary: #F4ECDD;
+  --accent: #C2410C;
+  --on-accent: #FFFFFF;
+  --muted: #6B6255;
+  --border: #E4D8C2;
+  --card: #FFFFFF;
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-muted: var(--muted);
+  --color-line: var(--border);
+  --color-card: var(--card);
+  --font-sans: var(--font-body);
+}
+body { background: var(--background); color: var(--foreground); }
+a { text-underline-offset: 3px; }
+.todo { border: 2px dashed var(--border); color: var(--muted); }

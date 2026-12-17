@@ -1,12 +1,12 @@
 ---
-id: ai-brief
+id: aiteen-brief
 type: brief
-site: ai
-title: ai.danghong.me Brief
-description: "Brief của ai.danghong.me: Hồng trong Sư Tử Con, người đọc, mục tiêu, giọng văn, CTA và phạm vi. Bản nháp, site chưa chạy."
-description_en: "Brief for ai.danghong.me: Hồng within Sư Tử Con, audience, goal, voice, CTA and scope. Draft; the site is not live."
+site: aiteen
+title: aiteen.danghong.me Brief
+description: "Brief của aiteen.danghong.me: Hồng trong Sư Tử Con, người đọc, mục tiêu, giọng văn, CTA và phạm vi. Bản nháp, site chưa chạy."
+description_en: "Brief for aiteen.danghong.me: Hồng within Sư Tử Con, audience, goal, voice, CTA and scope. Draft; the site is not live."
 summary_en: >-
-  ai.danghong.me is Hồng's window into the Sư Tử Con brand. It uses the Sư Tử Con identity unchanged and links to the brand's own
+  aiteen.danghong.me is Hồng's window into the Sư Tử Con brand. It uses the Sư Tử Con identity unchanged and links to the brand's own
   source of truth for products and pricing; it only describes what Hồng does there. Draft: no code or DNS yet.
 owner: hong
 status: draft
@@ -15,13 +15,13 @@ last_reviewed: 2026-10-23
 ai_readable: true
 ---
 
-# ai.danghong.me Brief
+# aiteen.danghong.me Brief
 
-**Site:** ai.danghong.me (chưa chạy) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
+**Site:** aiteen.danghong.me (có mã nguồn, chưa deploy) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
 
 ## 1. Trạng thái hôm nay
 
-**Chưa chạy.** Chưa có mã nguồn, Pages project hay bản ghi DNS. Trang này là brief mục tiêu.
+**Có mã nguồn, chưa deploy.** Thư mục `aiteen.danghong.me/` dựng ngày 2026-12-17, thay cho kế hoạch `ai.danghong.me` (Hồng quyết định 2026-12-17). Chưa có Pages project hay DNS ([Ops](ops.md)). Bằng chứng thật còn thiếu: [Content](content.md).
 
 ## 2. Vai trò
 
@@ -55,4 +55,4 @@ Phụ huynh và học sinh hiểu Hồng dạy gì, dạy thế nào trong lớp
 
 | # | Việc |
 | :--- | :--- |
-| AI3 | Kênh đăng ký chính thức của Sư Tử Con để gắn CTA. |
+| AI3 | Kênh đăng ký chính thức của Sư Tử Con để gắn CTA (theo dõi ở AT8, [Content](content.md)). |

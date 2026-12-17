@@ -63,7 +63,7 @@ Hệ quả:
 | `docs.danghong.me` | `docs/` | Pages | `danghong-docs` | Pages kết nối Git, build khi push `main` |
 | `media.danghong.me` | `media/` | Pages | `danghong-media` | Pages kết nối Git, build khi push `main` |
 | `api.danghong.me` | `api/` | Worker | `api-danghong-me` | Tay: `cd api && npm run deploy` |
-| `ai.danghong.me` | (chưa có) | Kế hoạch | | [sites/ai](../sites/ai/ops.md) |
+| `aiteen.danghong.me` | `aiteen.danghong.me/` | Pages (chưa deploy) | `danghong-aiteen` (chưa tạo) | [sites/aiteen](../sites/aiteen/ops.md) |
 | `ielts.danghong.me` | `ielts.danghong.me/` | Pages | `danghong-ielts` | Pages kết nối Git, build khi `ielts.danghong.me/**` đổi ([sites/ielts](../sites/ielts/ops.md)) |
 | `nguvan.danghong.me` | `nguvan.danghong.me/` | Pages | `danghong-nguvan` | Pages kết nối Git, build khi `nguvan.danghong.me/**` đổi ([sites/nguvan](../sites/nguvan/ops.md)) |
 | `nextstep.danghong.me` | (chưa có) | Kế hoạch | | [sites/nextstep](../sites/nextstep/ops.md) |
