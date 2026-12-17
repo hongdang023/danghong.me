@@ -26,6 +26,6 @@ ai_readable: true
 └── /products-hub/ ?cat=education | operations | gems | life (products.json + chuỗi game Ngữ văn ở src/lib/story-games.ts, chép từ website)
 ```
 
-Mega menu giống danghong.me; mục AI Teen dẫn tới 4 trang con (`/lop-hoc`, `/anh-lop`, `/san-pham`, `/video`). 4 mục: **AI Teen**, **About**, **Masters**, **Products**. Nút phải: "danghong.me" và "Học thử (Zalo)". Thanh Page Navigation đi theo thứ tự: Lớp AI Teen → Ảnh lớp học → Sản phẩm học sinh → Video → Journey → Core Beliefs → Education → Media → Organizations → Life Mentors → Products → AI Assistants.
+Mega menu giống danghong.me; mục AI Teen dẫn tới 4 trang con (`/lop-hoc`, `/anh-lop`, `/san-pham`, `/video`). 4 mục: **AI Teen**, **About**, **Masters**, **Products**. Nút phải: "Newsletter" (bản tin Sư Tử Con, https://sutuconschool.substack.com) và "Học thử (Zalo)". Thanh Page Navigation đi theo thứ tự: Lớp AI Teen → Ảnh lớp học → Sản phẩm học sinh → Video → Journey → Core Beliefs → Education → Media → Organizations → Life Mentors → Products → AI Assistants.
 
 Footer: dải "Một phần của danghong.me" ([Core](../../ecosystem/design-system/core.md) §5).

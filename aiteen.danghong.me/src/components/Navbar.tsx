@@ -196,12 +196,12 @@ export default function Navbar() {
         {/* Right CTA */}
         <div className="flex items-center space-x-3">
           <a
-            href="https://danghong.me"
+            href="https://sutuconschool.substack.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:flex items-center space-x-2 text-[13px] font-bold tracking-tight uppercase border-thin border-border-custom px-5 py-2.5 rounded-full hover:scale-105 hover:bg-secondary/40 transition-all shadow-sm text-foreground/80 hover:text-foreground"
           >
-            <span>danghong.me</span>
+            <span>Newsletter</span>
           </a>
 
           <a
