@@ -6,7 +6,7 @@ title: aiteen.danghong.me Content
 description: "Nội dung dự kiến của aiteen.danghong.me: loại nội dung, nguồn dữ liệu, phần nào link sang Sư Tử Con. Bản nháp."
 description_en: "Planned content for aiteen.danghong.me: content types, data sources, and what links out to Sư Tử Con. Draft."
 owner: hong
-status: draft
+status: active
 version: 0.1
 last_reviewed: 2026-10-23
 ai_readable: true

@@ -6,7 +6,7 @@ title: aiteen.danghong.me Design
 description: "Thiết kế của aiteen.danghong.me: dùng nguyên theme Sư Tử Con từ brand gốc, lõi design system chung, footer hệ sinh thái."
 description_en: "aiteen.danghong.me design: the Sư Tử Con theme as-is from the brand, the shared design core, and the ecosystem footer."
 owner: hong
-status: draft
+status: active
 version: 0.1
 last_reviewed: 2026-10-23
 ai_readable: true
