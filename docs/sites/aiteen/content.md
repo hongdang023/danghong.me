@@ -20,7 +20,7 @@ Nguồn do Hồng chỉ định (2026-12-17). Chỉ đăng dữ liệu có ngu�
 | :--- | :--- | :--- | :--- |
 | Vai trò | Hồng xác nhận 2026-12-17: Mentor AI Teen, học sinh cấp 1, 2, 3 | `src/lib/evidence.ts` | Có |
 | AI Teen, phương pháp | https://sutucon.com (tagline, slogan, câu giới thiệu) | Chép tay vào `evidence.ts` | Có, còn mỏng |
-| Ảnh lớp | Album "Lớp AI Teen 2026" trên dolphin.nemo12.com (portal mentor, sau Cloudflare Access) | Tải 22 ảnh về `public/photos/` (4 ảnh lỗi NOT_FOUND bị bỏ) | Có |
+| Ảnh lớp | Album "Lớp AI Teen 2026" trên dolphin.nemo12.com (portal mentor, sau Cloudflare Access) | Tải 22 ảnh về `public/photos/` (4 ảnh lỗi NOT_FOUND bị bỏ) | Có; Hồng đồng ý đăng công khai 2026-12-17 |
 | Sản phẩm học sinh | https://challenge.sutucon.com (My Personal Website Challenge): Top 3 + 2 Finisher, website, link nhận xét mentor | Chép tay vào `evidence.ts` | Có (5 em) |
 | Video | Kênh YouTube @sutuconvn: Hồng kể về học sinh, phụ huynh nói về con, học sinh kể | Nhúng `youtube-nocookie.com` theo ID trong `evidence.ts` | Có |
 | About (Journey, Core Beliefs, Education, Media) | Chép nguyên từ danghong.me `/about` | Mã chép từ `website/` | Có |
@@ -39,5 +39,4 @@ Mã About, Masters, Products-hub là **bản chép** từ `website/`: sửa nộ
 | AT5 | Nhận xét dạng chữ có đồng ý trích tên (hiện mới có video). |
 | AT7 | Mô tả đúng của Quiz Challenge (https://sutucon.pages.dev hiện mang tên "Conan Learning OS"). |
 | AT8 | Link đăng ký học thử chính thức; CTA hiện dẫn Zalo 0985 679 417 (liên hệ trên sutucon.com). |
-| AT9 | Album trên dolphin đang ở trạng thái Draft: Hồng xác nhận được đăng công khai trên aiteen. |
 | AT10 | Chi tiết khoá AI Teen (12 buổi, phương pháp) đang nằm ở Substack của Sư Tử Con, chưa đưa lên. |
