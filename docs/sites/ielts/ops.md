@@ -14,7 +14,7 @@ ai_readable: true
 
 # ielts.danghong.me Ops
 
-**Trạng thái (2026-11-12):** đang chạy tại https://ielts.danghong.me. Pages project `danghong-ielts` (kết nối Git, root `ielts`, build `npm run build`, output `out`, Node 22), CNAME `ielts` → `danghong-ielts.pages.dev` (proxied) trong zone `danghong.me`. Mỗi lần push `main` có thay đổi trong `ielts/**`, Cloudflare tự build và deploy.
+**Trạng thái (2026-11-12):** đang chạy tại https://ielts.danghong.me. Pages project `danghong-ielts` (kết nối Git, root `ielts.danghong.me` (đổi từ `ielts` ngày 2026-12-17), build `npm run build`, output `out`, Node 22), CNAME `ielts` → `danghong-ielts.pages.dev` (proxied) trong zone `danghong.me`. Mỗi lần push `main` có thay đổi trong `ielts.danghong.me/**`, Cloudflare tự build và deploy.
 
 ## Stack
 
