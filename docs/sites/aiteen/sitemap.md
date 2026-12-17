@@ -14,13 +14,13 @@ ai_readable: true
 
 # aiteen.danghong.me Sitemap
 
-Bản dự kiến, chưa có route thật.
-
 ```text
-/ ... Trang duy nhất (hiện có): Hồng là mentor AI Teen
-      #so-lieu · #lop-hoc · #san-pham · #quiz · #nhan-xet · #bao-chi
+/ ................ AI Teen: hero, số liệu, #lop-hoc, #anh-lop, #san-pham, #video
+├── /about/ ...... #journey · #beliefs · #education · #media (chép từ danghong.me)
+├── /masters/ .... #organizations · #life-mentors; /masters/<id>/ (từ masters.json)
+└── /products-hub/ ?cat=ai-websites | gems (từ products.json)
 ```
 
-Mục tiêu sau này (chưa làm): tách `/projects/` (sản phẩm học sinh) và `/tools/` (Quiz Challenge, Family Dossiers) khi đủ nội dung. CTA "Đăng ký học thử" hiện dẫn về https://sutucon.com cho tới khi có link đăng ký chính thức.
+Mega menu giống danghong.me, 4 mục: **AI Teen**, **About**, **Masters**, **Products**. Nút phải: "danghong.me" và "Học thử (Zalo)". Thanh Page Navigation đi theo thứ tự: AI Teen → Journey → Core Beliefs → Education → Media → Organizations → Life Mentors → AI Websites → AI Assistants.
 
 Footer: dải "Một phần của danghong.me" ([Core](../../ecosystem/design-system/core.md) §5).

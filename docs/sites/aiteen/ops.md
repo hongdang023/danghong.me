@@ -18,7 +18,7 @@ ai_readable: true
 
 ## Stack
 
-Giống [nguvan](../nguvan/ops.md): Next.js 16 (App Router, `output: "export"`), TypeScript, Tailwind CSS 4. Không gọi API, build không cần mạng. Bằng chứng (số liệu, lớp, sản phẩm, nhận xét, báo chí) nằm ở `src/lib/evidence.ts`; ô nào `null`/rỗng thì trang hiện "Đang cập nhật".
+Giống [nguvan](../nguvan/ops.md): Next.js 16 (App Router, `output: "export"`), TypeScript, Tailwind CSS 4. **Build cần mạng:** `/masters` và `/products-hub` đọc `https://media.danghong.me/api/website/*.json` lúc build như `website/` (`src/lib/content.ts`, đổi nguồn bằng `CONTENT_API_URL`). Sửa Masters/Products ở admin media thì phải build lại aiteen. Bằng chứng AI Teen nằm ở `src/lib/evidence.ts`, ảnh lớp ở `public/photos/`.
 
 ```bash
 cd aiteen.danghong.me && npm ci && npm run dev    # :3000

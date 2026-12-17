@@ -1,113 +1,147 @@
-import { QUIZ_URL, SUTUCON_URL, TRIAL_URL, classes, press, products, stats, testimonials } from "@/lib/evidence";
+import { ArrowRight, ExternalLink, Trophy } from "lucide-react";
+import PageNavigation from "@/components/PageNavigation";
+import {
+  CHALLENGE_URL, LEVELS, METHOD, ROLE, SUTUCON_URL, YOUTUBE_URL, ZALO_URL,
+  mentorClips, parentClips, photos, stats, studentClips, studentWorks, type Clip,
+} from "@/lib/evidence";
 
-function Todo({ children }: { children: React.ReactNode }) {
-  return <div className="todo rounded-xl p-5 text-sm">Đang cập nhật · {children}</div>;
+function SectionHead({ id, title, sub }: { id: string; title: string; sub?: string }) {
+  return (
+    <div id={id} className="text-center mb-12 scroll-mt-28">
+      <h2 className="text-3xl font-black uppercase tracking-tight mb-3">{title}</h2>
+      {sub && <p className="text-foreground/60 text-sm max-w-2xl mx-auto">{sub}</p>}
+    </div>
+  );
 }
 
-function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+function YouTube({ clip }: { clip: Clip }) {
   return (
-    <section id={id} className="mx-auto max-w-5xl px-5 py-12">
-      <h2 className="mb-6 text-2xl font-bold">{title}</h2>
-      {children}
-    </section>
+    <figure className="bg-card border-thin border-border-custom rounded-2xl overflow-hidden shadow-sm">
+      <div className="aspect-video">
+        <iframe
+          className="w-full h-full"
+          src={`https://www.youtube-nocookie.com/embed/${clip.id}`}
+          title={clip.title}
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        />
+      </div>
+      <figcaption className="p-4 text-sm font-semibold">{clip.title}</figcaption>
+    </figure>
   );
 }
 
 export default function Home() {
   return (
-    <>
-      <header className="bg-secondary">
-        <div className="mx-auto max-w-5xl px-5 py-16">
-          <p className="text-sm font-semibold uppercase tracking-wide text-accent">AI Teen · Sư Tử Con</p>
-          <h1 className="mt-3 text-4xl font-bold leading-tight sm:text-5xl">Hồng, mentor lớp AI Teen</h1>
-          <p className="mt-5 max-w-2xl text-lg text-muted">
-            Đồng hành cùng học sinh cấp 2–3 học AI, tư duy phản biện và giải quyết vấn đề qua dự án, để các con tự làm ra sản phẩm thật.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {TRIAL_URL ? (
-              <a href={TRIAL_URL} className="rounded-full bg-accent px-6 py-3 font-semibold text-on-accent">Đăng ký học thử</a>
-            ) : (
-              <a href={SUTUCON_URL} className="rounded-full bg-accent px-6 py-3 font-semibold text-on-accent">Tìm hiểu Sư Tử Con</a>
-            )}
-            <a href={QUIZ_URL} className="rounded-full border border-line px-6 py-3 font-semibold">Thử Quiz Challenge</a>
+    <div>
+      {/* Hero */}
+      <section className="pt-16 pb-12 px-6">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p className="text-[11px] font-bold tracking-widest uppercase text-accent mb-4">AI Teen · Sư Tử Con</p>
+            <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight mb-5">Hồng Đặng<br />{ROLE}</h1>
+            <p className="text-foreground/70 text-lg mb-2">{LEVELS} học AI qua dự án và tự làm ra sản phẩm thật.</p>
+            <p className="text-foreground/50 text-sm mb-8">“{METHOD.slogan}”</p>
+            <div className="flex flex-wrap gap-3">
+              <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[13px] font-bold uppercase bg-accent text-white px-6 py-3 rounded-full hover:bg-accent/90 transition-all">
+                Đăng ký học thử <ArrowRight size={14} />
+              </a>
+              <a href="#san-pham" className="text-[13px] font-bold uppercase border-thin border-border-custom px-6 py-3 rounded-full hover:bg-secondary/40 transition-all">Xem sản phẩm học sinh</a>
+            </div>
           </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={photos[0]} alt="Lớp AI Teen 2026" className="rounded-2xl shadow-sm w-full aspect-[4/3] object-cover" />
         </div>
-      </header>
+      </section>
 
-      <Section id="so-lieu" title="Con số">
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+      {/* Stats */}
+      <section className="py-10 px-6 bg-foreground/[0.01] border-y-thin border-border-custom">
+        <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
           {stats.map((s) => (
-            <div key={s.label} className={s.value ? "rounded-xl border border-line bg-card p-5" : "todo rounded-xl p-5"}>
-              <div className="text-3xl font-bold">{s.value ?? "—"}</div>
-              <div className="mt-1 text-sm text-muted">{s.label}</div>
+            <div key={s.label} className={s.value ? "bg-card border-thin border-border-custom rounded-2xl p-6" : "todo rounded-2xl p-6"}>
+              <div className="text-3xl font-black">{s.value ?? "—"}</div>
+              <div className="mt-1 text-xs text-foreground/60">{s.label}{!s.value && " · đang cập nhật"}</div>
             </div>
           ))}
         </div>
-      </Section>
+      </section>
 
-      <Section id="lop-hoc" title="Lớp học">
-        {classes.length ? (
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {classes.map((c) => (
-              <li key={c.name} className="rounded-xl border border-line bg-card p-5">
-                <h3 className="font-semibold">{c.name}</h3>
-                <p className="text-sm text-muted">{c.period} · {c.grade}</p>
-                <p className="mt-2">{c.note}</p>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <Todo>các khoá AI Teen Hồng đã dạy, thời gian, khối lớp, ảnh lớp.</Todo>
-        )}
-      </Section>
-
-      <Section id="san-pham" title="Sản phẩm của học sinh">
-        {products.length ? (
-          <ul className="grid gap-4 sm:grid-cols-3">
-            {products.map((p) => (
-              <li key={p.title} className="rounded-xl border border-line bg-card p-5">
-                <h3 className="font-semibold">{p.url ? <a href={p.url}>{p.title}</a> : p.title}</h3>
-                <p className="text-sm text-muted">{p.student}</p>
-                <p className="mt-2 text-sm">{p.description}</p>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <Todo>sản phẩm học sinh làm trong lớp (có sự đồng ý của phụ huynh).</Todo>
-        )}
-      </Section>
-
-      <Section id="quiz" title="Quiz Challenge">
-        <div className="rounded-xl border border-line bg-card p-6">
-          <p>Nền tảng thử thách học AI cho teen, chơi trực tiếp trên web.</p>
-          <a href={QUIZ_URL} className="mt-3 inline-block font-semibold text-accent underline">sutucon.pages.dev →</a>
+      {/* Lớp học */}
+      <section className="py-14 px-6">
+        <div className="max-w-4xl mx-auto">
+          <SectionHead id="lop-hoc" title="Lớp AI Teen" sub={METHOD.tagline} />
+          <div className="bg-card border-thin border-border-custom p-8 md:p-10 rounded-2xl shadow-sm">
+            <p className="text-lg leading-relaxed">{METHOD.summary}</p>
+            <p className="mt-4 text-foreground/60 text-sm">
+              Lịch học, học phí và chương trình chi tiết do Sư Tử Con quản lý:{" "}
+              <a href={SUTUCON_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-semibold hover:underline">sutucon.com</a>.
+            </p>
+          </div>
         </div>
-      </Section>
+      </section>
 
-      <Section id="nhan-xet" title="Nhận xét">
-        {testimonials.length ? (
-          <div className="grid gap-4 sm:grid-cols-2">
-            {testimonials.map((t) => (
-              <figure key={t.author} className="rounded-xl border border-line bg-card p-5">
-                <blockquote>“{t.quote}”</blockquote>
-                <figcaption className="mt-3 text-sm text-muted">{t.author} · {t.role}</figcaption>
-              </figure>
+      {/* Ảnh lớp */}
+      <section className="py-14 px-6">
+        <div className="max-w-6xl mx-auto">
+          <SectionHead id="anh-lop" title="Ảnh lớp học" sub="Album Lớp AI Teen 2026" />
+          <div className="columns-2 md:columns-3 lg:columns-4 gap-3 [&>img]:mb-3">
+            {photos.map((src, i) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img key={src} src={src} alt={`Lớp AI Teen 2026, ảnh ${i + 1}`} loading="lazy" className="w-full rounded-xl" />
             ))}
           </div>
-        ) : (
-          <Todo>lời nhận xét thật của học sinh, phụ huynh hoặc Sư Tử Con.</Todo>
-        )}
-      </Section>
+        </div>
+      </section>
 
-      {press.length > 0 && (
-        <Section id="bao-chi" title="Báo chí">
-          <ul className="space-y-2">
-            {press.map((p) => (
-              <li key={p.url}><a href={p.url} className="underline">{p.title}</a> <span className="text-muted">· {p.outlet}, {p.date}</span></li>
+      {/* Sản phẩm học sinh */}
+      <section className="py-14 px-6 bg-foreground/[0.01] border-y-thin border-border-custom">
+        <div className="max-w-6xl mx-auto">
+          <SectionHead id="san-pham" title="Sản phẩm của học sinh" sub="My Personal Website Challenge: mỗi em tự làm website, viết phản tư 4F và quay video, rồi nhận nhận xét chi tiết từ mentor." />
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {studentWorks.map((w) => (
+              <article key={w.name} className="bg-card border-thin border-border-custom rounded-2xl p-6 shadow-sm flex flex-col">
+                {w.award && (
+                  <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-accent mb-2"><Trophy size={13} /> {w.award}</p>
+                )}
+                <h3 className="text-xl font-black">{w.name}</h3>
+                <p className="text-xs text-foreground/50 mb-3">{w.grade}</p>
+                <p className="text-sm text-foreground/80 flex-grow">{w.summary}</p>
+                <div className="mt-5 flex flex-wrap gap-4 text-[13px] font-bold">
+                  <a href={w.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-accent hover:underline">Website <ExternalLink size={12} /></a>
+                  <a href={w.feedback} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:underline">Nhận xét mentor <ExternalLink size={12} /></a>
+                  {w.video && (
+                    <a href={`https://www.youtube.com/watch?v=${w.video}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:underline">Video <ExternalLink size={12} /></a>
+                  )}
+                </div>
+              </article>
             ))}
-          </ul>
-        </Section>
-      )}
-    </>
+          </div>
+          <p className="text-center mt-8 text-sm">
+            <a href={CHALLENGE_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">Xem toàn bộ Challenge →</a>
+          </p>
+        </div>
+      </section>
+
+      {/* Video */}
+      <section className="py-14 px-6">
+        <div className="max-w-6xl mx-auto">
+          <SectionHead id="video" title="Video" sub="Mentor, phụ huynh và học sinh kể về hành trình học AI." />
+          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Hồng kể về học sinh</h3>
+          <div className="grid md:grid-cols-2 gap-6 mb-12">{mentorClips.map((c) => <YouTube key={c.id} clip={c} />)}</div>
+          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Phụ huynh nói về con</h3>
+          <div className="grid md:grid-cols-3 gap-6 mb-12">{parentClips.map((c) => <YouTube key={c.id} clip={c} />)}</div>
+          <h3 className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-4">Học sinh kể</h3>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[...studentClips, ...studentWorks.filter((w) => w.video).map((w) => ({ id: w.video!, title: `${w.name} · ${w.grade.split(" · ")[0]}` }))].map((c) => <YouTube key={c.id} clip={c} />)}
+          </div>
+          <p className="text-center mt-8 text-sm">
+            <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">Kênh YouTube Sư Tử Con →</a>
+          </p>
+        </div>
+      </section>
+
+      <PageNavigation currentHref="/" />
+    </div>
   );
 }

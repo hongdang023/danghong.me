@@ -20,4 +20,10 @@ ai_readable: true
 | Lõi | [Core](../../ecosystem/design-system/core.md): lưới, truy cập, tên token, footer hệ sinh thái |
 | Ngoại lệ của site | Chưa có |
 
-**Hiện trạng (2026-12-17):** https://sutucon.com/brand chưa công bố màu, font hay quy tắc logo, nên `aiteen.danghong.me/src/app/globals.css` dùng bộ giá trị **tạm** (nền kem, nhấn cam đất, font Be Vietnam Pro) theo tên token Core §4. Thay khi có Brand Guidelines ([TS1](../../ecosystem/design-system/themes/sutucon.md)). Ô bằng chứng còn trống hiển thị khung viền đứt "Đang cập nhật".
+**Hiện trạng (2026-12-17):** Hồng quyết định lấy nguyên **cách trình bày của danghong.me** (mega menu, thẻ, typography Inter, bảng màu Warm Apple) cho cả site, kể cả trang AI Teen; `globals.css` chép từ `website/`. Theme [sutucon](../../ecosystem/design-system/themes/sutucon.md) chỉ áp cho nội dung brand (tên, slogan, link). Lý do phụ: https://sutucon.com/brand chưa công bố token (TS1).
+
+| Thành phần | Nguồn |
+| :--- | :--- |
+| Navbar (mega menu), PageNavigation, OutcomeCard, ProductDetail | Chép từ `website/src/components/` |
+| Thẻ sản phẩm học sinh, khối video YouTube, lưới ảnh dạng masonry | Riêng aiteen (`src/app/page.tsx`) |
+| Ô thiếu dữ liệu | Khung viền đứt `.todo` |
