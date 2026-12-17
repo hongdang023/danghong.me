@@ -28,7 +28,7 @@ Nguồn do Hồng chỉ định (2026-12-17). Chỉ đăng dữ liệu có ngu�
 | Sản phẩm AI của Hồng | JSON API media (`products.json`) | Đọc lúc build như website | Có |
 | Lịch lớp, học phí | Thuộc Sư Tử Con | Link sang sutucon.com | Link |
 
-Mã About, Masters, Products-hub là **bản chép** từ `website/`: sửa nội dung cứng ở `website/` thì phải chép lại.
+Mã About, Masters, Products-hub (kể cả `story-games.ts`, `public/games/`) là **bản chép** từ `website/`: sửa nội dung cứng ở `website/` thì phải chép lại.
 
 ## Việc còn mở
 

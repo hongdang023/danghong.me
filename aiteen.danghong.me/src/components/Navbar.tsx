@@ -128,7 +128,7 @@ const MEGA_MENU_DATA: MegaCategory[] = [
       {
         title: "Sản phẩm AI của Hồng",
         items: [
-          { title: "AI Websites", desc: "Các ứng dụng Web Applications & Live Demos", href: "/products-hub?cat=ai-websites", icon: <Globe size={16} /> },
+          { title: "Education", desc: "Sản phẩm giáo dục, gồm chuỗi game Ngữ văn", href: "/products-hub?cat=education", icon: <Globe size={16} /> },
           { title: "AI Assistants", desc: "Gemini Gems & Trợ lý AI cá nhân hóa", href: "/products-hub?cat=gems", icon: <Bot size={16} /> }
         ]
       }

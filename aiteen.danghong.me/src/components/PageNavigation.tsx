@@ -16,7 +16,7 @@ export const NAV_ITEMS_SEQUENCE: NavSequenceItem[] = [
   { title: "Media", href: "/about#media" },
   { title: "Organizations", href: "/masters#organizations" },
   { title: "Life Mentors", href: "/masters#life-mentors" },
-  { title: "AI Websites", href: "/products-hub?cat=ai-websites" },
+  { title: "Products", href: "/products-hub" },
   { title: "AI Assistants", href: "/products-hub?cat=gems" },
 ];
 
