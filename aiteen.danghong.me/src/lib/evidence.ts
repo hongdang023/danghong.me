@@ -30,7 +30,8 @@ export const stats: Stat[] = [
 // Nguồn: https://dolphin.nemo12.com/albums/album-sutucon-ai-teen ("Lớp AI Teen 2026"), tải về public/photos.
 const numbered = (prefix: string, n: number) =>
   Array.from({ length: n }, (_, i) => `/photos/${prefix}-${String(i + 1).padStart(2, "0")}.jpg`);
-export const photos = numbered("lop", 22);
+// Đã gỡ lop-14, lop-21: ảnh chụp nhóm chat (2026-12-23).
+export const photos = numbered("lop", 22).filter((p) => !/lop-(14|21)\.jpg$/.test(p));
 // Nguồn: album "NEMO AI (Offline Class)" và "NGUVAN12" trên dolphin.nemo12.com (2026-12-23), đã bỏ ảnh trùng và metadata.
 export const offlinePhotos = numbered("offline", 8);
 export const vanPhotos = numbered("van", 7);
