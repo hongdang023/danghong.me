@@ -237,7 +237,7 @@ export default function MastersClientPage({ masterOrganizations, lifeMentors }: 
       )}
       <PageNavigation 
         prev={
-          activeTab === "organizations" ? { title: "Who is the Impostor?", href: "/about#game" } :
+          activeTab === "organizations" ? { title: "Lớp AI Teen", href: "/classes/ai-teen" } :
           { title: "Organizations", href: "/masters#organizations" }
         }
         next={

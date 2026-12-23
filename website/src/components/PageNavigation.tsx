@@ -16,6 +16,12 @@ export const NAV_ITEMS_SEQUENCE: NavSequenceItem[] = [
   { title: "Hobbies", href: "/about#hobbies" },
   { title: "Who is the Impostor?", href: "/about#game" },
   
+  // Phân vùng My Classes
+  { title: "My Classes", href: "/classes" },
+  { title: "Lớp Ngữ văn", href: "/classes/van" },
+  { title: "Lớp IELTS & tiếng Anh", href: "/classes/ielts" },
+  { title: "Lớp AI Teen", href: "/classes/ai-teen" },
+
   // Phân vùng Masters
   { title: "Organizations", href: "/masters#organizations" },
   { title: "Life Mentors", href: "/masters#life-mentors" },

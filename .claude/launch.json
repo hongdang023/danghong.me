@@ -8,9 +8,12 @@
         "--prefix",
         "website",
         "run",
-        "dev"
+        "dev",
+        "--",
+        "-p",
+        "3300"
       ],
-      "port": 3000
+      "port": 3300
     },
     {
       "name": "ielts",

@@ -131,7 +131,7 @@ export default function ToolsClientPage({ toolsCategoriesData, toolsPhilosophy }
                 viewport={{ once: true, margin: "-100px" }}
                 className={
                   catIdx === 0 
-                    ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" 
+                    ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" 
                     : "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4"
                 }
               >

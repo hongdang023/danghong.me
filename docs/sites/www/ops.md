@@ -8,7 +8,7 @@ description_en: "Running danghong.me: Cloudflare Pages Git builds, publishing co
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-10-23
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -28,6 +28,8 @@ ai_readable: true
 1. Mở https://media.danghong.me/admin/ → nhóm tab *danghong.me*.
 2. Sửa, rồi bấm **Xuất bản website**. Admin gọi deploy hook (secret `WEBSITE_DEPLOY_HOOK` của `danghong-media`), Cloudflare build lại trong vài phút.
 
+`npm run dev` và `npm run build` xoá `fetch-cache` của Next trước khi chạy, để luôn lấy nội dung mới nhất từ D1.
+
 Chi tiết từng bước và thiết lập hook: [Deployment](../../ecosystem/deployment.md) §1.
 
 ## 2. Sửa code
@@ -37,9 +39,11 @@ Chi tiết từng bước và thiết lập hook: [Deployment](../../ecosystem/d
 3. Sửa trang docs tương ứng trong cùng commit (bảng ở `CLAUDE.md`).
 4. Merge vào `main`, push. Pages tự build.
 
+Thêm hoặc đổi ảnh, video trong `lib/classes.ts`: tải file lên R2 `website/classes/` **trước** khi push, nếu không trang sẽ lỗi 404 (Cloudflare còn nhớ lỗi 404 thêm vài phút).
+
 ## 3. Kiểm tra sau deploy
 
-- Trang chủ, `/products-hub`, `/list/collection`, `/books` mở được.
+- Trang chủ, `/classes` và ba trang lớp (đủ ảnh, video phát được), `/products-hub`, `/list/collection`, `/books` mở được.
 - `/api/showcase.json` có đủ sản phẩm như trong D1.
 
 ## Việc còn mở
@@ -53,3 +57,4 @@ Gốc từ [Audit 2026-10](../../audit/2026-10.md) §3, đối chiếu lại 202
 | W5 | Điểm 4D của khoá học chưa có trong dữ liệu |
 | W6 | Cảnh báo ESLint còn tồn |
 | W7 | Quiz 3 lớp mới có ở LD#1 ([Quiz standards](quiz-standards.md)) |
+| W9 | Nội dung My Classes còn nằm trong code (`lib/classes.ts`), chưa sửa được ở media admin |

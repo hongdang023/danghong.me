@@ -41,3 +41,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Ảnh, video lớp học để chạy thử; bản chính nằm trên R2 (media.danghong.me/website/classes/)
+/public/classes/

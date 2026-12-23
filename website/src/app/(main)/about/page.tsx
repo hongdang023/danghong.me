@@ -614,7 +614,7 @@ export default function AboutPage() {
           activeTab === "education" ? { title: "Hobbies", href: "/about#hobbies" } :
           activeTab === "hobbies" ? { title: "Media", href: "/about#media" } :
           activeTab === "media" ? { title: "Who is the Impostor?", href: "/about#game" } :
-          activeTab === "game" ? { title: "Organizations", href: "/masters#organizations" } : undefined
+          activeTab === "game" ? { title: "My Classes", href: "/classes" } : undefined
         } 
       />
     </div>
