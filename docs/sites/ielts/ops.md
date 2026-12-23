@@ -8,7 +8,7 @@ description_en: "Operations for ielts.danghong.me: Next.js static export on Clou
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -22,12 +22,13 @@ Giống [danghong.me](../www/architecture.md): Next.js (App Router, `output: "ex
 
 ## Đã làm
 
-1. Code `ielts/` theo [sitemap](sitemap.md): Landing, About, Teaching Method, Resources (kèm `/resources/tra-cuu/` và `/resources/chon-noi-hoc/`), Students, Newsletter, Hỏi đáp, Quyền riêng tư.
+1. Code `ielts/` theo [sitemap](sitemap.md): Landing, About, Teaching Method, Resources (kèm năm toolkit), Students, Newsletter, Hỏi đáp, Quyền riêng tư.
 2. `media/` đã deploy endpoint `/api/ielts/schools.json`. Danh sách trường **còn trống**: Hồng nhập ở tab **ielts** của admin media.
 3. Pages project và CNAME đã tạo ngày 2026-11-12 (bằng API, theo cấu hình của `danghong-nguvan`). `public/_redirects` chuyển route cũ (`/phu-huynh`, `/hoc-sinh`, `/sinh-vien`, `/tra-cuu`, `/phuong-phap`, `/mentor`) sang route mới.
 
 ## Việc còn lại
 
+- Gửi `https://ielts.danghong.me/sitemap.xml` lên Google Search Console.
 - Chốt kênh liên hệ riêng (IE2): nút "Hỏi Hồng" hiện trỏ Facebook cá nhân.
 - Nhập dữ liệu trường rồi build lại site (chưa có deploy hook).
 - Nội dung chưa đăng vì chưa xác nhận: lời của Hải An và Anh Tú, ảnh vẽ nghệ thuật, mẫu báo cáo tiến độ, bài Newsletter đầu tiên.
@@ -39,7 +40,7 @@ cd ielts && npm ci && npm run dev    # :3000
 npm run lint && npm run build        # static export ra out/
 ```
 
-Build đọc `https://media.danghong.me/api/ielts/schools.json` (đổi nguồn bằng `IELTS_API_URL`). Không đọc được thì build vẫn qua với danh sách trống. Sửa dữ liệu trường xong phải build lại site; deploy hook cho `danghong-ielts` chưa nối (media admin chỉ có nút Xuất bản cho danghong.me).
+Build đọc `https://media.danghong.me/api/ielts/schools.json` (đổi nguồn bằng `IELTS_API_URL`). Không đọc được thì build vẫn qua với danh sách trống. Trang About đọc thêm thành tích từ `https://media.danghong.me/api/about.json`, lỗi thì ẩn phần đó. Sửa dữ liệu trường xong phải build lại site; deploy hook cho `danghong-ielts` chưa nối (media admin chỉ có nút Xuất bản cho danghong.me).
 
 ## Dữ liệu và ảnh
 

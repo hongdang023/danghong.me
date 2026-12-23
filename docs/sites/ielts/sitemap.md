@@ -8,7 +8,7 @@ description_en: "Sitemap for ielts.danghong.me: Landing, About Hồng, Teaching 
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -16,15 +16,19 @@ ai_readable: true
 
 Cấu trúc do Hồng chốt 2026-11-11, thay cho cấu trúc theo mục tiêu (xét tuyển, du học, ra trường) ở bản 0.2. Mục đích của site là **xây niềm tin cho Hồng**; mục tiêu của người đọc (xét tuyển, du học, ra trường) chỉ là cách mở đầu ở Landing, không còn là trang riêng.
 
-Các route dưới đây **đã có trong mã nguồn và đang chạy** (2026-11-12). Route cũ được chuyển bằng `ielts/public/_redirects`. Trong code, `/resources/tra-cuu/` và `/resources/chon-noi-hoc/` là hai toolkit; chưa có `/newsletter/<slug>/` vì chưa có bài viết.
+Các route dưới đây **đã có trong mã nguồn và đang chạy** (2026-11-12). Route cũ được chuyển bằng `ielts/public/_redirects`. Từ 2026-12-23 có năm toolkit dưới `/resources/`, cùng `sitemap.xml`, `robots.txt`, trang 404, icon và ảnh chia sẻ; thêm trang mới thì thêm vào `src/app/sitemap.ts`. Chưa có `/newsletter/<slug>/` vì chưa có bài viết.
 
 ```text
-/ ..................... Landing: chọn vai trò (bước 1) và mục tiêu (bước 2), rồi hero theo lựa chọn; IELTS Mentor tại Nemo12
+/ ..................... Landing: chọn vai trò và mục tiêu (hero theo lựa chọn), rồi điểm thật, bốn công cụ, một dòng liên hệ
 ├── /about/ ........... About Hồng: My Journey, Core Beliefs, Education, Hobbies
-├── /teaching-method/ . Triết lý dạy, sub-skills, Band Descriptors, câu chuyện học viên, Learner/Learning Understanding
+├── /teaching-method/ . Triết lý, Learning Cycle, sub-skills, Band Descriptors, bốn chuyện lớp học (mở gập), cơ sở lý thuyết và nguồn (mở gập)
 ├── /resources/ ....... Toolkits và Websites để học IELTS
-│   └── /resources/tra-cuu/ ... Tra cứu chuẩn đầu ra theo trường (một toolkit)
-├── /students/ ........ Ảnh học viên, học viên nói gì về Hồng, ảnh chụp testimonial
+│   ├── /resources/tinh-diem/ .... Tính Overall, khoảng cách tới mục tiêu, số câu đúng sang band
+│   ├── /resources/dem-nguoc/ .... Tính ngược ngày thi từ hạn nộp, kiểm phiếu cũ còn trong 2 năm
+│   ├── /resources/ky-thi/ ....... Cấu trúc bốn phần thi, cách chấm, hiệu lực, thi lại một kỹ năng
+│   ├── /resources/chon-noi-hoc/ . 5 câu hỏi chọn nơi học
+│   └── /resources/tra-cuu/ ...... Điểm cần đạt: danh sách trường và bốn bước tự tìm quy chế
+├── /students/ ........ Ảnh, video lớp học (chỉ hiện khi có đồng ý), lời học viên, phần tự tổng kết
 └── /newsletter/ ...... Bài viết của Hồng (có trích nguồn)
     └── /newsletter/<slug>/ ... Một bài viết
 
@@ -33,17 +37,15 @@ Các route dưới đây **đã có trong mã nguồn và đang chạy** (2026-1
 
 ## Mega-menu (kiểu danghong.me)
 
-Mega-menu là **menu thật cho từng mục**: rê chuột hoặc focus bằng bàn phím mở panel riêng, trong panel là các nav-item nhỏ (icon, tên, một dòng phụ), chia nhóm khi cần, kèm một thẻ nổi bật.
+Rê chuột hoặc focus bằng bàn phím mở một hàng mục con (icon, tên, một dòng phụ). Rút gọn 2026-12-23: không chia nhóm, không thẻ nổi bật; Students và Newsletter là link thẳng vì mỗi trang chỉ có hai phần. Menu điện thoại chỉ có năm mục cấp 1. Cuối thanh: nút **Hỏi cô Hồng** (viền).
 
-Mỗi mục cấp 1 mở ra 3 đến 4 mục con (icon + tên ngắn) và một thẻ nổi bật bên phải. Newsletter là một mục cấp 1. Cuối thanh: nút **Hỏi Hồng** (viền; nút san hô duy nhất của mỗi màn nằm trong trang).
-
-| Cấp 1 | Mục con | Thẻ nổi bật |
-| :--- | :--- | :--- |
-| **About Hồng** | My Journey · Core Beliefs · Education · Hobbies | Hồng thi lại IELTS 25/01/2027 |
-| **Teaching Method** | Nhóm "Cách nhìn": Triết lý dạy học · Competency-based · Inquiry-based. Nhóm "Cách dạy": Learning Cycle · Sub-skills · Band Descriptors · Hiểu người học | Learning Cycle (tương tác) |
-| **Resources** | Nhóm "Toolkits": Điểm cần đạt · Band Descriptors · Đếm ngược · Chọn nơi học. Nhóm "Websites": IELTS.org · British Council · IDP IELTS | Tra cứu chuẩn đầu ra theo trường |
-| **Students** | Lớp học · Học viên nói gì · Testimonials | Phản hồi mới nhất |
-| **Newsletter** | Từng kỹ năng · Learning Plan · Nâng 1 band cần bao lâu · Nên tập trung band nào | Bài mới nhất |
+| Cấp 1 | Mục con |
+| :--- | :--- |
+| **About Hồng** | My Journey · Core Beliefs · Education · Hobbies |
+| **Teaching Method** | Triết lý · Learning Cycle · Band Descriptors · Chuyện lớp học |
+| **Resources** | Điểm cần đạt · Tính điểm · Đếm ngược · Kỳ thi IELTS · Chọn nơi học |
+| **Students** | Không có |
+| **Newsletter** | Không có |
 
 ## Mỗi trang giải quyết nghi ngờ nào
 

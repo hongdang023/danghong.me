@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
-/* Theme Warm Reef (Nemo12 frame, Hồng's marks): docs/ecosystem/design-system/themes/warm-reef.md */
+/* Theme Nemo Sea, taken from the Nemo12 class videos: docs/ecosystem/design-system/themes/nemo-sea.md */
 :root {
-  --background: #FFFBF6;
-  --foreground: #201B18;
-  --muted: #5A514B;
-  --secondary: #FBE9D9;
-  --tag-ink: #8A3200;
-  --accent: #C94000;        /* coral-deep, provisional (docs TW1) */
-  --accent-bright: #EC6100;
-  --highlight: #E5B800;     /* only with dark text */
-  --band-deep: #173256;
-  --border: #EADFD3;
+  --background: #F7FBFC;
+  --foreground: #0D181C;
+  --muted: #48606C;
+  --secondary: #DFF0F6;
+  --tag-ink: #003151;
+  --accent: #C43A16;        /* coral for text and buttons: 4.5:1 on white and on --secondary */
+  --accent-bright: #F45B32; /* the video coral: underlines, dots, rings; never small text */
+  --highlight: #FF8A3C;     /* only with dark text or on --band-deep */
+  --band-deep: #003151;
+  --border: #CFE4EC;
   --card: #FFFFFF;
-  --radius: 0.75rem;
+  --radius: 1.25rem;
 }
 
 @theme inline {
@@ -28,7 +28,10 @@
   --color-highlight: var(--highlight);
   --color-line: var(--border);
   --color-card: var(--card);
-  --font-sans: var(--font-inter), Arial, system-ui, sans-serif;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.25rem;
+  --font-sans: var(--font-nunito), Arial, system-ui, sans-serif;
+  --font-head: var(--font-baloo), var(--font-nunito), sans-serif;
   --font-hand: var(--font-caveat), cursive;
 }
 
@@ -40,27 +43,35 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Inter 800 headings; 1.35 leaves room for stacked Vietnamese diacritics. */
+/* In the base layer so text-white still wins on dark blocks. */
+@layer base { h1, h2, h3 { color: var(--band-deep); } }
+
+/* Baloo 2 headings; 1.25 leaves room for stacked Vietnamese diacritics. */
 h1, h2, h3 {
-  font-weight: 800;
-  line-height: 1.35;
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
 }
 
-/* Buttons: 44px tall, one radius. At most one .btn-accent per screen. */
+/* In the components layer so utilities such as `hidden` can override .btn. */
+@layer components {
+/* Buttons: 44px pills. At most one .btn-accent per screen. */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 2.75rem;
   padding: 0 1.25rem;
-  border-radius: var(--radius);
-  font-weight: 700;
-  border: 1.5px solid transparent;
+  border-radius: 999px;
+  font-weight: 800;
+  border: 2px solid transparent;
   transition: transform 80ms ease, background-color 120ms ease;
 }
 .btn:active { transform: translateY(1px); }
 .btn-accent { background: var(--accent); color: #fff; }
-.btn-outline { background: transparent; color: var(--foreground); border-color: var(--foreground); }
+.btn-outline { background: transparent; color: var(--band-deep); border-color: var(--band-deep); }
+}
 
 .card-box {
   background: var(--card);
@@ -68,10 +79,30 @@ h1, h2, h3 {
   border-radius: var(--radius);
 }
 
-a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+/* White-framed picture, as the camera frame in the videos. */
+.frame { border: 4px solid #fff; border-radius: var(--radius); box-shadow: 0 6px 22px rgba(0, 49, 81, 0.16); }
+
+/* Timeline marks: next, done, current. */
+.dot { display: block; flex: none; width: 14px; height: 14px; border: 3px solid var(--highlight); border-radius: 999px; background: #fff; }
+.dot.done { background: var(--highlight); }
+.dot.on { width: 20px; height: 20px; border-color: var(--accent-bright); background: var(--accent-bright); }
+
+/* The word being spoken. One per page, in the main heading. */
+.said { white-space: nowrap; color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent-bright); text-decoration-thickness: 0.08em; text-underline-offset: 0.12em; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
   outline: 3px solid var(--accent-bright);
   outline-offset: 2px;
 }
+
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 50; background: var(--card); padding: 0.75rem 1rem; border-radius: var(--radius); font-weight: 700; }
+
+/* Anchors land below the sticky header. */
+[id] { scroll-margin-top: 88px; }
+
+.faq summary::-webkit-details-marker { display: none; }
+.faq[open] .faq-mark { transform: rotate(45deg); }
 
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
@@ -81,30 +112,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .mega .mm { display: flex; align-items: center; height: 72px; }
 .mega .top {
   display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px;
-  border-radius: var(--radius); font-weight: 600; font-size: 15px; color: var(--muted); white-space: nowrap;
+  border-radius: var(--radius); font-weight: 700; font-size: 15px; color: var(--band-deep); white-space: nowrap;
 }
 .mega .top.on, .mega .mm:hover .top, .mega .mm:focus-within .top { background: var(--secondary); color: var(--tag-ink); }
 .mega .panel {
   display: none; position: absolute; left: 0; right: 0; top: 72px; background: var(--card);
-  border-bottom: 1px solid var(--border); box-shadow: 0 22px 40px rgba(32, 27, 24, 0.12);
+  border-bottom: 1px solid var(--border); box-shadow: 0 22px 40px rgba(0, 49, 81, 0.12);
 }
 .mega .mm:hover .panel, .mega .mm:focus-within .panel { display: block; }
-.mega .pg { display: grid; gap: 40px; padding: 28px 0 32px; }
-.mega .pg.c3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 340px; }
-.mega .pg.c2 { grid-template-columns: minmax(0, 1fr) 340px; }
-.mega .grp { font-weight: 700; font-size: 13px; color: var(--muted); margin: 0 0 8px 12px; }
-.mega .it { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--radius); font-weight: 700; font-size: 16px; }
+.mega .pg { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 4px 8px; padding-top: 16px; padding-bottom: 20px; }
+.mega .it { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--radius); font-weight: 800; font-size: 16px; color: var(--band-deep); }
 .mega .it:hover { background: var(--secondary); }
 .mega .it small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); line-height: 1.4; }
-.mega .feat { background: var(--secondary); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
 
-/* Hobbies gallery cards: pattern of danghong.me/community (4:3 photo cards, 24px radius, hover reveal). */
+/* Hobbies gallery cards: pattern of danghong.me/community (4:3 photo cards, 20px radius, hover reveal). */
 .hcard {
   position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; padding: 0; border: 0.5px solid var(--border);
-  border-radius: 24px; overflow: hidden; cursor: pointer; background: #f2e8dc; text-align: left; font: inherit; color: #fff;
-  box-shadow: 0 1px 2px rgba(32, 27, 24, 0.08); transition: transform 0.5s, box-shadow 0.5s;
+  border-radius: var(--radius); overflow: hidden; cursor: pointer; background: #DFF0F6; text-align: left; font: inherit; color: #fff;
+  box-shadow: 0 1px 2px rgba(0, 49, 81, 0.08); transition: transform 0.5s, box-shadow 0.5s;
 }
-.hcard:hover, .hcard:focus-visible { transform: translateY(-4px); box-shadow: 0 22px 40px rgba(32, 27, 24, 0.18); }
+.hcard:hover, .hcard:focus-visible { transform: translateY(-4px); box-shadow: 0 22px 40px rgba(0, 49, 81, 0.18); }
 .himg { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s; }
 .hcard:hover .himg { transform: scale(1.05); }
 .hshade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.4), transparent); opacity: 0.85; transition: opacity 0.5s; }

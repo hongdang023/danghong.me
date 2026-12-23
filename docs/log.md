@@ -18,6 +18,7 @@ Mới nhất ở trên. Mỗi dòng: ngày, yêu cầu hoặc thay đổi, trang
 
 | Ngày | Yêu cầu / thay đổi | Trang |
 | :--- | :--- | :--- |
+| 2026-12-23 | Hồng: ielts.danghong.me giảm tải nội dung, thêm ảnh và video lớp học (chờ đồng ý mới công khai), design system theo khung hình video Nemo12 | [Theme nemo-sea](ecosystem/design-system/themes/nemo-sea.md), [ielts design](sites/ielts/design.md) |
 | 2026-12-10 | Tách toàn bộ mã nguồn và tài liệu `mau` khỏi monorepo `danghong.me`; xoá `vercel.json`; chuyển `nguvan` và `ielts` sang `active` | [index](index.md), [Infrastructure](ecosystem/infrastructure.md), [Deployment](ecosystem/deployment.md) |
 | 2026-11-11 | Hồng: nguvan đổi sang theme màu nước (riêng), xưng "cô Hồng", đăng nguyên văn hai câu chuyện, bài viết dạng card có ảnh, trang Thử chơi dẫn game kèm ảnh chụp, navbar mega menu | [nguvan design](sites/nguvan/design.md), [content](sites/nguvan/content.md) |
 | 2026-11-11 | Hồng: thêm nguvan.danghong.me, branding cô giáo Ngữ Văn tại Nemo12, phụ huynh là chính, so sánh với học thuộc lòng, inquiry (IB) và competency-based (Building21), 11 bài Substack làm chất liệu | [nguvan](sites/nguvan/brief.md) |

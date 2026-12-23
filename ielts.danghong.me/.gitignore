@@ -5,3 +5,6 @@
 *.tsbuildinfo
 next-env.d.ts
 .wrangler/
+
+# Student photos and videos without written consent: this repo is public, never commit them.
+/public/local/

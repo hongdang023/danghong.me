@@ -17,13 +17,12 @@ const QUESTIONS: [string, string, string][] = [
 export default function ChooseSchool() {
   return (
     <>
-      <PageHead tag="Toolkit" title="Bạn không cần hiểu IELTS để kiểm tra được một nơi học." />
+      <PageHead title="5 câu hỏi để kiểm tra một nơi học" lead="Dùng cho bất kỳ nơi nào, kể cả nơi cô dạy." />
       <Wrap className="pb-16">
-        <p className="mb-8 max-w-2xl text-lg text-muted">Năm câu hỏi dưới đây giúp bạn tự kiểm tra bất kỳ nơi học nào, kể cả nơi cô dạy. Cột bên phải là câu trả lời của cô.</p>
         <div className="flex flex-col gap-4">
           {QUESTIONS.map(([q, good, hong], i) => (
             <div key={q} className="card-box grid gap-6 p-6 lg:grid-cols-3">
-              <div><span className="text-[13px] font-bold text-tag-ink">Câu hỏi {i + 1}</span><h2 className="mt-2 text-[22px]">{q}</h2></div>
+              <div><h2 className="text-xl"><span className="text-accent">{i + 1}.</span> {q}</h2></div>
               <p className="text-[15px] text-muted"><strong className="text-foreground">Dấu hiệu tốt:</strong> {good}</p>
               <div className="rounded-xl bg-secondary p-4 text-[15px]"><span className="text-[13px] font-bold text-tag-ink">Cô trả lời</span><br />{hong}</div>
             </div>

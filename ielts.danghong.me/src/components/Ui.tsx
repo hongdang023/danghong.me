@@ -9,19 +9,19 @@ export function Tag({ children, className = "" }: { children: ReactNode; classNa
 }
 
 /** Numbered pointer into a page's "Nguồn" list. */
-export function Ref({ n, dark = false }: { n: number; dark?: boolean }) {
+export function Ref({ n }: { n: number }) {
   return (
-    <sup className={`ml-0.5 inline-flex h-5 min-w-5 items-center justify-center rounded-lg px-1.5 align-baseline text-xs font-bold ${dark ? "bg-card text-tag-ink" : "bg-secondary text-tag-ink"}`}>
+    <sup className={`ml-0.5 inline-flex h-5 min-w-5 items-center justify-center rounded-lg px-1.5 align-baseline text-xs font-bold bg-secondary text-tag-ink ring-1 ring-line`}>
       {n}
     </sup>
   );
 }
 
-export function PageHead({ tag, title }: { tag: string; title: string }) {
+export function PageHead({ title, lead }: { title: string; lead?: string }) {
   return (
     <section className="mx-auto w-full max-w-6xl px-4 pb-6 pt-14 sm:px-6">
-      <Tag>{tag}</Tag>
-      <h1 className="mt-4 max-w-3xl text-4xl sm:text-5xl">{title}</h1>
+      <h1 className="max-w-3xl text-4xl sm:text-5xl">{title}</h1>
+      {lead && <p className="mt-4 max-w-2xl text-lg text-muted">{lead}</p>}
     </section>
   );
 }
@@ -30,17 +30,13 @@ export function Wrap({ children, className = "" }: { children: ReactNode; classN
   return <div className={`mx-auto w-full max-w-6xl px-4 sm:px-6 ${className}`}>{children}</div>;
 }
 
-/** Deep-ocean band for evidence sections (Warm Reef: light, dark, light rhythm). */
+/** Pale-sea band for evidence sections; deep blue is kept for the foot of the page and tool results. */
 export function Band({ id, children }: { id?: string; children: ReactNode }) {
   return (
-    <section id={id} className="bg-band-deep py-16 text-white">
+    <section id={id} className="bg-secondary py-14">
       <Wrap>{children}</Wrap>
     </section>
   );
-}
-
-export function SectionTitle({ children, dark = false }: { children: ReactNode; dark?: boolean }) {
-  return <h2 className={`text-[28px] ${dark ? "text-white" : ""}`}>{children}</h2>;
 }
 
 /** Simple text page (Hỏi đáp, Quyền riêng tư). */

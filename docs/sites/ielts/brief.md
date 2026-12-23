@@ -7,7 +7,7 @@ description: "Brief của ielts.danghong.me: trang xây niềm tin cho Hồng, I
 description_en: "Brief for ielts.danghong.me: a trust-building site for Hồng, IELTS Mentor at Nemo12; three audiences, goal-based promises, citation standard."
 summary_en: >-
   ielts.danghong.me builds trust in Hồng as an IELTS teacher. Six sections: Landing, About Hồng, Teaching Method, Resources,
-  Students and Newsletter. It uses the Warm Reef theme (Nemo12 frame, Hồng's own marks) and ends in direct contact with Hồng.
+  Students and Newsletter. It uses the Nemo Sea theme (the look of the Nemo12 class videos) and ends in direct contact with Hồng.
 owner: hong
 status: active
 version: 1.0
@@ -17,7 +17,7 @@ ai_readable: true
 
 # ielts.danghong.me Brief
 
-**Site:** ielts.danghong.me · **Theme:** [warm-reef](../../ecosystem/design-system/themes/warm-reef.md) (khung Nemo12) · **Nơi Hồng dạy:** [Nemo12](https://nemo12.com), nguồn sự thật về sản phẩm và giá: https://docs.nemo12.com
+**Site:** ielts.danghong.me · **Theme:** [nemo-sea](../../ecosystem/design-system/themes/nemo-sea.md) (theo video lớp học Nemo12) · **Nơi Hồng dạy:** [Nemo12](https://nemo12.com), nguồn sự thật về sản phẩm và giá: https://docs.nemo12.com
 
 ## 1. Trạng thái hôm nay
 

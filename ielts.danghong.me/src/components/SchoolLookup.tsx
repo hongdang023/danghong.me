@@ -17,7 +17,7 @@ export default function SchoolLookup({ schools }: { schools: School[] }) {
   if (schools.length === 0) {
     return (
       <p className="rounded-xl border border-line bg-card p-6 text-muted">
-        Danh sách trường đang được cập nhật. Mỗi trường chỉ được đăng khi có link quy chế gốc và ngày kiểm chứng.
+        Danh sách đang trống: cô chỉ đăng trường đã kiểm chứng quy chế gốc. Bạn tự tìm được theo bốn bước dưới đây.
       </p>
     );
   }

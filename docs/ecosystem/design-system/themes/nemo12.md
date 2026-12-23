@@ -3,7 +3,7 @@ id: theme-nemo12
 type: theme
 site: ecosystem
 title: Theme Nemo12
-description: "Theme Nemo12 (Coral Reef), nguồn khung cho theme Warm Reef của ielts.danghong.me; lấy nguyên từ DS-001, docs ghi nguồn và luật tối giản."
+description: "Theme Nemo12 (Coral Reef), nguồn khung cho theme Nemo Sea của ielts.danghong.me; lấy nguyên từ DS-001, docs ghi nguồn và luật tối giản."
 description_en: "Nemo12 (Coral Reef) theme for ielts.danghong.me, as-is from DS-001 on docs.nemo12.com; the docs record source, token mapping and minimal rules."
 summary_en: >-
   ielts.danghong.me uses the Nemo12 identity (DS-001, Coral Reef theme: coral, sky blue and sun yellow on a cool near-white,
@@ -18,7 +18,7 @@ ai_readable: true
 
 # Theme Nemo12
 
-> **Từ 2026-11-11 ielts.danghong.me dùng [Warm Reef](warm-reef.md)**, theme lai lấy khung của trang này ([ADR-004](../../../decisions/adr-004-hybrid-theme-for-ielts.md)). Trang này giữ vai trò nguồn cho phần lấy nguyên từ Nemo12.
+> **Từ 2026-12-23 ielts.danghong.me dùng [Nemo Sea](nemo-sea.md)**, theo khung hình video lớp học Nemo12 ([ADR-005](../../../decisions/adr-005-nemo-sea-theme-for-ielts.md)). Trang này giữ vai trò nguồn cho phần lấy nguyên từ Nemo12.
 
 **Nguồn sự thật:** [DS-001 trên docs.nemo12.com](https://docs.nemo12.com/design-system/). Brand: https://nemo12.com. Lấy nguyên, không tự điều chỉnh ([ADR-002](../../../decisions/adr-002-brand-themes-from-source.md)). Giá trị token **không chép vào đây**; xem file token của Nemo12.
 

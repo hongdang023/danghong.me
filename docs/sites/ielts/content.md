@@ -8,7 +8,7 @@ description_en: "Content for ielts.danghong.me: Hồng's certificate, Level 3 an
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -55,9 +55,9 @@ Site là **static export**, không có cơ sở dữ liệu riêng và không l�
 | Landing | Ảnh Hồng, lời hứa theo mục tiêu ([brief](brief.md) §3), "IELTS Mentor tại Nemo12" | Ảnh từ media.danghong.me | Cần ảnh (IE8) |
 | About Hồng | My Journey, Core Beliefs, Education Background, Hobbies (**phim yêu thích**: 4 poster; **Improv bằng tiếng Anh** tại The Improv Hub: ảnh buổi showcase Improv 101), điểm IELTS thật (§1) | Đọc từ `media.danghong.me` (`about.json`, `profile.json`, ảnh `photos/avatar.png`, `photos/communities/improv-hub/`, `photos/hobbies/movies/`); chỉ lấy phần liên quan, không giữ bản sao | Có dữ liệu. Poster phim là hình có bản quyền của hãng phim: cần cân nhắc khi lên site thật |
 | Teaching Method | Triết lý; **sub-skills trước task types** theo hướng *competency-based* của Building 21 (học tiếng Anh thật, IELTS chỉ là dạng bài thi); *inquiry-based* (5 giai đoạn của Pedaste và cộng sự, 2015); **một buổi học theo Learning Cycle (reDesign, 2016)** có sơ đồ tương tác; Band Descriptors; **4 bài newsletter nhỏ trên trang** (Speaking, Reading, Listening, Writing: câu chuyện → điều đang xảy ra → Hồng dạy thế nào → nguồn); Learner và Learning Understanding | Nguồn ở §5.1 | Có chất liệu; ví dụ áp dụng vào lớp IELTS cần Hồng duyệt |
-| Resources | **Toolkits:** tra cứu chuẩn đầu ra theo trường (§3), Band Descriptors, đếm ngược hạn nộp, checklist 5 câu hỏi chọn nơi học. **Websites:** các trang học IELTS Hồng giới thiệu | Hồng chọn danh sách; website chính thức là IELTS.org, British Council, IDP | Chờ danh sách của Hồng |
+| Resources | **Toolkits:** tra cứu chuẩn đầu ra theo trường (§3), Band Descriptors, đếm ngược hạn nộp, checklist 5 câu hỏi chọn nơi học. **Websites:** các trang học IELTS Hồng giới thiệu | Hồng chọn danh sách; website chính thức là IELTS.org, British Council, IDP | Đã có tính điểm, đếm ngược, kỳ thi, chọn nơi học (2026-12-23); danh sách trường còn trống, trang tra cứu hướng dẫn tự tìm quy chế |
 | Students | Ảnh lớp học, **lời học viên viết sau buổi học** (Khánh Ly, Hải An, Anh Tú), phần tự tổng kết của học viên (Synthesize & Reflect), ảnh chụp testimonial | Học viên, có đồng ý bằng văn bản (IE5). Hai trích dẫn của Hải An và Anh Tú **chưa xác nhận người nói**; Anh Tú là học sinh lớp 6, chỉ nên dùng tên và lớp | Đã đăng: chỉ lời của Khánh Ly và phần tự tổng kết. **Chưa đăng:** Hải An và Anh Tú (chờ xác nhận người nói và đồng ý) |
-| Newsletter | Bài của Hồng: từng kỹ năng, tạo Learning Plan, cần bao lâu để nâng 1 band, nên tập trung band nào trước | Hồng viết; trích nguồn theo §5 | Chưa có bài |
+| Newsletter | Bài của Hồng: từng kỹ năng, tạo Learning Plan, cần bao lâu để nâng 1 band, nên tập trung band nào trước | Hồng viết; trích nguồn theo §5 | Trang dẫn tới bốn chuyện lớp học ở Teaching Method và ba bài Substack về đọc, từ vựng, viết (tiếng Việt). Chưa có bài dài về IELTS |
 
 Báo chí ([An Ninh Thủ Đô 2026-10-22](https://anninhthudo.vn/thi-diem-day-cac-mon-hoc-bang-tieng-anh-can-lo-trinh-phu-hop-post672941.antd), D1 `links` nhóm Báo chí) dùng làm bằng chứng phụ ở About Hồng. Sản phẩm, học phí, lịch học của Nemo12 chỉ link sang nemo12.com và docs.nemo12.com, không chép.
 
@@ -87,10 +87,39 @@ Hồng yêu cầu bài viết có trích nguồn từ nguồn uy tín hàng đ�
 
 **Các triết lý giáo dục nền:** danh mục "Sources of inspiration" của nguồn 1 liệt kê Dewey (1933), Vygotsky (1978), Winne & Perry (2000), Collins, Brown & Holum (1991), Pearson & Gallagher (1983), Kapur (2008). Trang dẫn lại **qua danh mục của reDesign**, chưa đọc nguyên văn từng công trình; trước khi nêu chi tiết (năm, tập, trang) phải đối chiếu bản gốc. Nguyên tắc "chậm mà chắc" là nguyên tắc riêng của Hồng, ghi là kinh nghiệm, không gắn nguồn.
 
-**Bài newsletter nhỏ trên trang Teaching Method:** mỗi bài có ba khối (chuyện, điều đang xảy ra, Hồng dạy thế nào) và nhãn mức chắc chắn. Khối "Hồng dạy thế nào" do tôi soạn từ chuyện Hồng kể, **Hồng duyệt trước khi đăng**. Bảng quy đổi số câu đúng Listening sang band **chưa có nguồn chính thức nên chưa đăng con số nào**.
+**Bài newsletter nhỏ trên trang Teaching Method:** mỗi bài có ba khối (chuyện, điều đang xảy ra, Hồng dạy thế nào) và nhãn mức chắc chắn. Khối "Hồng dạy thế nào" do tôi soạn từ chuyện Hồng kể, **Hồng duyệt trước khi đăng**. Số câu đúng ứng với band lấy từ ielts.org (§5.2), đăng kèm lưu ý "trung bình, mỗi đề lệch một chút".
 
 **Lưu ý trung thực:** cách Hồng áp Learning Cycle và inquiry vào một buổi Speaking trên thiết kế là **ví dụ minh hoạ do tôi viết, Hồng duyệt**, không phải trích từ nguồn. Phần nói Building 21 chỉ khẳng định điều các nguồn 2 và 5 nói rõ (Competency Framework, đánh giá theo năng lực, lộ trình cá nhân hoá); chưa khẳng định cơ chế học theo tốc độ riêng hay nộp lại bài vì chưa đọc được tài liệu chi tiết.
+
+### 5.2. Nguồn cho công cụ và trang Kỳ thi (đọc 2026-12-23)
+
+Dữ liệu nằm ở `src/lib/exam.ts`; đổi con số thì đổi cả ngày truy cập trong file đó.
+
+| Nguồn (ielts.org) | Dùng cho |
+| :--- | :--- |
+| [IELTS scoring in detail](https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail) | Overall là trung bình bốn kỹ năng, làm tròn nửa band, .25 và .75 làm tròn lên; số câu đúng trung bình (Listening 16/23/30/35, Academic Reading 15/23/30/35 cho band 5/6/7/8); khuyến nghị hiệu lực 2 năm |
+| [IELTS Academic test](https://ielts.org/take-a-test/test-types/ielts-academic-test) và bốn trang format từng kỹ năng | Thời gian, số phần, số câu, số từ, trọng số Task 2 |
+| [Getting and sharing your results](https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results) | Thi trên máy có kết quả sau 1 đến 5 ngày; Đếm ngược tính theo 5 ngày |
+| [One Skill Retake](https://ielts.org/take-a-test/booking-your-test/one-skill-retake) | Thi trên máy, điểm thi có dịch vụ, một lần cho mỗi bài gốc, trong 60 ngày |
+
+Hai mức điền sẵn của Đếm ngược (14 ngày làm giấy tờ, 30 ngày dự phòng) là giá trị khởi đầu, không có nguồn và trang ghi rõ người dùng nên đổi.
+
+**Chờ Hồng duyệt câu chữ:** câu trả lời ở Hỏi đáp (nhất là câu về Speaking 6.0) do Claude soạn từ nội dung có sẵn trên site.
+
+**Khi có kết quả thi lại (sau 25/01/2027):** ngày thi lại xuất hiện ở nhiều file, tìm `25/01/2027` trong `src/` để sửa hết; điểm nằm ở About, Landing và giá trị điền sẵn của Tính điểm.
 
 ## 6. Ảnh và bio
 
 Đọc từ `https://media.danghong.me/api/profile.json` và R2 ([Data](../../ecosystem/data.md)); chỉ lấy ảnh và đoạn bio liên quan đến dạy học, không dùng toàn bộ. Học sinh xuất hiện trong ảnh phải có sự đồng ý của phụ huynh ([Brand architecture](../../ecosystem/brand-architecture.md)).
+
+## 7. Ảnh và video học viên
+
+Danh sách ở `src/lib/gallery.ts`: 4 ảnh (album Nemo Speak, Nemo Walk, Nemo AI trên cổng mentor Nemo12) và 6 video tiếng Anh đã dựng của Nemo12.
+
+**Chưa công khai.** Hồ sơ đồng ý của phụ huynh và học viên còn trống, nên các mục này chỉ hiện khi chạy `npm run dev`, đọc từ `public/local/` (không vào Git, vì repo công khai). Bản build không hiện mục nào chưa có `url`. Để đăng một mục:
+
+1. Có đồng ý bằng văn bản, ghi rõ bản ghi Zoom và site này.
+2. Tải file lên media (R2).
+3. Điền `url` (và `poster` với video) cho mục đó trong `gallery.ts`.
+
+Không ghi tên học viên vào repo. Nhãn họ tên trên ảnh Zoom phải che. Chỉ ghi lớp hoặc năm học khi đã xác nhận.

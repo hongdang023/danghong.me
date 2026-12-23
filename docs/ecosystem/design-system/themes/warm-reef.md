@@ -10,13 +10,16 @@ summary_en: >-
   data bands) and adds Hồng's own marks: a warm near-white ground, Inter throughout, and a hand-drawn "teacher's pen" annotation on
   charts. Decided 2026-11-11 after a 10-question brand quiz: warm companion with evidence.
 owner: hong
-status: draft
+status: superseded
+superseded_by: theme-nemo-sea
 version: 0.1
 last_reviewed: 2026-11-11
 ai_readable: true
 ---
 
 # Theme Warm Reef
+
+> **Đã thay thế 2026-12-23** bởi [Nemo Sea](nemo-sea.md). Chỉ §1 (định vị thương hiệu) còn hiệu lực.
 
 Dùng cho ielts.danghong.me. Là theme **lai** theo quyết định của Hồng 2026-11-11 ([ADR-004](../../../decisions/adr-004-hybrid-theme-for-ielts.md)): lấy khung của [Nemo12](nemo12.md) (DS-001, Coral Reef), thêm dấu riêng của Hồng.
 
