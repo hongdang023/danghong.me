@@ -8,7 +8,7 @@ description_en: "nguvan.danghong.me design: Watercolor & Lacquer Gallery theme, 
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -39,6 +39,7 @@ Tiêu đề Fraunces nhẹ (light), chữ nhấn in nghiêng ở màu nhấn.
 
 `components/Navbar.tsx`: mega menu (logo chữ, các nhóm có mũi tên, cột link bên trái và thẻ nổi bật bên phải, nút Newsletter viền và nút "Nhắn cô Hồng"). Dữ liệu menu ở `lib/site.ts`. Màn dưới 1280px dùng menu hamburger.
 `components/Ui.tsx`: `Page`, `Band` (có `tint` rose/sage/sky/lilac và `id` để neo), `MediaCard` (card ảnh bìa + nhãn nổi + "Xem thêm", dùng cho bài viết và trò chơi), `Stat`, `Quote`, `Compare`, `ContactCta`, `Wash`.
+`components/ClassMedia.tsx`: `ClassPhotos` (3 ảnh khung `gate`, tỉ lệ 4:3), `ClassVideo` (video dọc cạnh lời giới thiệu), `VideoCard` (video 16:9, tiêu đề, mô tả). Video đặt `preload="none"`, không tự phát, chỉ tải khi bấm.
 `components/PostGrid.tsx`: lưới bài viết có bộ lọc "Phân loại". Ảnh bìa lấy từ `og:image` của từng bài Substack (nhúng trực tiếp, không tải về).
 `components/StepCloser.tsx`: animation tương tác "Xích lại gần văn hơn" ở trang chủ. Thanh trượt hoặc nút "Bước thêm một bước" kéo em từ "muốn chạy" (chữ Văn nhỏ, xám lạnh, run; các từ chán, sợ, ghét, học thuộc, soạn văn hiện quanh) đến "bớt sợ" (Văn to, vàng ấm, đứng yên; các từ tò mò, hay ghê, thương hiện lên), kèm câu thay đổi theo 5 mức. Tôn trọng `prefers-reduced-motion` (không run, không chuyển động).
 `components/Playground.tsx`: hai trò nhỏ (`VerbSwap`, `PunctuationFix`). Ảnh chụp màn hình trò chơi ở `public/games/`, chụp bằng Chrome headless từ bản build tĩnh; chụp lại khi giao diện trò chơi đổi. Ảnh chân dung Hồng lấy từ `media.danghong.me/photos/avatar.png`. Icon dùng `lucide-react`.

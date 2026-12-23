@@ -47,7 +47,7 @@ export function Navbar() {
 
         <nav aria-label="Điều hướng chính" className="hidden items-center gap-1 xl:flex">
           {MENU.map((g) => {
-            const current = path.startsWith(g.href);
+            const current = [g, ...(g.items ?? [])].some((x) => path.startsWith(x.href));
             return g.items ? (
               <button
                 key={g.id}

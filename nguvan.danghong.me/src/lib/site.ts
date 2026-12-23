@@ -46,6 +46,7 @@ export const MENU: MenuGroup[] = [
     href: "/lop-hoc/",
     items: [
       { label: "Một buổi học", href: "/lop-hoc/mot-buoi-hoc/" },
+      { label: "Ảnh lớp học", href: "/lop-hoc/anh-lop-hoc/" },
       { label: "Con tiến bộ", href: "/lop-hoc/#con-tien-bo" },
     ],
     featured: { tag: "Một buổi học", title: "Bốn vòng của một buổi Văn", text: "Make meaning, Investigate, Synthesize, Reflect. Bấm từng vòng để xem lớp làm gì.", href: "/lop-hoc/mot-buoi-hoc/", cta: "Xem buổi học" },
@@ -60,5 +61,14 @@ export const MENU: MenuGroup[] = [
     ],
     featured: { tag: "Toolkit", title: "Chơi để bước lại gần Văn", text: "Các trò nhỏ về đọc, từ, câu và tác phẩm. Không điểm, không lưu gì.", href: "/hoc-lieu/toolkit/", cta: "Vào Toolkit" },
   },
-  { id: "bai-viet", label: "Bài viết", href: "/bai-viet/" },
+  {
+    id: "chia-se",
+    label: "Chia sẻ",
+    href: "/bai-viet/",
+    items: [
+      { label: "Bài viết", href: "/bai-viet/" },
+      { label: "Video", href: "/video/" },
+    ],
+    featured: { tag: "Video", title: "Con bị 3 điểm Văn là con kém?", text: "Cô Hồng trả lời từng câu hỏi bố mẹ hay lo, mỗi video chỉ một hai phút.", href: "/video/", cta: "Xem video" },
+  },
 ];

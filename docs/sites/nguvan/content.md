@@ -8,7 +8,7 @@ description_en: "Content for nguvan.danghong.me: Hồng's facts, five favourite 
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -45,7 +45,7 @@ Hiện nội dung nằm trong mã nguồn `nguvan/`. Chưa chuyển sang D1/R2 c
 - **Game 5 tác phẩm** (`components/WorkGames.tsx`): Từ xa lại gần, Khúc sông nào, Xếp lại số phận, Thần chú nghĩa là gì, Ngồi gần hơn mỗi ngày. Nội dung truyện diễn đạt bằng lời, không chép nguyên văn.
 - **Triết lý** (`/cach-hoc/triet-ly/`): phần "Áp vào môn Văn" là bản nháp Claude.
 - **Học vấn / Niềm tin / Sở thích / Hành trình**: lấy từ danghong.me (D1 `documents.about`); chỉ giữ phần liên quan môn Văn.
-- **Chưa làm / chờ chất liệu:** lời học sinh (không bịa lời học sinh, Hồng cần cung cấp lời thật), ảnh lớp Văn (media chỉ có ảnh lớp AI Teen), 5 game Toolkit tự dựng thay link Gemini, 3 game mới (Thám tử chi tiết, Đồ thị cảm xúc, Săn biểu tượng).
+- **Chưa làm / chờ chất liệu:** lời học sinh (không bịa lời học sinh, Hồng cần cung cấp lời thật), 5 game Toolkit tự dựng thay link Gemini, 3 game mới (Thám tử chi tiết, Đồ thị cảm xúc, Săn biểu tượng).
 - **Một buổi học** (`/lop-hoc/mot-buoi-hoc/`): 5 vòng của Learning Cycle reDesign (2016) — Tạo nghĩa, Tìm tòi, Sáng tạo, Chia sẻ & phản tư, Tổng hợp & phản tư — mỗi vòng có "Em làm gì / Cô làm gì / Ví dụ Thánh Gióng". Nội dung là bản nháp Claude, cần Hồng duyệt; ghi nguồn reDesign và không nhận là đối tác. Component `components/LearningCycle.tsx`.
 - **Đại từ (2026-11-11, Hồng chốt):** xuyên suốt site xưng "cô" (kể cả phần văn bản lấy từ danghong.me, đổi "mình" thành "cô"). Ngoại lệ: hai câu chuyện nhỏ giữ nguyên văn xưng "tôi"; tiêu đề bài Substack giữ nguyên; giọng "mình" của học sinh trong ví dụ giữ nguyên.
 - **Niềm tin:** còn 4 (bỏ "Lãnh đạo là Trao quyền").
@@ -55,3 +55,16 @@ Hiện nội dung nằm trong mã nguồn `nguvan/`. Chưa chuyển sang D1/R2 c
 - **Thử đoán cô** (`/co-hong/doan-co/`, 2026-11-21): game theo "Who is the Impostor?" trên danghong.me, 6 facts do Hồng chọn: 5 thật (em gái kém 20 tuổi; học Chuyên Ngoại ngữ nhưng điểm thi Văn cao hơn điểm Anh; lười làm việc nhà; Wibu và thích nhạc NewJeans; bố từng leo lên đỉnh Everest) và **1 là lời nói dối, kẻ giả mạo**: "rất thích soạn văn trước khi đi học" (Hồng xác nhận 2026-11-21). Component `components/ImpostorGame.tsx` (CSS thuần, tôn trọng giảm chuyển động). 
 - **Toolkit thêm game Dế Mèn Tái Sinh** (2026-11-21): game riêng ở https://demen.danghong.me/ (Ngữ văn 6, truyện Dế Mèn của Tô Hoài), card đầu danh sách, mở tab mới, ảnh chụp màn hình ở `nguvan/public/games/demen.png`.
 - **Toolkit thêm chuỗi game Trùng sinh vào trang sách** (2026-12-17): mục `#trung-sinh` đầu `/hoc-lieu/toolkit/` (đưa lên đầu 2026-12-17), 23 game đã ra mắt lấy từ https://gdd.danghong.me, nhóm Tiểu học / THCS / THPT, ảnh chụp thật ở `nguvan.danghong.me/public/games/<slug>.jpg`, dữ liệu ở `nguvan.danghong.me/src/lib/story-games.ts`. Dế Mèn Tái Sinh chuyển từ lưới Toolkit cũ sang mục này.
+
+## 7. Ảnh lớp học và video (2026-12-23)
+
+Danh sách ở `nguvan.danghong.me/src/lib/media.ts`; file nằm ngoài repo.
+
+| Nội dung | Nguồn file | Hiện ở |
+| :--- | :--- | :--- |
+| 3 ảnh lớp Văn và 1 video một buổi học (dọc, 1 phút) | R2 `website/classes/` của media, dùng chung với `/classes/van` của danghong.me | Trang chủ, `/lop-hoc/anh-lop-hoc/` |
+| 12 video cô Hồng chia sẻ (bản "Cô Hồng Dạy Văn", ngang 16:9, có phụ đề trong hình) | `video.danghong.me` | `/video/`; 3 video ở trang chủ |
+
+- Thêm ảnh: tải lên R2 `website/classes/` trước, rồi thêm vào `CLASS_PHOTOS`. Xoá hoặc đổi tên file trên R2 hay video.danghong.me thì site này cũng mất ảnh, video.
+- Không ghi tên, trường, lớp của học sinh trong chữ trên site. Video buổi học có hiện tên gọi của em trong hình.
+- Mô tả video tóm từ phụ đề, là bản nháp Claude, cần Hồng duyệt.

@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { BookOpen, Compass, TrendingUp, ArrowRight } from "lucide-react";
+import { ClassPhotos, ClassVideo, VideoCard } from "@/components/ClassMedia";
 import { StepCloser } from "@/components/StepCloser";
 import { Band, Compare, ContactCta, Eyebrow, Lattice, MediaCard, Photo, Quote, Stat, Wash } from "@/components/Ui";
 import { COMPARE } from "@/lib/compare";
+import { FEATURED_VIDEOS } from "@/lib/media";
 import { POSTS } from "@/lib/posts";
 
 const WHY = [
@@ -91,6 +93,12 @@ export default function Home() {
         </div>
       </Band>
 
+      <Band id="lop-hoc" eyebrow="Trong lớp học" title="Một góc lớp Văn của cô">
+        <ClassPhotos />
+        <div className="!mt-14"><ClassVideo /></div>
+        <Link href="/lop-hoc/anh-lop-hoc/" className="inline-flex items-center gap-1.5 pt-4 font-bold text-accent">Xem ảnh lớp học <ArrowRight size={14} /></Link>
+      </Band>
+
       <Band eyebrow="So sánh" title="Học Văn quen thuộc và học Văn ở đây">
         <Compare rows={COMPARE} />
         <Link href="/cach-hoc/" className="inline-flex items-center gap-1.5 pt-2 font-bold text-accent">Xem cách học chi tiết <ArrowRight size={14} /></Link>
@@ -106,6 +114,13 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </Band>
+
+      <Band id="video" eyebrow="Cô Hồng chia sẻ" title="Video cho bố mẹ và các em">
+        <div className="grid gap-8 md:grid-cols-3">
+          {FEATURED_VIDEOS.map((v) => <VideoCard key={v.slug} video={v} />)}
+        </div>
+        <Link href="/video/" className="inline-flex items-center gap-1.5 pt-4 font-bold text-accent">Xem tất cả video <ArrowRight size={14} /></Link>
       </Band>
 
       <Band eyebrow="Bài viết mới" title="Từ Newsletter của cô">
