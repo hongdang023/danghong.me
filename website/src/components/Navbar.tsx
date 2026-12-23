@@ -7,8 +7,7 @@ import {
   X, 
   ChevronDown, 
   Globe, 
-  Image as ImageIcon, 
-  Video, 
+  Languages, 
   Bot, 
   Newspaper, 
   BookOpen, 
@@ -36,11 +35,8 @@ interface MegaCategory {
   id: string;
   label: string;
   href: string;
-  /** Mỗi section thành một cột riêng, thay cho danh sách + thẻ nổi bật. */
-  columns?: boolean;
   sections: {
     title: string;
-    href?: string;
     items: SubItem[];
   }[];
   featured?: {
@@ -85,36 +81,22 @@ const MEGA_MENU_DATA: MegaCategory[] = [
     id: "classes",
     label: "My Classes",
     href: "/classes",
-    columns: true,
     sections: [
       {
-        title: "Ngữ văn",
-        href: "/classes/van",
+        title: "Lớp học của Hồng",
         items: [
-          { title: "Ảnh lớp học", href: "/classes/van#anh", icon: <ImageIcon size={16} /> },
-          { title: "Video", href: "/classes/van#video", icon: <Video size={16} /> },
-          { title: "Website của lớp", href: "https://nguvan.danghong.me", icon: <Globe size={16} />, isExternal: true }
-        ]
-      },
-      {
-        title: "IELTS & tiếng Anh",
-        href: "/classes/ielts",
-        items: [
-          { title: "Ảnh lớp học", href: "/classes/ielts#anh", icon: <ImageIcon size={16} /> },
-          { title: "Video", href: "/classes/ielts#video", icon: <Video size={16} /> },
-          { title: "Website của lớp", href: "https://ielts.danghong.me", icon: <Globe size={16} />, isExternal: true }
-        ]
-      },
-      {
-        title: "AI Teen",
-        href: "/classes/ai-teen",
-        items: [
-          { title: "Ảnh lớp học", href: "/classes/ai-teen#anh", icon: <ImageIcon size={16} /> },
-          { title: "Video", href: "/classes/ai-teen#video", icon: <Video size={16} /> },
-          { title: "Website của lớp", href: "https://aiteen.danghong.me", icon: <Globe size={16} />, isExternal: true }
+          { title: "Ngữ văn", href: "/classes/van", icon: <BookOpen size={16} /> },
+          { title: "IELTS & tiếng Anh", href: "/classes/ielts", icon: <Languages size={16} /> },
+          { title: "AI Teen", href: "/classes/ai-teen", icon: <Bot size={16} /> }
         ]
       }
-    ]
+    ],
+    featured: {
+      title: "Trong lớp của Hồng",
+      desc: "Ảnh, video và website của từng lớp.",
+      href: "/classes",
+      tag: "My Classes"
+    }
   },
   {
     id: "masters",
@@ -294,35 +276,6 @@ export default function Navbar() {
           onMouseEnter={() => setActiveTab(activeCategory.id)}
           onMouseLeave={() => setActiveTab(null)}
         >
-          {activeCategory.columns ? (
-            <div className="max-w-5xl mx-auto px-8 py-8 grid grid-cols-3 gap-8">
-              {activeCategory.sections.map((section) => (
-                <div key={section.title}>
-                  <Link
-                    href={section.href ?? activeCategory.href}
-                    className="block px-3 mb-2 text-base font-extrabold hover:text-accent transition-colors"
-                    onClick={() => setActiveTab(null)}
-                  >
-                    {section.title}
-                  </Link>
-                  {section.items.map((item) => (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      className="group flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-secondary/60 transition-colors"
-                      onClick={() => setActiveTab(null)}
-                    >
-                      <span className="text-foreground/60 group-hover:text-accent transition-colors">{item.icon}</span>
-                      <span className="text-sm font-semibold group-hover:text-accent transition-colors flex items-center gap-1.5">
-                        {item.title}
-                        {item.isExternal && <ExternalLink size={12} className="opacity-40" />}
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              ))}
-            </div>
-          ) : (
           <div className="max-w-5xl mx-auto px-8 py-6 grid grid-cols-12 gap-8 items-center">
             {/* Column 1: NavItems List (Only Titles & Icons, No Subtitles) */}
             <div className="col-span-7 border-r-thin border-border-custom/50 pr-8">
@@ -396,7 +349,6 @@ export default function Navbar() {
               </div>
             )}
           </div>
-          )}
         </div>
       )}
 
@@ -414,7 +366,7 @@ export default function Navbar() {
                 <ArrowRight size={16} />
               </Link>
               <div className="pl-2 space-y-2">
-                {(cat.columns ? cat.sections.map((s) => ({ title: s.title, href: s.href ?? cat.href })) : cat.sections.flatMap((s) => s.items)).map((sub, i) => (
+                {cat.sections.flatMap((s) => s.items).map((sub, i) => (
                   <Link
                     key={i}
                     href={sub.href}

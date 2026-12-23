@@ -20,7 +20,7 @@ ai_readable: true
 > - **Top-Level NavItems**: Ngắn gọn (1-2 từ), giữ nguyên tên gọi cốt lõi.
 > - **Products Hub**: Gom nhóm các sản phẩm bao gồm AI Websites, AI Assistants (Gemini Gems), Newsletter (Substack), Books và Tools.
 > - **Safe Zone**: Gom nhóm Community và Family dưới một phân vùng chung trong Mega Menu.
-> - **My Classes**: mục riêng, mỗi lớp một cột và một trang.
+> - **My Classes**: mục riêng, mỗi lớp một dòng và một trang.
 
 ---
 
@@ -91,7 +91,7 @@ ai_readable: true
     - Mục **Products** gom trọn các mảnh ghép sản phẩm: AI Websites, AI Assistants (Gemini Gems), Newsletter (Substack), Books và Tools.
 4.  **Safe Zone Grouping**:
     - Mục **Safe Zone** kết nối tình cảm cá nhân và mạng lưới: bao gồm **Community** và **Family**.
-    - Mục **My Classes** dùng panel 3 cột, mỗi lớp một cột (Ảnh lớp học, Video, Website của lớp), không có thẻ nổi bật. Hash `#anh`, `#video` chỉ cuộn tới đúng phần (ngoại lệ của quy tắc 5). Trên điện thoại, menu chỉ liệt kê ba lớp.
+    - Mục **My Classes** liệt kê ba lớp theo chiều dọc như các mục khác, kèm thẻ nổi bật dẫn tới `/classes` (2026-12-23). Ảnh, video và link website nằm trong trang từng lớp; hash `#anh`, `#video` chỉ cuộn tới đúng phần (ngoại lệ của quy tắc 5).
 5.  **Hash-based Section Filtering (Quy tắc hiển thị lọc nội dung)**:
     - Đối với các trang chứa nhiều phần nội dung (như `/about`), khi bấm vào từng sub-item trên Mega Menu, hệ thống sẽ chuyển hướng tới trang đích với URL chứa Hash tương ứng (ví dụ: `#journey`, `#beliefs`, `#education`, `#hobbies`, `#media`, `#game`).
     - Trang đích sẽ nhận diện Hash này và chỉ hiển thị duy nhất nội dung tương ứng của phần đó (State-sync), không cuộn trang dài và không hiển thị tất cả các phần khác trên cùng một màn hình.
@@ -100,7 +100,7 @@ ai_readable: true
 
 ### 2.1. NGUYÊN TẮC PHÂN BỔ 3 CỘT TRONG MEGA MENU
 
-Trừ My Classes, mỗi panel gồm 2 cột liên kết và 1 thẻ nổi bật (định nghĩa trong `MEGA_MENU_DATA` của `website/src/components/Navbar.tsx`).
+Mỗi panel gồm 2 cột liên kết và 1 thẻ nổi bật (định nghĩa trong `MEGA_MENU_DATA` của `website/src/components/Navbar.tsx`).
 
 - **Cột 1 (Primary Sub-links 1)**: Hiển thị nhóm liên kết & danh mục nội dung cốt lõi của phân vùng (như Bản sắc & Triết lý, Tổ chức ảnh hưởng, AI Websites...).
 - **Cột 2 (Primary Sub-links 2)**: Hiển thị nhóm liên kết mở rộng, sở thích hoặc tài nguyên bổ trợ (như Sở thích, Life Mentors, AI Assistants, Books, Tools...).
