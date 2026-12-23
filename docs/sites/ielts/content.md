@@ -56,7 +56,7 @@ Site là **static export**, không có cơ sở dữ liệu riêng và không l�
 | About Hồng | My Journey, Core Beliefs, Education Background, Hobbies (**phim yêu thích**: 4 poster; **Improv bằng tiếng Anh** tại The Improv Hub: ảnh buổi showcase Improv 101), điểm IELTS thật (§1) | Đọc từ `media.danghong.me` (`about.json`, `profile.json`, ảnh `photos/avatar.png`, `photos/communities/improv-hub/`, `photos/hobbies/movies/`); chỉ lấy phần liên quan, không giữ bản sao | Có dữ liệu. Poster phim là hình có bản quyền của hãng phim: cần cân nhắc khi lên site thật |
 | Teaching Method | Triết lý; **sub-skills trước task types** theo hướng *competency-based* của Building 21 (học tiếng Anh thật, IELTS chỉ là dạng bài thi); *inquiry-based* (5 giai đoạn của Pedaste và cộng sự, 2015); **một buổi học theo Learning Cycle (reDesign, 2016)** có sơ đồ tương tác; Band Descriptors; **4 bài newsletter nhỏ trên trang** (Speaking, Reading, Listening, Writing: câu chuyện → điều đang xảy ra → Hồng dạy thế nào → nguồn); Learner và Learning Understanding | Nguồn ở §5.1 | Có chất liệu; ví dụ áp dụng vào lớp IELTS cần Hồng duyệt |
 | Resources | **Toolkits:** tra cứu chuẩn đầu ra theo trường (§3), Band Descriptors, đếm ngược hạn nộp, checklist 5 câu hỏi chọn nơi học. **Websites:** các trang học IELTS Hồng giới thiệu | Hồng chọn danh sách; website chính thức là IELTS.org, British Council, IDP | Đã có tính điểm, đếm ngược, kỳ thi, chọn nơi học (2026-12-23); danh sách trường còn trống, trang tra cứu hướng dẫn tự tìm quy chế |
-| Students | Ảnh lớp học, **lời học viên viết sau buổi học** (Khánh Ly, Hải An, Anh Tú), phần tự tổng kết của học viên (Synthesize & Reflect), ảnh chụp testimonial | Học viên, có đồng ý bằng văn bản (IE5). Hai trích dẫn của Hải An và Anh Tú **chưa xác nhận người nói**; Anh Tú là học sinh lớp 6, chỉ nên dùng tên và lớp | Đã đăng: chỉ lời của Khánh Ly và phần tự tổng kết. **Chưa đăng:** Hải An và Anh Tú (chờ xác nhận người nói và đồng ý) |
+| Students | Ảnh lớp học, **lời học viên viết sau buổi học** (Khánh Ly, Hải An, Anh Tú), phần tự tổng kết của học viên (Synthesize & Reflect), ảnh chụp testimonial | Học viên, có đồng ý bằng văn bản (IE5). Hai trích dẫn của Hải An và Anh Tú **chưa xác nhận người nói**; Anh Tú là học sinh lớp 6, chỉ nên dùng tên và lớp | Đã đăng: 4 ảnh, 6 video (§7), lời của Khánh Ly và phần tự tổng kết. **Chưa đăng:** trích dẫn của Hải An và Anh Tú (chờ xác nhận người nói) |
 | Newsletter | Bài của Hồng: từng kỹ năng, tạo Learning Plan, cần bao lâu để nâng 1 band, nên tập trung band nào trước | Hồng viết; trích nguồn theo §5 | Trang dẫn tới bốn chuyện lớp học ở Teaching Method và ba bài Substack về đọc, từ vựng, viết (tiếng Việt). Chưa có bài dài về IELTS |
 
 Báo chí ([An Ninh Thủ Đô 2026-10-22](https://anninhthudo.vn/thi-diem-day-cac-mon-hoc-bang-tieng-anh-can-lo-trinh-phu-hop-post672941.antd), D1 `links` nhóm Báo chí) dùng làm bằng chứng phụ ở About Hồng. Sản phẩm, học phí, lịch học của Nemo12 chỉ link sang nemo12.com và docs.nemo12.com, không chép.
@@ -116,10 +116,12 @@ Hai mức điền sẵn của Đếm ngược (14 ngày làm giấy tờ, 30 ng�
 
 Danh sách ở `src/lib/gallery.ts`: 4 ảnh (album Nemo Speak, Nemo Walk, Nemo AI trên cổng mentor Nemo12) và 6 video tiếng Anh đã dựng của Nemo12.
 
-**Chưa công khai.** Hồ sơ đồng ý của phụ huynh và học viên còn trống, nên các mục này chỉ hiện khi chạy `npm run dev`, đọc từ `public/local/` (không vào Git, vì repo công khai). Bản build không hiện mục nào chưa có `url`. Để đăng một mục:
+**Đã công khai (2026-12-23).** Hồng xác nhận mọi ảnh và video trong danh sách đều đã được đồng ý. File nằm trên media (R2) ở `ielts/students/`, không vào Git vì repo công khai. Video nén 720p. Để thêm một mục:
 
-1. Có đồng ý bằng văn bản, ghi rõ bản ghi Zoom và site này.
-2. Tải file lên media (R2).
-3. Điền `url` (và `poster` với video) cho mục đó trong `gallery.ts`.
+1. Có đồng ý của học viên (phụ huynh nếu dưới 18 tuổi).
+2. Tải file lên thư mục `ielts/students/` của media; video cần thêm ảnh bìa `.jpg` cùng tên.
+3. Thêm một dòng vào `gallery.ts`.
+
+Gỡ một mục: xoá dòng trong `gallery.ts` **và** xoá file trên media.
 
 Không ghi tên học viên vào repo. Nhãn họ tên trên ảnh Zoom phải che. Chỉ ghi lớp hoặc năm học khi đã xác nhận.

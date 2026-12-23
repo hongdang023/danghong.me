@@ -38,7 +38,7 @@ Các route dưới đây **đã có trong mã nguồn và đang chạy** (2026-1
 │   ├── /resources/ky-thi/ ....... Cấu trúc bốn phần thi, cách chấm, hiệu lực, thi lại một kỹ năng
 │   ├── /resources/chon-noi-hoc/ . 5 câu hỏi chọn nơi học
 │   └── /resources/tra-cuu/ ...... Điểm cần đạt: danh sách trường và bốn bước tự tìm quy chế
-├── /students/ ........ Ảnh, video lớp học (chỉ hiện khi có đồng ý), lời học viên
+├── /students/ ........ Ảnh, video lớp học, lời học viên
 │   └── /students/reflect/ ....... Phần tự tổng kết của một học viên
 └── /newsletter/ ...... Chuyện lớp học và bài trên Substack
     └── /newsletter/<slug>/ ... Một bài viết (chưa có)

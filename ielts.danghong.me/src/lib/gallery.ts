@@ -1,10 +1,9 @@
-// Student photos and videos. Written consent comes first (docs/sites/ielts/content.md §7).
-// Without `url`, an item shows only in `npm run dev`, read from the git-ignored public/local/.
-// To publish one: get consent, upload it to media (R2), then set `url` (and `poster`). No learner names in this public repo.
-const DEV = process.env.NODE_ENV === "development";
+// Student photos and videos, published with consent confirmed by Hồng on 2026-12-23 (docs/sites/ielts/content.md §7).
+// Files live in media (R2), never in this public repo. No learner names here.
+const BASE = "https://media.danghong.me/ielts/students";
 
-export interface Photo { file: string; alt: string; caption: string; url?: string }
-export interface Clip { file: string; who?: string; title: string; url?: string; poster?: string }
+export interface Photo { file: string; alt: string; caption: string }
+export interface Clip { file: string; who?: string; title: string }
 
 const PHOTOS: Photo[] = [
   { file: "speaking-room", alt: "Cô Hồng và các bạn trong một buổi nói tiếng Anh trực tuyến", caption: "Nemo Speak, trực tuyến" },
@@ -22,11 +21,5 @@ const CLIPS: Clip[] = [
   { file: "grammar", title: "Câu hỏi hay câu kể?" },
 ];
 
-export const photos = PHOTOS.flatMap((p) => {
-  const src = p.url ?? (DEV ? `/local/${p.file}.jpg` : null);
-  return src ? [{ ...p, src }] : [];
-});
-export const clips = CLIPS.flatMap((c) => {
-  const src = c.url ?? (DEV ? `/local/${c.file}.mp4` : null);
-  return src ? [{ ...c, src, poster: c.poster ?? (DEV ? `/local/${c.file}.jpg` : undefined) }] : [];
-});
+export const photos = PHOTOS.map((p) => ({ ...p, src: `${BASE}/${p.file}.jpg` }));
+export const clips = CLIPS.map((c) => ({ ...c, src: `${BASE}/${c.file}.mp4`, poster: `${BASE}/${c.file}.jpg` }));

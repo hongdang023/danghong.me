@@ -6,5 +6,5 @@
 next-env.d.ts
 .wrangler/
 
-# Student photos and videos without written consent: this repo is public, never commit them.
+# Local copies of student photos and videos: this repo is public, never commit them (they live in media R2).
 /public/local/

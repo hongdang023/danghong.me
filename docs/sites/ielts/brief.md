@@ -73,7 +73,7 @@ Người đọc tin Hồng đủ để nhắn hỏi. **CTA chính:** Hỏi Hồn
 | IE2 | Kênh liên hệ riêng cho site IELTS (Zalo cá nhân, Zalo OA hay email) và thời gian phản hồi. |
 | IE3 | Thống nhất với Nemo12 cách nhắc tên, logo và link; học viên học và trả phí ở đâu. |
 | IE4 | Nhập danh sách trường đầu tiên vào collection `ielts-schools` (media admin) sau khi media deploy. |
-| IE5 | Học viên: ảnh, lời nhận xét, ảnh chụp testimonial, kèm đồng ý bằng văn bản. Chưa có thì trang Students để trống có chủ đích. |
+| IE5 | Học viên: ảnh, lời nhận xét, ảnh chụp testimonial, kèm đồng ý. **Ảnh và video: xong**, Hồng xác nhận đã được đồng ý (2026-12-23), đã công khai. Còn chờ: ảnh chụp testimonial, xác nhận người nói của hai trích dẫn Hải An và Anh Tú. |
 | IE6 | Mẫu báo cáo tiến độ ẩn danh và bài Writing trước/sau. |
 | IE7 | Newsletter lưu trên site (D1 qua media admin, build tĩnh) hay chỉ link Substack; ai viết, ai duyệt nguồn. |
 | IE8 | Ảnh thật của Hồng khi dạy (lấy từ media.danghong.me) và ảnh phiếu điểm đã che. |

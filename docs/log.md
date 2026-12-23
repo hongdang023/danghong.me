@@ -18,6 +18,7 @@ Mới nhất ở trên. Mỗi dòng: ngày, yêu cầu hoặc thay đổi, trang
 
 | Ngày | Yêu cầu / thay đổi | Trang |
 | :--- | :--- | :--- |
+| 2026-12-23 | Hồng: xác nhận ảnh và video học viên đều đã được đồng ý; ielts.danghong.me công khai 4 ảnh và 6 video, file nằm ở media `ielts/students/` | [ielts content](sites/ielts/content.md) |
 | 2026-12-23 | Hồng: nguvan.danghong.me thêm ảnh lớp học và video ở trang chủ, trang Ảnh lớp học, menu "Bài viết" đổi thành "Chia sẻ" (Bài viết, Video) | [nguvan sitemap](sites/nguvan/sitemap.md), [content](sites/nguvan/content.md) |
 | 2026-12-23 | Hồng: ielts.danghong.me tách mỗi mục trong menu thành một trang, bỏ dòng "Một phần của danghong.me" ở chân trang, đổi font viết tay, dựng lại từng trang theo khuôn danghong.me (đủ thông tin hơn) | [ielts sitemap](sites/ielts/sitemap.md), [ielts design](sites/ielts/design.md), [Core](ecosystem/design-system/core.md) |
 | 2026-12-23 | Hồng: ielts.danghong.me giảm tải nội dung, thêm ảnh và video lớp học (chờ đồng ý mới công khai), design system theo khung hình video Nemo12 | [Theme nemo-sea](ecosystem/design-system/themes/nemo-sea.md), [ielts design](sites/ielts/design.md) |
