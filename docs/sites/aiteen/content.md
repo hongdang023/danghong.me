@@ -21,7 +21,7 @@ Nguồn do Hồng chỉ định (2026-12-17). Chỉ đăng dữ liệu có ngu�
 | Vai trò | Hồng xác nhận 2026-12-17: Mentor AI Teen, học sinh cấp 1, 2, 3 | `src/lib/evidence.ts` | Có |
 | AI Teen, phương pháp | https://sutucon.com (tagline, slogan, câu giới thiệu) | Chép tay vào `evidence.ts` | Có, còn mỏng |
 | Ảnh lớp | Album "Lớp AI Teen 2026" trên dolphin.nemo12.com (portal mentor, sau Cloudflare Access) | Tải 22 ảnh về `public/photos/` (4 ảnh lỗi NOT_FOUND bị bỏ), sau đó gỡ 2 ảnh chụp nhóm chat, còn 20 | Có; Hồng đồng ý đăng công khai 2026-12-17 |
-| Ảnh buổi học trực tiếp, lớp Văn | Album "NEMO AI (Offline Class)" và "NGUVAN12" trên dolphin | 8 + 7 ảnh `public/photos/offline-NN.jpg`, `van-NN.jpg` (bỏ ảnh trùng, xoá metadata) | Có; Hồng yêu cầu đưa lên 2026-12-23 |
+| Ảnh buổi học AI trực tiếp | Album "NEMO AI (Offline Class)" trên dolphin; không đăng ảnh lớp Ngữ văn (Hồng, 2026-12-23) | 8 ảnh `public/photos/offline-NN.jpg` (bỏ ảnh trùng, xoá metadata) | Có; Hồng yêu cầu đưa lên 2026-12-23 |
 | Ảnh riêng từng em | Album "<Tên> (Nemo AI)" trên dolphin (Anh Tú, Hạnh Chi, Phúc Khánh, Minh Khang, Trí Minh, Hoàng Bách) | Tải về `public/students/<slug>/`; chia `faces` / `works` / `reflections` trong `evidence.ts`. **Đã bỏ** ảnh chụp tin nhắn với phụ huynh, ảnh chuyển khoản, ảnh trang quản trị, ảnh trùng | Có (59 ảnh) |
 | Sản phẩm học sinh | https://challenge.sutucon.com (My Personal Website Challenge): Top 3 + 2 Finisher, website, link nhận xét mentor | Chép tay vào `evidence.ts` | Có (5 em) |
 | Video | Kênh YouTube @sutuconvn: Hồng kể về học sinh, phụ huynh nói về con, học sinh kể | Nhúng `youtube-nocookie.com` theo ID trong `evidence.ts` | Có |
