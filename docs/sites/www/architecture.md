@@ -44,7 +44,7 @@ website/
     │   ├── community/       # CommunityCards, GalleryModal
     │   └── family/          # MarioKartQuiz
     ├── lib/content.ts       # Type + hàm fetch nội dung từ D1 (qua media.danghong.me/api/website) lúc build, xem docs ecosystem/data
-    ├── lib/classes.ts       # Ba lớp Văn, IELTS, AI Teen: chữ, ảnh, video của trang chủ, /classes và /classes/[id]
+    ├── lib/classes.ts       # Ba lớp Văn, IELTS, AI Teen: chữ, ảnh, video của /classes và /classes/[id]
     └── utils/identity.ts
 ```
 

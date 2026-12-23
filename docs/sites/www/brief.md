@@ -43,7 +43,7 @@ Các nền tảng portfolio truyền thống (blog, CV, LinkedIn) chỉ dùng ng
 
 ## 5. Người đọc
 
-**Ưu tiên (Hồng quyết định 2026-12-23): phụ huynh và học sinh** đang tìm lớp Văn, IELTS hoặc AI Teen. Trang chủ giúp họ hiểu cô Hồng là ai qua một câu chuyện chung, rồi sang đúng site con hoặc dùng thử sản phẩm.
+**Ưu tiên (Hồng quyết định 2026-12-23): phụ huynh và học sinh** đang tìm lớp Văn, IELTS hoặc AI Teen. Họ vào lớp qua My Classes (`/classes`) và ba nút CTA ở trang chủ.
 
 **Nhóm thứ hai:** **The "Outcome-Driven" Architect**, phục vụ ở Products, Hồng's List, Books, Tools. Châm ngôn: *"Xây dựng hệ thống để giải phóng trí tuệ."*
 
@@ -60,7 +60,7 @@ Các nền tảng portfolio truyền thống (blog, CV, LinkedIn) chỉ dùng ng
 
 - **Thực dụng - Gần gũi - Tinh gọn.** Trực diện, không dùng từ "hyped" về AI, tập trung vào kết quả và logic vận hành. Chuẩn viết chung ở [Content standards](../../ecosystem/content-standards.md).
 - **Hình ảnh:** tối giản, ảnh thật từ sản phẩm (Real Image First).
-- **CTA chính trên trang chủ:** sang nguvan, ielts, aiteen; tiếp theo là dùng thử sản phẩm. Ở các trang khác: "Trải nghiệm Demo" / "Tải Ebook". **CTA phụ:** "Chat với Hồng" → https://www.facebook.com/danghong.harunoyuki.
+- **CTA chính trên trang chủ:** sang nguvan, ielts và aiteen. Ở các trang khác: "Trải nghiệm Demo" / "Tải Ebook". **CTA phụ:** "Chat với Hồng" → https://www.facebook.com/danghong.harunoyuki.
 
 ## 7. User story
 
@@ -87,6 +87,7 @@ Xem bảng W1–W7 trong [Audit 2026-10](../../audit/2026-10.md) §3 và Việc 
 
 ## Lịch sử
 
+- 2026-12-23: Trang chủ quay lại bản trước (Hero, About Hồng, CTA, Workplaces) theo yêu cầu của Hồng, thêm nút AI Teen; My Classes giữ nguyên.
 - 2026-12-23: Người đọc ưu tiên chuyển sang phụ huynh và học sinh; trang chủ thành cổng vào ba site con; thêm My Classes.
 - 2026-10-23: Gộp A1 (Quality Standards), A2 (PRD 3.0), A3 (Personas), A4 (User Stories) thành trang này. Tiêu chuẩn tính năng chung chuyển sang [Quality](../../ecosystem/quality.md); danh tính Hồng chuyển sang [Identity](../../ecosystem/identity.md).
 - Sprint 1 (Infra & Vibe): Next.js + Tailwind, Navbar Glassmorphism. Sprint 2 (The Evidence): Products Hub với Outcome Cards và Demo Links. Sprint 3 (The Loop): kế hoạch Supabase Auth bị huỷ, chuyển sang kiến trúc tĩnh không đăng nhập.

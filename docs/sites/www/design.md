@@ -56,10 +56,8 @@ ai_readable: true
 
 ### 1.8. Trang chủ và My Classes
 
-- Trang chủ mở bằng lời chào căn giữa, nhiều khoảng trắng, không ảnh (Hồng chọn 2026-12-23); ảnh tròn `/images/avatar.webp` và câu "VỀ ĐÍCH" nằm ở phần câu chuyện, đi cùng quan điểm giáo dục chép từ [Identity](../../ecosystem/identity.md) §2–3. Ngay dưới lời chào là ba thẻ lớp học ngang nhau (ảnh lớp, câu hỏi của phụ huynh, link sang site con).
-- Nơi làm việc: thẻ có ảnh, hiện 4 thẻ đầu, 3 thẻ còn lại mở bằng nút "Xem thêm" (`components/Workplaces.tsx`).
+- Trang chủ (Hồng chọn quay lại bản này 2026-12-23): Hero chữ căn giữa "Evidence-Based Learning. Architected."; About Hồng với ảnh tròn `/images/avatar.webp` và câu "VỀ ĐÍCH"; ba nút CTA học Văn, học IELTS/Tiếng Anh, học AI Teen; Workplaces (`components/Workplaces.tsx`) hiện 4 thẻ đầu, Inside6, Next Step và Conan School mở bằng nút "Xem thêm".
 - `/classes`: ba thẻ dẫn vào từng lớp. `/classes/[id]`: **đúng 3 ảnh có chú thích và 3 video**, mỗi video trả lời một câu hỏi của bố mẹ (Hồng chọn 2026-12-23: tinh tuý, có chủ đích). Muốn thêm thì thay cái cũ. Không tự phát; YouTube chỉ tải khi bấm.
-- Trang chủ, mục "Trong lớp của Hồng": ba lời hứa ở lời chào (tự làm, tự nhìn lại, thấy tiến bộ), mỗi lời một ảnh của một lớp, dẫn tới video.
 - Ảnh học sinh: xoá metadata, che tên trên ảnh Zoom, không dùng ảnh lộ họ tên hoặc phù hiệu trường.
 
 ## 2. Chiến lược trải nghiệm

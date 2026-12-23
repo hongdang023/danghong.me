@@ -27,7 +27,7 @@ ai_readable: true
 ## 1. CẤU TRÚC ĐIỀU HƯỚNG TỔNG THỂ (MEGA DROPDOWN SITEMAP)
 
 ```text
-/ (Home: lời chào, 3 lối đi (Văn → nguvan, IELTS → ielts, AI Teen → aiteen), câu chuyện chung, ba bằng chứng từ lớp học, dùng thử (Game Ngữ văn → /products-hub, NEMO SWIM → learn.nemo12.com/swim, Simba2 → simba2.sutucon.com), nơi làm việc)
+/ (Home - The Portal: Hero, About Hồng, 3 nút CTA (Văn → nguvan.danghong.me, IELTS/Tiếng Anh → ielts.danghong.me, AI Teen → aiteen.danghong.me), Workplaces)
 ├── 🙋‍♀️ About (/about)
 │   ├── My Journey            /about#journey
 │   ├── Core Beliefs          /about#beliefs
