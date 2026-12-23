@@ -17,7 +17,7 @@ ai_readable: true
 ```text
 / ................ Trang chủ theo bố cục danghong.me: hero + tường ảnh các em, About Hồng, CTA, 4 thẻ dẫn vào AI Teen
 ├── /lop-hoc/ .... Lớp AI Teen: số liệu, phương pháp, CTA học thử
-├── /anh-lop/ .... Gương mặt AI Teen (6 em) + album Lớp AI Teen 2026, Buổi học AI trực tiếp, Lớp Ngữ văn
+├── /anh-lop/ .... Gương mặt AI Teen (6 em) + album Lớp AI Teen 2026, Buổi học AI trực tiếp
 ├── /san-pham/ ... Thẻ 5 em Website Challenge + các bạn khác
 │   └── /san-pham/<slug>/  Trang từng em: website, nhận xét, video, Khoảnh khắc / Sản phẩm / Phản tư 4F
 ├── /video/ ...... Phim hành trình 2026 (6 em) · Trong buổi học AI Teen · Hồng kể · Phụ huynh · Học sinh (YouTube)
