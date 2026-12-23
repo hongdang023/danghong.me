@@ -138,29 +138,20 @@ export const otherStudents = [{ slug: "hoang-bach", name: "Hoàng Bách", grade:
 // Hồng xác nhận phụ huynh đồng ý đăng công khai (2026-12-23).
 export const CLASS_VIDEO_BASE = "https://media.danghong.me/aiteen/videos";
 export type ClassVideo = { file: string; name: string; level?: string; title: string };
-export const classVideoGroups: { subject: string; videos: ClassVideo[] }[] = [
-  {
-    subject: "Lớp AI Teen",
-    videos: [
-      { file: "ai-tu", name: "Anh Tú", level: "Cấp 2", title: "Xấu thì làm lại: em kể về website tự làm" }, // HV02-16
-      { file: "ai-khanh-linh", name: "Khánh Linh", level: "Cấp 2", title: "Từ “có nhiều cái em không biết” đến tự làm website" }, // HV02-01
-      { file: "ai-thai-minh", name: "Thái Minh", level: "Cấp 2", title: "Tự chế một bài thơ để thử xem AI có nói sai không" }, // HV02-13
-      { file: "ai-hoang-bach", name: "Hoàng Bách", level: "Cấp 2", title: "Làm một app bóng đá mới trong một buổi" }, // HV04-22
-    ],
-  },
-  {
-    subject: "Lớp Ngữ văn",
-    videos: [
-      { file: "van-phong", name: "Phong", title: "“Em sợ nhất môn Văn” đến “Rất là vui” trong một buổi" }, // HV04-01
-      { file: "van-gia-bach", name: "Gia Bách", level: "Cấp 2", title: "Nhìn lại buổi học Chuyện người con gái Nam Xương" }, // HV02-02
-    ],
-  },
-  {
-    subject: "Lớp tiếng Anh",
-    videos: [
-      { file: "anh-trieu-my", name: "Triệu My", level: "Cấp 1", title: "Không biết làm thì hỏi cho đến khi hiểu" }, // HV04-09
-      { file: "anh-hai-an", name: "Hải An", level: "Đại học", title: "Khi nào dùng a, khi nào dùng an?" }, // HV01-07
-      { file: "anh-ly", name: "Ly", level: "Đại học", title: "“Em cũng chưa hiểu cái bài này lắm” và một tuần sau" }, // HV01-01
-    ],
-  },
+// Trang này chỉ đăng video của lớp AI Teen (Hồng, 2026-12-23): không thêm video Ngữ văn, tiếng Anh.
+export const classVideos: ClassVideo[] = [
+  { file: "ai-tu", name: "Anh Tú", level: "Cấp 2", title: "Xấu thì làm lại: em kể về website tự làm" }, // HV02-16
+  { file: "ai-khanh-linh", name: "Khánh Linh", level: "Cấp 2", title: "Từ “có nhiều cái em không biết” đến tự làm website" }, // HV02-01
+  { file: "ai-thai-minh", name: "Thái Minh", level: "Cấp 2", title: "Tự chế một bài thơ để thử xem AI có nói sai không" }, // HV02-13
+  { file: "ai-hoang-bach", name: "Hoàng Bách", level: "Cấp 2", title: "Làm một app bóng đá mới trong một buổi" }, // HV04-22
+];
+
+// Phim hành trình 2026 của 6 học viên. Nguồn: nút "Tải video hành trình" ở 6 trang tổng kết (SuTuCon/*-2026, *-graduation).
+export const journeyVideos: ClassVideo[] = [
+  { file: "hanh-trinh-anh-tu", name: "Anh Tú", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-hanh-chi", name: "Hạnh Chi", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-minh-khang", name: "Minh Khang", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-khanh-ngan", name: "Khánh Ngân", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-phuc-khanh", name: "Phúc Khánh", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-tri-minh", name: "Trí Minh", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
 ];

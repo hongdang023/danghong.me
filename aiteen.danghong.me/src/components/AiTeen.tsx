@@ -33,11 +33,11 @@ export function YouTube({ clip }: { clip: Clip }) {
   );
 }
 
-export function VerticalVideo({ video }: { video: ClassVideo }) {
+export function ClassVideoCard({ video, wide = false }: { video: ClassVideo; wide?: boolean }) {
   return (
     <figure className="bg-card border-thin border-border-custom overflow-hidden">
       <video
-        className="w-full aspect-[9/16] bg-secondary"
+        className={`w-full bg-secondary ${wide ? "aspect-video" : "aspect-[9/16]"}`}
         src={`${CLASS_VIDEO_BASE}/${video.file}.mp4`}
         poster={`${CLASS_VIDEO_BASE}/${video.file}.jpg`}
         aria-label={`${video.name}: ${video.title}`}
