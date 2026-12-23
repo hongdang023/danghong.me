@@ -20,9 +20,8 @@ const PARTS: { icon: IconName; name: string; time: string; shape: string; points
 export default function ExamPage() {
   return (
     <>
-      <PageHead title="Kỳ thi IELTS Academic trong một trang." />
+      <PageHead title="Kỳ thi IELTS Academic" lead="Cả bài khoảng 2 giờ 45 phút. Listening và Speaking giống nhau ở Academic và General Training; Reading và Writing thì khác." />
       <Wrap className="pb-4">
-        <p className="max-w-2xl text-lg text-muted">Cả bài khoảng 2 giờ 45 phút. Listening và Speaking giống nhau ở Academic và General Training; Reading và Writing thì khác.</p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {PARTS.map((p) => (
             <div key={p.name} className="card-box p-6">

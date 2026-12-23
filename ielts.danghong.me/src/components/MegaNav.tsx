@@ -58,7 +58,12 @@ export default function MegaNav() {
           <div className="absolute right-0 top-14 z-30 max-h-[calc(100dvh-96px)] overflow-y-auto w-[min(92vw,360px)] rounded-xl border border-line bg-card p-3 shadow-xl">
             {MENUS.map((m) => (
               <div key={m.key}>
-                <Link href={m.href} className="block px-3 py-2.5 text-lg font-extrabold">{m.label}</Link>
+                {m.items.length === 0 ? <Link href={m.href} className="block px-3 py-2.5 text-lg font-extrabold">{m.label}</Link> : (
+                  <details className="faq">
+                    <summary className="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 text-lg font-extrabold">{m.label}<span aria-hidden="true" className="faq-mark text-2xl font-normal leading-none text-accent">+</span></summary>
+                    {[{ title: "Tổng quan", href: m.href }, ...m.items].map((i) => <Link key={i.href} href={i.href} className="block py-2 pl-6 font-semibold">{i.title}</Link>)}
+                  </details>
+                )}
               </div>
             ))}
             <a href={CONTACT_URL} rel="noopener" className="btn btn-outline mt-3 w-full sm:hidden">Hỏi cô Hồng</a>

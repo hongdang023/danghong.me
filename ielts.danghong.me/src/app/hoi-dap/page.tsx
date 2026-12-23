@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ContactCta from "@/components/ContactCta";
 import FaqList from "@/components/FaqList";
-import { Page } from "@/components/Ui";
+import { PageHead, Section } from "@/components/Ui";
 import { FAQ } from "@/lib/faq";
 
 export const metadata: Metadata = {
@@ -19,14 +19,12 @@ export default function Faq() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(LD) }} />
-      <Page title="Hỏi đáp">
-        {FAQ.map((g) => (
-          <section key={g.title}>
-            <h2 className="mb-4 text-2xl">{g.title}</h2>
-            <FaqList items={g.items} />
-          </section>
-        ))}
-      </Page>
+      <PageHead title="Hỏi đáp" lead="Những câu bố mẹ và các bạn hay hỏi cô, và cách trang này dùng dữ liệu." />
+      {FAQ.map((g, i) => (
+        <Section key={g.title} title={g.title} sea={i % 2 === 0}>
+          <FaqList items={g.items} />
+        </Section>
+      ))}
       <ContactCta title="Chưa thấy câu của bạn?" />
     </>
   );

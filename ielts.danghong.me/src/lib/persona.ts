@@ -18,9 +18,9 @@ export interface Persona {
 }
 
 export const ROLES: (Choice & { id: Role })[] = [
-  { id: "parent", title: "Tôi là bố mẹ", sub: "Tôi muốn giúp con" },
-  { id: "student", title: "Tôi là học sinh", sub: "Tôi học cho mình" },
-  { id: "uni", title: "Tôi là sinh viên", sub: "Tôi học ở đại học" },
+  { id: "parent", title: "Tôi là bố mẹ", sub: "Biết con đang ở đâu, cần đạt gì, và nơi học có đáng tin không." },
+  { id: "student", title: "Tôi là học sinh", sub: "Biết trường cần bao nhiêu điểm và mình thiếu kỹ năng nào." },
+  { id: "uni", title: "Tôi là sinh viên", sub: "Biết chuẩn đầu ra của trường trước khi tốn tiền thi." },
 ];
 
 export const GOALS: Record<Role, (Choice & { id: Goal })[]> = {
@@ -40,8 +40,8 @@ export const GOALS: Record<Role, (Choice & { id: Goal })[]> = {
 };
 
 const LOOKUP = { label: "Tra điểm trường cần", href: "/resources/tra-cuu/" };
-const SCORE = { label: "Xem điểm thật của cô Hồng", href: "/about/#education" };
-const STORIES = { label: "Xem cô chữa từng kỹ năng thế nào", href: "/teaching-method/#stories" };
+const SCORE = { label: "Xem điểm thật của cô Hồng", href: "/about/education/" };
+const STORIES = { label: "Xem cô chữa từng kỹ năng thế nào", href: "/teaching-method/stories/" };
 const CHOOSE = { label: "Xem 5 câu hỏi chọn nơi học", href: "/resources/chon-noi-hoc/" };
 
 const COACH_TIP: Does = { icon: "checkbox", title: "5 câu hỏi chọn nơi học", text: "Tự kiểm tra bất kỳ nơi học nào, kể cả nơi cô dạy.", href: "/resources/chon-noi-hoc/" };
@@ -133,25 +133,25 @@ export const PERSONAS: Record<string, Persona> = {
 // The single best next step on each page, per role.
 export const PAGE_LINKS: Record<Role, Record<PageKey, { label: string; href: string }>> = {
   parent: {
-    about: { label: "Xem điểm thật của cô Hồng", href: "/about/#education" },
-    teaching: { label: "Xem tiêu chí chấm", href: "/teaching-method/#descriptors" },
+    about: { label: "Xem điểm thật của cô Hồng", href: "/about/education/" },
+    teaching: { label: "Xem tiêu chí chấm", href: "/teaching-method/descriptors/" },
     resources: { label: "Xem 5 câu hỏi chọn nơi học", href: "/resources/chon-noi-hoc/" },
     students: { label: "Đọc lời học viên", href: "/students/#voices" },
-    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/#stories" },
+    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/stories/" },
   },
   student: {
-    about: { label: "Xem điểm thật của cô Hồng", href: "/about/#education" },
-    teaching: { label: "Xem cô chữa từng kỹ năng", href: "/teaching-method/#stories" },
+    about: { label: "Xem điểm thật của cô Hồng", href: "/about/education/" },
+    teaching: { label: "Xem cô chữa từng kỹ năng", href: "/teaching-method/stories/" },
     resources: { label: "Tính khoảng cách", href: "/resources/tinh-diem/" },
     students: { label: "Đọc lời các bạn", href: "/students/#voices" },
-    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/#stories" },
+    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/stories/" },
   },
   uni: {
-    about: { label: "Xem hành trình của cô Hồng", href: "/about/#journey" },
-    teaching: { label: "Xem cách chia kỹ năng nhỏ", href: "/teaching-method/#subskills" },
+    about: { label: "Xem hành trình của cô Hồng", href: "/about/journey/" },
+    teaching: { label: "Xem cách chia kỹ năng nhỏ", href: "/teaching-method/descriptors/#subskills" },
     resources: { label: "Tra chuẩn đầu ra của trường", href: "/resources/tra-cuu/" },
     students: { label: "Đọc lời sinh viên", href: "/students/#voices" },
-    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/#stories" },
+    newsletter: { label: "Đọc chuyện lớp học", href: "/teaching-method/stories/" },
   },
 };
 

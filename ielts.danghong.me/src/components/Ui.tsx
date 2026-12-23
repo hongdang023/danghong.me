@@ -17,11 +17,13 @@ export function Ref({ n }: { n: number }) {
   );
 }
 
-export function PageHead({ title, lead }: { title: string; lead?: string }) {
+/** Centred opening of every page, as on danghong.me: what the page is, then why it matters. */
+export function PageHead({ title, lead, children }: { title: ReactNode; lead?: ReactNode; children?: ReactNode }) {
   return (
-    <section className="mx-auto w-full max-w-6xl px-4 pb-6 pt-14 sm:px-6">
-      <h1 className="max-w-3xl text-4xl sm:text-5xl">{title}</h1>
-      {lead && <p className="mt-4 max-w-2xl text-lg text-muted">{lead}</p>}
+    <section className="mx-auto w-full max-w-4xl px-4 pb-10 pt-14 text-center sm:px-6 sm:pt-20">
+      <h1 className="text-4xl sm:text-6xl">{title}</h1>
+      {lead && <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{lead}</p>}
+      {children}
     </section>
   );
 }
@@ -30,11 +32,15 @@ export function Wrap({ children, className = "" }: { children: ReactNode; classN
   return <div className={`mx-auto w-full max-w-6xl px-4 sm:px-6 ${className}`}>{children}</div>;
 }
 
-/** Pale-sea band for evidence sections; deep blue is kept for the foot of the page and tool results. */
-export function Band({ id, children }: { id?: string; children: ReactNode }) {
+/** One topic of a page. `sea` gives it the pale-sea ground. */
+export function Section({ id, sea, title, lead, children }: { id?: string; sea?: boolean; title?: string; lead?: string; children: ReactNode }) {
   return (
-    <section id={id} className="bg-secondary py-14">
-      <Wrap>{children}</Wrap>
+    <section id={id} className={sea ? "bg-secondary py-16 sm:py-20" : title ? "py-16 sm:py-20" : "pb-16 pt-4 sm:pb-20"}>
+      <Wrap>
+        {title && <h2 className="text-3xl sm:text-4xl">{title}</h2>}
+        {lead && <p className="mt-2 max-w-3xl text-lg text-muted">{lead}</p>}
+        {(title || lead) ? <div className="mt-8">{children}</div> : children}
+      </Wrap>
     </section>
   );
 }

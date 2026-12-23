@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ScorePage() {
   return (
     <>
-      <PageHead title="Bạn còn cách mục tiêu bao xa?" />
+      <PageHead title="Bạn còn cách mục tiêu bao xa?" lead="Nhập điểm bốn kỹ năng và mức trường yêu cầu. Bạn thấy ngay Overall và kỹ năng cần kéo lên." />
       <Wrap className="pb-16">
         <BandCalculator />
         <p className="mt-4 max-w-3xl text-muted">Trung bình bốn kỹ năng, làm tròn đến nửa band; lẻ .25 và .75 thì làm tròn lên.</p>

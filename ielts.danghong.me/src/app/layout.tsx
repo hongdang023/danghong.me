@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Baloo_2, Caveat, Nunito } from "next/font/google";
+import { Baloo_2, Nunito, Patrick_Hand } from "next/font/google";
 import "./globals.css";
 import MegaNav from "@/components/MegaNav";
 import Wave from "@/components/Wave";
+import PageNav from "@/components/PageNav";
 import PersonaBar from "@/components/PersonaBar";
 import PersonaProvider from "@/components/PersonaProvider";
 import { CONTACT_URL, MEDIA, NEWSLETTER_URL, PARENT_SITE, SITE_URL } from "@/lib/site";
 
 const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin", "vietnamese"], weight: ["400", "600", "700", "800"] });
 const baloo = Baloo_2({ variable: "--font-baloo", subsets: ["latin", "vietnamese"], weight: ["700", "800"] });
-const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin", "latin-ext"], weight: "600" });
+// Handwriting face with full Vietnamese; Caveat has no Vietnamese glyphs.
+const hand = Patrick_Hand({ variable: "--font-patrick", subsets: ["latin", "vietnamese"], weight: "400" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -35,7 +37,7 @@ const PERSON_LD = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`${nunito.variable} ${baloo.variable} ${caveat.variable} h-full`}>
+    <html lang="vi" className={`${nunito.variable} ${baloo.variable} ${hand.variable} h-full`}>
       <body className="flex min-h-full flex-col font-sans antialiased">
         <a href="#noi-dung" className="skip-link">Bỏ qua menu</a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_LD) }} />
@@ -43,6 +45,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <MegaNav />
           <PersonaBar />
           <main id="noi-dung" className="flex-1">{children}</main>
+          <PageNav />
         </PersonaProvider>
         <footer className="text-sm text-white">
           <Wave />
@@ -50,9 +53,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <div className="mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-4 pb-8 pt-2 sm:px-6">
             <Link href="/hoi-dap/">Hỏi đáp</Link>
             <Link href="/quyen-rieng-tu/">Quyền riêng tư</Link>
-            <span className="sm:ml-auto">
-              Một phần của <a href={PARENT_SITE} className="underline">danghong.me</a>
-            </span>
           </div>
           </div>
         </footer>

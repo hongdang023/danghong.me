@@ -8,7 +8,7 @@ description_en: "docs.danghong.me log: incoming requests from Hồng and major d
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -18,6 +18,7 @@ Mới nhất ở trên. Mỗi dòng: ngày, yêu cầu hoặc thay đổi, trang
 
 | Ngày | Yêu cầu / thay đổi | Trang |
 | :--- | :--- | :--- |
+| 2026-12-23 | Hồng: ielts.danghong.me tách mỗi mục trong menu thành một trang, bỏ dòng "Một phần của danghong.me" ở chân trang, đổi font viết tay, dựng lại từng trang theo khuôn danghong.me (đủ thông tin hơn) | [ielts sitemap](sites/ielts/sitemap.md), [ielts design](sites/ielts/design.md), [Core](ecosystem/design-system/core.md) |
 | 2026-12-23 | Hồng: ielts.danghong.me giảm tải nội dung, thêm ảnh và video lớp học (chờ đồng ý mới công khai), design system theo khung hình video Nemo12 | [Theme nemo-sea](ecosystem/design-system/themes/nemo-sea.md), [ielts design](sites/ielts/design.md) |
 | 2026-12-10 | Tách toàn bộ mã nguồn và tài liệu `mau` khỏi monorepo `danghong.me`; xoá `vercel.json`; chuyển `nguvan` và `ielts` sang `active` | [index](index.md), [Infrastructure](ecosystem/infrastructure.md), [Deployment](ecosystem/deployment.md) |
 | 2026-11-11 | Hồng: nguvan đổi sang theme màu nước (riêng), xưng "cô Hồng", đăng nguyên văn hai câu chuyện, bài viết dạng card có ảnh, trang Thử chơi dẫn game kèm ảnh chụp, navbar mega menu | [nguvan design](sites/nguvan/design.md), [content](sites/nguvan/content.md) |

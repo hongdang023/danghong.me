@@ -5,7 +5,7 @@ import Icon from "@/components/Icon";
 import { MEDIA } from "@/lib/site";
 
 interface Photo { src: string; alt: string }
-interface Hobby { pos?: string; id: string; name: string; stat: string; desc: string; cover: number; cols: number; ph?: string; photos: Photo[] }
+interface Hobby { pos?: string; id: string; name: string; stat: string; desc: string; cover: number; cols: number; photos: Photo[] }
 
 const improv = (n: string) => `${MEDIA}/photos/communities/improv-hub/improv-hub-${n}.jpg`;
 const film = (n: string) => `${MEDIA}/photos/hobbies/movies/${n}.jpg`;
@@ -30,8 +30,6 @@ const HOBBIES: Hobby[] = [
       { src: film("the-wind-rises"), alt: "Poster phim The Wind Rises" },
     ],
   },
-  { id: "draw", name: "Vẽ nghệ thuật", stat: "Nét vẽ tay", desc: "Sở thích vẽ nghệ thuật.", cover: 0, cols: 1, ph: "Vẽ tay", photos: [] },
-  { id: "write", name: "Viết lách", stat: "Newsletter Haru Reboot", desc: "Cô ghi chép và suy ngẫm qua viết lách trên Substack.", cover: 0, cols: 1, ph: "Haru Reboot", photos: [] },
 ];
 
 export default function Hobbies() {
@@ -58,11 +56,6 @@ export default function Hobbies() {
                 <img key={p.src} className="himg" src={p.src} alt={p.alt} loading="lazy" style={{ objectPosition: h.pos ?? "50% 50%" }} />
               ))}
             </div>
-            {h.photos.length === 0 && (
-              <div className="absolute inset-0 flex items-center justify-center bg-secondary pb-16">
-                <span className="rotate-[-3deg] font-hand text-[52px] leading-tight text-accent">{h.ph}</span>
-              </div>
-            )}
             <div className="hshade" />
             {h.photos.length > 0 && (
               <div className="hbadge"><Icon name="image" size={14} className="text-white" /><span>{h.photos.length}</span></div>

@@ -19,25 +19,36 @@ Cấu trúc do Hồng chốt 2026-11-11, thay cho cấu trúc theo mục tiêu (
 Các route dưới đây **đã có trong mã nguồn và đang chạy** (2026-11-12). Route cũ được chuyển bằng `ielts/public/_redirects`. Từ 2026-12-23 có năm toolkit dưới `/resources/`, cùng `sitemap.xml`, `robots.txt`, trang 404, icon và ảnh chia sẻ; thêm trang mới thì thêm vào `src/app/sitemap.ts`. Chưa có `/newsletter/<slug>/` vì chưa có bài viết.
 
 ```text
-/ ..................... Landing: chọn vai trò và mục tiêu (hero theo lựa chọn), rồi điểm thật, bốn công cụ, một dòng liên hệ
-├── /about/ ........... About Hồng: My Journey, Core Beliefs, Education, Hobbies
-├── /teaching-method/ . Triết lý, Learning Cycle, sub-skills, Band Descriptors, bốn chuyện lớp học (mở gập), cơ sở lý thuyết và nguồn (mở gập)
-├── /resources/ ....... Toolkits và Websites để học IELTS
+/ ..................... Lời chào, chọn vai trò và mục tiêu; cô là ai, cô dạy thế nào, ảnh lớp, công cụ, liên hệ
+├── /about/ ........... Chân dung và lời giới thiệu, bốn thẻ vào trang con
+│   ├── /about/journey/ ....... Bốn chặng và vì sao chọn giáo dục
+│   ├── /about/beliefs/ ....... Năm niềm tin
+│   ├── /about/education/ ..... Phiếu điểm IELTS và trường học
+│   └── /about/hobbies/ ....... Improv, phim, vẽ, viết
+├── /teaching-method/ . Thông điệp và bốn thẻ vào trang con
+│   ├── /teaching-method/philosophy/ ... Ba nguyên tắc, cơ sở competency-based và inquiry-based
+│   ├── /teaching-method/cycle/ ........ Learning Cycle tương tác, có ví dụ
+│   ├── /teaching-method/descriptors/ .. Bốn tiêu chí Speaking, sub-skills (#subskills)
+│   ├── /teaching-method/stories/ ...... Bốn chuyện lớp học
+│   │   └── speaking/ reading/ listening/ writing/ ... Mỗi chuyện một trang
+│   └── /teaching-method/sources/ ...... Danh sách nguồn, đích của mọi số [n]
+├── /resources/ ....... Năm công cụ và các website học IELTS
 │   ├── /resources/tinh-diem/ .... Tính Overall, khoảng cách tới mục tiêu, số câu đúng sang band
 │   ├── /resources/dem-nguoc/ .... Tính ngược ngày thi từ hạn nộp, kiểm phiếu cũ còn trong 2 năm
 │   ├── /resources/ky-thi/ ....... Cấu trúc bốn phần thi, cách chấm, hiệu lực, thi lại một kỹ năng
 │   ├── /resources/chon-noi-hoc/ . 5 câu hỏi chọn nơi học
 │   └── /resources/tra-cuu/ ...... Điểm cần đạt: danh sách trường và bốn bước tự tìm quy chế
-├── /students/ ........ Ảnh, video lớp học (chỉ hiện khi có đồng ý), lời học viên, phần tự tổng kết
-└── /newsletter/ ...... Bài viết của Hồng (có trích nguồn)
-    └── /newsletter/<slug>/ ... Một bài viết
+├── /students/ ........ Ảnh, video lớp học (chỉ hiện khi có đồng ý), lời học viên
+│   └── /students/reflect/ ....... Phần tự tổng kết của một học viên
+└── /newsletter/ ...... Chuyện lớp học và bài trên Substack
+    └── /newsletter/<slug>/ ... Một bài viết (chưa có)
 
 /hoi-dap/ , /quyen-rieng-tu/ .... Chỉ ở footer
 ```
 
 ## Mega-menu (kiểu danghong.me)
 
-Rê chuột hoặc focus bằng bàn phím mở một hàng mục con (icon, tên, một dòng phụ). Rút gọn 2026-12-23: không chia nhóm, không thẻ nổi bật; Students và Newsletter là link thẳng vì mỗi trang chỉ có hai phần. Menu điện thoại chỉ có năm mục cấp 1. Cuối thanh: nút **Hỏi cô Hồng** (viền).
+Rê chuột hoặc focus bằng bàn phím mở một hàng mục con (icon, tên, một dòng phụ). Rút gọn 2026-12-23: không chia nhóm, không thẻ nổi bật; Students và Newsletter là link thẳng vì mỗi trang chỉ có hai phần. **Mỗi mục con là một trang riêng** (Hồng yêu cầu 2026-12-23), không còn là một đoạn trong trang dài. Link cũ dạng `/about/#beliefs` được `OldAnchors` chuyển sang trang mới. Trên điện thoại, mỗi mục cấp 1 mở ra các mục con. Cuối mỗi trang trong menu có Trang trước và Trang sau (`PageNav`), theo thứ tự menu. Cuối thanh: nút **Hỏi cô Hồng** (viền).
 
 | Cấp 1 | Mục con |
 | :--- | :--- |
@@ -58,7 +69,7 @@ Rê chuột hoặc focus bằng bàn phím mở một hàng mục con (icon, tê
 | Students | "Học viên khác nghĩ gì?" | Ảnh, lời nói, ảnh chụp phản hồi (có đồng ý) |
 | Newsletter | "Hồng hiểu sâu đến đâu, có nói có nguồn không?" | Bài viết có trích nguồn uy tín |
 
-Footer chỉ một dòng: Hỏi đáp · Quyền riêng tư · "Một phần của danghong.me" ([Core](../../ecosystem/design-system/core.md) §5).
+Footer chỉ một dòng: Hỏi đáp · Quyền riêng tư. Hồng yêu cầu bỏ dòng "Một phần của danghong.me" ngày 2026-12-23, là ngoại lệ của [Core](../../ecosystem/design-system/core.md) §5.
 
 ## Việc còn mở
 

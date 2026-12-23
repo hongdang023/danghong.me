@@ -3,7 +3,7 @@ const LAYERS: [string, number, number][] = [["#DFF0F6", 34, 0], ["#9FCFE2", 78, 
 
 export default function Wave() {
   return (
-    <svg aria-hidden="true" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice" className="-mb-px block h-[120px] w-full sm:h-[170px]">
+    <svg aria-hidden="true" viewBox="0 0 1440 170" preserveAspectRatio="none" className="-mb-px block h-[120px] w-full sm:h-[170px]">
       {LAYERS.map(([fill, y, x]) => (
         <path key={fill} fill={fill} d={`M${x} ${y}q180 -52 360 0t360 0t360 0t360 0t360 0V170H${x}Z`} />
       ))}

@@ -32,7 +32,7 @@
   --radius-xl: 1.25rem;
   --font-sans: var(--font-nunito), Arial, system-ui, sans-serif;
   --font-head: var(--font-baloo), var(--font-nunito), sans-serif;
-  --font-hand: var(--font-caveat), cursive;
+  --font-hand: var(--font-patrick), cursive;
 }
 
 body {

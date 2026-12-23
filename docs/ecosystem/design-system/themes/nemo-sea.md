@@ -45,7 +45,7 @@ Dùng cho ielts.danghong.me. Hồng yêu cầu 2026-12-23: giao diện site đi 
 
 - Tiêu đề: **Baloo 2** 700, màu xanh đậm, dòng cao 1.25. Logo chữ "Hồng Đặng" dùng 800.
 - Thân: **Nunito**, nút và nhãn 700 đến 800.
-- Viết tay: Caveat, chỉ cho ghi chú nét bút trên biểu đồ và phần học viên tự viết.
+- Viết tay: Patrick Hand (có đủ dấu tiếng Việt; Caveat không có nên bị lỗi dấu), chỉ cho ghi chú nét bút trên biểu đồ và phần học viên tự viết.
 
 ## 3. Hình khối lấy từ video
 

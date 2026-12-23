@@ -27,13 +27,13 @@ const row = "grid gap-x-6 gap-y-0.5 py-4 hover:text-accent sm:grid-cols-[110px_1
 export default function Newsletter() {
   return (
     <>
-      <PageHead title="Bài viết của cô Hồng" />
+      <PageHead title="Bài viết của cô Hồng" lead="Chuyện từ lớp IELTS, và các bài về đọc, từ vựng, viết trên Substack." />
       <Wrap className="grid gap-12 pb-16 pt-2">
         <section id="stories">
           <h2 className="text-2xl">Chuyện lớp học</h2>
           <ul className="mt-3 divide-y divide-line border-y border-line">
             {STORIES.map(([k, t]) => (
-              <li key={k}><Link href={`/teaching-method/#story-${k.toLowerCase()}`} className={row}><span className="text-sm text-muted sm:pt-0.5">{k}</span><span className="text-lg font-bold">{t}</span><span aria-hidden="true" className="hidden text-accent sm:block">→</span></Link></li>
+              <li key={k}><Link href={`/teaching-method/stories/${k.toLowerCase()}/`} className={row}><span className="text-sm text-muted sm:pt-0.5">{k}</span><span className="text-lg font-bold">{t}</span><span aria-hidden="true" className="hidden text-accent sm:block">→</span></Link></li>
             ))}
           </ul>
         </section>

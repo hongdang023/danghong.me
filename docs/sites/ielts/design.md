@@ -24,15 +24,17 @@ ai_readable: true
 
 Trang này xây niềm tin cho Hồng, nên giao diện phải **ít chữ, nhiều bằng chứng nhìn thấy được**. Áp dụng luật tối giản của Nemo12 ([theme](../../ecosystem/design-system/themes/nemo12.md) §5):
 
-- Mỗi trang: **một thông điệp, một hình, một nút nhấn chính**. Tối đa 4 đến 6 thẻ.
+- Mỗi trang: **một chủ đề, một nút nhấn chính**; mỗi phần một ý, tối đa 4 đến 6 thẻ.
+- **Đủ thông tin để đứng một mình** (2026-12-23, theo cách làm của danghong.me): mỗi trang mở bằng tiêu đề lớn căn giữa và một đoạn dẫn; mỗi thẻ có tên và một đến hai câu trọn ý. Bớt nội dung bằng cách tách trang, không cắt còn một dòng.
+- Các phần đổi nền trắng và nền biển nhạt; ảnh thật ở trang chủ, About và Students.
 - Chữ làm nhãn và tiêu đề; đoạn văn dài thay bằng hình dữ liệu (thanh điểm, so sánh trước/sau) hoặc ảnh thật.
-- **Một thông tin chỉ ở một nơi** (2026-12-23): trang chủ không chép lại nội dung trang con; bảng số câu đúng chỉ ở Tính điểm; không có nhãn trang phía trên tiêu đề vì menu đã cho biết đang ở đâu.
-- Phần đọc sâu (bốn chuyện lớp học, cơ sở lý thuyết, nguồn, mẫu tin nhắn) nằm trong khối mở gập (`Fold`); link có `#id` tự mở khối đó.
+- **Một thông tin chỉ ở một nơi** (2026-12-23): trang chủ chỉ giới thiệu ngắn và dẫn vào trang con; bảng số câu đúng chỉ ở Tính điểm; không có nhãn trang phía trên tiêu đề vì menu đã cho biết đang ở đâu.
+- Phần đọc sâu (chuyện lớp học, nguồn) có trang riêng; mẫu tin nhắn và ghi chú phụ nằm trong khối mở gập (`Fold`).
 - Mỗi màn tối đa một nút san hô; nút "Hỏi Hồng" trên thanh đầu trang là nút viền.
 
 ## Chọn vai trò và mục tiêu (đầu Landing)
 
-Màn chọn kiểu nemo12.com: tiêu đề nhỏ, trục hai chấm báo bước, câu hỏi lớn "Bạn là ai?" và ba thẻ lớn (tên + một dòng phụ), rồi "Mục tiêu của bạn?" với các thẻ theo vai trò (có nút quay lại). Chọn xong, Landing thành hero cá nhân hoá: lời hứa, đoạn thấu hiểu, "Cô Hồng làm gì" (3 thẻ), mẫu tin nhắn mở gập. Ở trang khác chỉ có một dải mỏng dưới menu: vai trò, bước nên đi tiếp, và "Đổi". Lựa chọn chỉ lưu trong trình duyệt. Thẻ chọn bo 20px như mọi thẻ.
+Màn chọn kiểu nemo12.com: tiêu đề lớn "Học IELTS cùng cô Hồng" và một đoạn giới thiệu, trục hai chấm báo bước, câu hỏi "Bạn là ai?" và ba thẻ lớn (tên + một dòng phụ), rồi "Mục tiêu của bạn?" với các thẻ theo vai trò (có nút quay lại). Chọn xong, Landing thành hero cá nhân hoá: lời hứa, đoạn thấu hiểu, "Cô Hồng làm gì" (3 thẻ), mẫu tin nhắn mở gập. Ở trang khác chỉ có một dải mỏng dưới menu: vai trò, bước nên đi tiếp, và "Đổi". Lựa chọn chỉ lưu trong trình duyệt. Thẻ chọn bo 20px như mọi thẻ.
 
 ## Component riêng của site
 
@@ -41,7 +43,11 @@ Màn chọn kiểu nemo12.com: tiêu đề nhỏ, trục hai chấm báo bước
 | Component | Việc |
 | :--- | :--- |
 | Mega-menu | Một hàng mục con (icon, tên, một dòng phụ), mở khi rê chuột hoặc focus. Nút "Hỏi cô Hồng" là nút viền |
-| Chuyện lớp học | Bốn khối mở gập trên Teaching Method: chuyện, điều đang xảy ra, cô dạy thế nào, nguồn; số [n] trỏ về danh sách Nguồn |
+| Khung trang (`Ui.tsx`) | `PageHead` (tiêu đề và đoạn dẫn căn giữa), `Section` (một phần, `sea` cho nền biển nhạt) |
+| Thẻ dẫn trang (`LinkCards`) | Icon, tên, một câu, mũi tên; lấy từ `MENUS` trong `lib/site.ts` (trường `desc`) |
+| Trang trước, trang sau (`PageNav`) | Theo thứ tự menu, như danghong.me |
+| Link cũ (`OldAnchors`) | Chuyển `#mục` của trang dài cũ sang trang mới |
+| Chuyện lớp học | Bốn trang, dữ liệu ở `lib/stories.tsx`: chuyện, điều đang xảy ra, cô dạy thế nào, nguồn; số [n] trỏ về trang Nguồn |
 | Nét bút chữa bài | Khoanh, gạch chân, ghi chú viết tay ngắn trên biểu đồ (dấu riêng của Hồng); tối đa một ghi chú mỗi hình |
 | Learning Cycle tương tác | Sơ đồ vòng các giai đoạn, bấm để xem mô tả; chuyển giữa "một buổi học" và "cả đơn vị" (Teaching Method) |
 | Phiếu điểm | Ảnh phiếu IELTS đã che thông tin nhận dạng, kèm bảng điểm dạng chữ để đọc được bằng trình đọc màn hình |

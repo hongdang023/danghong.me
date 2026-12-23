@@ -7,8 +7,8 @@ export const FAQ: FaqGroup[] = [
     items: [
       { q: "Cô dạy ở đâu?", a: "Cô là IELTS Mentor và IELTS Teacher tại Nemo12. Lịch học và học phí do Nemo12 quy định; hãy nhắn cô để được hướng dẫn.", link: { label: "Nemo12", href: "https://nemo12.com" } },
       { q: "Cô có cam kết điểm đầu ra không?", a: "Không. Cô không hứa điểm. Điều bạn nhận được là biết mình đang yếu ở tiêu chí nào và bước tiếp theo là gì.", link: { label: "5 câu hỏi chọn nơi học", href: "/resources/chon-noi-hoc/" } },
-      { q: "Speaking của cô 6.0, vậy cô có dạy Speaking được không?", a: "Đó là câu hỏi đúng, nên cô để điểm thật và ngày thi ngay trên trang. Cô chữa bài theo bốn tiêu chí chấm công khai của IELTS, và cô thi lại ngày 25/01/2027 để cập nhật điểm.", link: { label: "Xem điểm của cô", href: "/about/#education" } },
-      { q: "Mất gốc thì bắt đầu từ đâu?", a: "Từ kỹ năng nền trước, dạng bài thi sau. Một học viên của cô bắt đầu lại từ bài am, is, are.", link: { label: "Xem phần tự tổng kết", href: "/students/#reflect" } },
+      { q: "Speaking của cô 6.0, vậy cô có dạy Speaking được không?", a: "Đó là câu hỏi đúng, nên cô để điểm thật và ngày thi ngay trên trang. Cô chữa bài theo bốn tiêu chí chấm công khai của IELTS, và cô thi lại ngày 25/01/2027 để cập nhật điểm.", link: { label: "Xem điểm của cô", href: "/about/education/" } },
+      { q: "Mất gốc thì bắt đầu từ đâu?", a: "Từ kỹ năng nền trước, dạng bài thi sau. Một học viên của cô bắt đầu lại từ bài am, is, are.", link: { label: "Xem phần tự tổng kết", href: "/students/reflect/" } },
     ],
   },
   {

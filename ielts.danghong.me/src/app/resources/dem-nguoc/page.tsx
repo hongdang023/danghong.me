@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function CountdownPage() {
   return (
     <>
-      <PageHead title="Tính ngược từ hạn nộp hồ sơ." />
+      <PageHead title="Tính ngược từ hạn nộp hồ sơ" lead="Nhập hạn nộp. Công cụ trừ đi thời gian làm giấy tờ, chờ kết quả và một lần thi dự phòng." />
       <Wrap className="pb-16">
         <Countdown />
         <ul className="mt-6 max-w-3xl list-disc space-y-1.5 pl-5 text-muted">

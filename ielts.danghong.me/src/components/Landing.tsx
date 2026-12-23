@@ -10,7 +10,7 @@ import Link from "next/link";
 
 function Pick({ items, onPick }: { items: Choice[]; onPick: (id: string) => void }) {
   return (
-    <div className={`mt-10 grid w-full gap-5 ${items.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2 md:px-[12%]"}`}>
+    <div className={`mt-7 grid w-full gap-5 ${items.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2 md:px-[12%]"}`}>
       {items.map((it) => (
         <button
           key={it.id}
@@ -31,12 +31,13 @@ function Gate() {
   const role = p.role;
   const showGoals = !!role;
   return (
-    <section className="mx-auto flex w-full max-w-5xl flex-col items-center px-4 pb-16 pt-16 text-center sm:px-6">
-      <h1 className="text-lg font-semibold text-muted">Cô Hồng dạy IELTS tại <a href="https://nemo12.com" rel="noopener" className="underline">Nemo12</a></h1>
-      <div className="mt-6 flex items-center" role="img" aria-label={`Bước ${showGoals ? 2 : 1} trên 2`}>
+    <section className="mx-auto flex w-full max-w-6xl flex-col items-center px-4 pb-20 pt-14 sm:pt-20 text-center sm:px-6">
+      <h1 className="text-4xl sm:text-6xl">Học IELTS cùng <span className="said">cô Hồng</span></h1>
+      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Cô là IELTS Mentor tại <a href="https://nemo12.com" rel="noopener" className="underline">Nemo12</a>. Cô giúp bạn biết mình đang yếu ở đâu, trường cần gì, và bước tiếp theo là gì.</p>
+      <div className="mt-12 flex items-center" role="img" aria-label={`Bước ${showGoals ? 2 : 1} trên 2`}>
         <span className={`dot ${showGoals ? "done" : "on"}`} /><span className="h-0.5 w-20 bg-line" /><span className={`dot ${showGoals ? "on" : ""}`} />
       </div>
-      <h2 className="mt-3 text-4xl sm:text-5xl">{showGoals ? <>Mục tiêu <span className="said">của bạn?</span></> : <>Bạn là <span className="said">ai?</span></>}</h2>
+      <h2 className="mt-3 text-3xl sm:text-4xl">{showGoals ? "Mục tiêu của bạn?" : "Bạn là ai?"}</h2>
       {!showGoals && (
         <Pick
           items={ROLES}
@@ -63,7 +64,7 @@ function PersonaHero() {
   };
   return (
     <>
-      <section className="mx-auto grid w-full max-w-6xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[7fr_5fr] lg:gap-14">
+      <section className="mx-auto grid w-full max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[7fr_5fr] lg:gap-14">
         <div>
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex min-h-8 items-center rounded-xl border border-line bg-card px-3.5 text-sm font-semibold">{roleLabel(p.role)} · {goalLabel(p.role, p.goal)}</span>
@@ -83,14 +84,14 @@ function PersonaHero() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-6xl px-4 pb-14 sm:px-6">
-        <h2 className="text-[28px]">Cô Hồng làm gì cho {p.role === "parent" ? "bố mẹ" : p.role === "student" ? "em" : "bạn"}</h2>
-        <div className="mt-5 grid gap-4 md:grid-cols-3">
+      <section className="mx-auto w-full max-w-6xl px-4 pb-20 pt-6 sm:px-6">
+        <h2 className="text-3xl sm:text-4xl">Cô Hồng làm gì cho {p.role === "parent" ? "bố mẹ" : p.role === "student" ? "em" : "bạn"}</h2>
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
           {d.does.map((x) => (
-            <div key={x.title} className="card-box flex flex-col gap-3 p-6">
-              <Icon name={x.icon} size={28} />
-              <h3 className="text-xl">{x.title}</h3>
-              <span className="text-[15px] text-muted">{x.text}</span>
+            <div key={x.title} className="card-box flex flex-col gap-3 p-8">
+              <Icon name={x.icon} size={34} />
+              <h3 className="text-2xl">{x.title}</h3>
+              <p className="leading-relaxed text-muted">{x.text}</p>
               {x.href && <Link href={x.href} className="mt-auto text-[15px] font-bold text-accent">Mở công cụ →</Link>}
             </div>
           ))}

@@ -58,7 +58,7 @@ Site của brand khác ánh xạ token gốc của brand vào bộ tên này, kh
 
 ## 5. Footer hệ sinh thái
 
-Mọi site có một dải nhỏ cuối trang: "Một phần của danghong.me" link về https://danghong.me. Trên site cửa sổ (ai, ielts, nextstep), đây là phần duy nhất mang nhận diện danghong; dải dùng màu trung tính của theme đang dùng.
+Mọi site có một dải nhỏ cuối trang: "Một phần của danghong.me" link về https://danghong.me. Trên site cửa sổ (ai, ielts, nextstep), đây là phần duy nhất mang nhận diện danghong; dải dùng màu trung tính của theme đang dùng. Ngoại lệ: ielts.danghong.me không có dải này (Hồng yêu cầu 2026-12-23).
 
 ## 6. Ảnh
 
