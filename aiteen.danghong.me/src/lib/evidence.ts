@@ -133,32 +133,32 @@ export const studentPhotos = (slug: string) => [...studentFaces(slug), ...studen
 export const otherStudents = [{ slug: "hoang-bach", name: "Hoàng Bách", grade: "Lớp AI Teen · TP.HCM" }];
 
 // Video dựng từ buổi học thật. Nguồn: content-factory/private/video-hoc-vien/mau (mã ghi cạnh từng video).
-// Chỉ ghi cấp học khi có nguồn (hoc-sinh-ids.csv); em nào chưa rõ thì để trống.
+// Cấp học theo danh sách học viên (đối chiếu 2026-12-23); em nào chưa rõ thì để trống.
 // File nằm trên R2 danghong-media (không để trong git), gỡ một video = xoá object + xoá dòng ở đây.
 // Hồng xác nhận phụ huynh đồng ý đăng công khai (2026-12-23).
 export const CLASS_VIDEO_BASE = "https://media.danghong.me/aiteen/videos";
 export type ClassVideo = { file: string; name: string; level?: string; title: string };
 export const classVideoGroups: { subject: string; videos: ClassVideo[] }[] = [
   {
-    subject: "Học AI",
+    subject: "Lớp AI Teen",
     videos: [
-      { file: "ai-tu", name: "Tú", level: "Cấp 2", title: "Xấu thì làm lại: Tú kể về website tự làm" }, // HV02-16
+      { file: "ai-tu", name: "Anh Tú", level: "Cấp 2", title: "Xấu thì làm lại: em kể về website tự làm" }, // HV02-16
       { file: "ai-khanh-linh", name: "Khánh Linh", level: "Cấp 2", title: "Từ “có nhiều cái em không biết” đến tự làm website" }, // HV02-01
-      { file: "ai-thai-minh", name: "Thái Minh", title: "Tự chế một bài thơ để thử xem AI có nói sai không" }, // HV02-13
-      { file: "ai-hoang-bach", name: "Hoàng Bách", title: "Làm một app bóng đá mới trong một buổi" }, // HV04-22
+      { file: "ai-thai-minh", name: "Thái Minh", level: "Cấp 2", title: "Tự chế một bài thơ để thử xem AI có nói sai không" }, // HV02-13
+      { file: "ai-hoang-bach", name: "Hoàng Bách", level: "Cấp 2", title: "Làm một app bóng đá mới trong một buổi" }, // HV04-22
     ],
   },
   {
-    subject: "Học Văn",
+    subject: "Lớp Ngữ văn",
     videos: [
       { file: "van-phong", name: "Phong", title: "“Em sợ nhất môn Văn” đến “Rất là vui” trong một buổi" }, // HV04-01
-      { file: "van-gia-bach", name: "Gia Bách", title: "Nhìn lại buổi học Chuyện người con gái Nam Xương" }, // HV02-02
+      { file: "van-gia-bach", name: "Gia Bách", level: "Cấp 2", title: "Nhìn lại buổi học Chuyện người con gái Nam Xương" }, // HV02-02
     ],
   },
   {
-    subject: "Học tiếng Anh",
+    subject: "Lớp tiếng Anh",
     videos: [
-      { file: "anh-trieu-my", name: "Triệu My", title: "Không biết làm thì hỏi cho đến khi hiểu" }, // HV04-09
+      { file: "anh-trieu-my", name: "Triệu My", level: "Cấp 1", title: "Không biết làm thì hỏi cho đến khi hiểu" }, // HV04-09
       { file: "anh-hai-an", name: "Hải An", level: "Đại học", title: "Khi nào dùng a, khi nào dùng an?" }, // HV01-07
       { file: "anh-ly", name: "Ly", level: "Đại học", title: "“Em cũng chưa hiểu cái bài này lắm” và một tuần sau" }, // HV01-01
     ],
