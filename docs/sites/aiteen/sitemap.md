@@ -20,7 +20,7 @@ ai_readable: true
 ├── /anh-lop/ .... Gương mặt AI Teen (6 em) + album Lớp AI Teen 2026, Buổi học AI trực tiếp, Lớp Ngữ văn
 ├── /san-pham/ ... Thẻ 5 em Website Challenge + các bạn khác
 │   └── /san-pham/<slug>/  Trang từng em: website, nhận xét, video, Khoảnh khắc / Sản phẩm / Phản tư 4F
-├── /video/ ...... Hồng kể · Phụ huynh · Học sinh (YouTube)
+├── /video/ ...... Trong buổi học (AI, Văn, Anh) · Hồng kể · Phụ huynh · Học sinh (YouTube)
 ├── /about/ ...... #journey · #beliefs · #education · #media (chép từ danghong.me)
 ├── /masters/ .... #organizations · #life-mentors; /masters/<id>/ (từ masters.json)
 └── /products-hub/ ?cat=education | operations | gems | life (products.json + chuỗi game Ngữ văn ở src/lib/story-games.ts, chép từ website)

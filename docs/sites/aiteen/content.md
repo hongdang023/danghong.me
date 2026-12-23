@@ -25,6 +25,7 @@ Nguồn do Hồng chỉ định (2026-12-17). Chỉ đăng dữ liệu có ngu�
 | Ảnh riêng từng em | Album "<Tên> (Nemo AI)" trên dolphin (Anh Tú, Hạnh Chi, Phúc Khánh, Minh Khang, Trí Minh, Hoàng Bách) | Tải về `public/students/<slug>/`; chia `faces` / `works` / `reflections` trong `evidence.ts`. **Đã bỏ** ảnh chụp tin nhắn với phụ huynh, ảnh chuyển khoản, ảnh trang quản trị, ảnh trùng | Có (59 ảnh) |
 | Sản phẩm học sinh | https://challenge.sutucon.com (My Personal Website Challenge): Top 3 + 2 Finisher, website, link nhận xét mentor | Chép tay vào `evidence.ts` | Có (5 em) |
 | Video | Kênh YouTube @sutuconvn: Hồng kể về học sinh, phụ huynh nói về con, học sinh kể | Nhúng `youtube-nocookie.com` theo ID trong `evidence.ts` | Có |
+| Video trong buổi học | 9 video dọc đã dựng trong `content-factory` (AI 4, Văn 2, Anh 3) | R2 `danghong-media`, key `aiteen/videos/<tên>.mp4` + `.jpg` (không để trong git để gỡ được); danh sách `classVideoGroups` trong `evidence.ts` | Có; Hồng xác nhận phụ huynh đồng ý 2026-12-23 |
 | About (Journey, Core Beliefs, Education, Media) | Chép nguyên từ danghong.me `/about` | Mã chép từ `website/` | Có |
 | Masters, Life Mentors | JSON API media (`masters.json`, `mentors.json`) | Đọc lúc build như website | Có |
 | Sản phẩm AI của Hồng | JSON API media (`products.json`) | Đọc lúc build như website | Có |
