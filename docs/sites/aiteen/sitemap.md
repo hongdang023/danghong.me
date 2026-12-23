@@ -6,7 +6,7 @@ title: aiteen.danghong.me Sitemap
 description: "Sitemap dự kiến của aiteen.danghong.me: các trang chính và CTA dẫn về Sư Tử Con. Bản nháp, chưa có route thật."
 description_en: "Planned sitemap for aiteen.danghong.me: main pages and the CTA that leads to Sư Tử Con. Draft, no live routes."
 owner: hong
-status: draft
+status: active
 version: 0.1
 last_reviewed: 2026-10-23
 ai_readable: true
@@ -17,10 +17,10 @@ ai_readable: true
 ```text
 / ................ Trang chủ theo bố cục danghong.me: hero + tường ảnh các em, About Hồng, CTA, 4 thẻ dẫn vào AI Teen
 ├── /lop-hoc/ .... Lớp AI Teen: số liệu, phương pháp, CTA học thử
-├── /anh-lop/ .... Gương mặt AI Teen (6 em) + album Lớp AI Teen 2026
+├── /anh-lop/ .... Gương mặt AI Teen (6 em) + album Lớp AI Teen 2026, Buổi học AI trực tiếp, Lớp Ngữ văn
 ├── /san-pham/ ... Thẻ 5 em Website Challenge + các bạn khác
 │   └── /san-pham/<slug>/  Trang từng em: website, nhận xét, video, Khoảnh khắc / Sản phẩm / Phản tư 4F
-├── /video/ ...... Hồng kể · Phụ huynh · Học sinh (YouTube)
+├── /video/ ...... Phim hành trình 2026 (6 em) · Trong buổi học AI Teen · Hồng kể · Phụ huynh · Học sinh (YouTube)
 ├── /about/ ...... #journey · #beliefs · #education · #media (chép từ danghong.me)
 ├── /masters/ .... #organizations · #life-mentors; /masters/<id>/ (từ masters.json)
 └── /products-hub/ ?cat=education | operations | gems | life (products.json + chuỗi game Ngữ văn ở src/lib/story-games.ts, chép từ website)

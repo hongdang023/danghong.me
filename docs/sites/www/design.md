@@ -8,7 +8,7 @@ description_en: "danghong.me-specific design on the danghong theme: glassmorphis
 owner: hong
 status: active
 version: 1.0
-last_reviewed: 2026-10-23
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -53,6 +53,14 @@ ai_readable: true
 ### 1.7. Page Navigation
 
 - "Trang trước / Trang sau" dạng chữ và mũi tên cuối mỗi trang (`website/src/components/PageNavigation.tsx`). Quy tắc ở [sitemap](sitemap.md) §2.2.
+
+### 1.8. Trang chủ và My Classes
+
+- Trang chủ mở bằng lời chào căn giữa, nhiều khoảng trắng, không ảnh (Hồng chọn 2026-12-23); ảnh tròn `/images/avatar.webp` và câu "VỀ ĐÍCH" nằm ở phần câu chuyện, đi cùng quan điểm giáo dục chép từ [Identity](../../ecosystem/identity.md) §2–3. Ngay dưới lời chào là ba thẻ lớp học ngang nhau (ảnh lớp, câu hỏi của phụ huynh, link sang site con).
+- Nơi làm việc: thẻ có ảnh, hiện 4 thẻ đầu, 3 thẻ còn lại mở bằng nút "Xem thêm" (`components/Workplaces.tsx`).
+- `/classes`: ba thẻ dẫn vào từng lớp. `/classes/[id]`: **đúng 3 ảnh có chú thích và 3 video**, mỗi video trả lời một câu hỏi của bố mẹ (Hồng chọn 2026-12-23: tinh tuý, có chủ đích). Muốn thêm thì thay cái cũ. Không tự phát; YouTube chỉ tải khi bấm.
+- Trang chủ, mục "Trong lớp của Hồng": ba lời hứa ở lời chào (tự làm, tự nhìn lại, thấy tiến bộ), mỗi lời một ảnh của một lớp, dẫn tới video.
+- Ảnh học sinh: xoá metadata, che tên trên ảnh Zoom, không dùng ảnh lộ họ tên hoặc phù hiệu trường.
 
 ## 2. Chiến lược trải nghiệm
 

@@ -6,7 +6,7 @@ title: aiteen.danghong.me Design
 description: "Thiết kế của aiteen.danghong.me: dùng nguyên theme Sư Tử Con từ brand gốc, lõi design system chung, footer hệ sinh thái."
 description_en: "aiteen.danghong.me design: the Sư Tử Con theme as-is from the brand, the shared design core, and the ecosystem footer."
 owner: hong
-status: draft
+status: active
 version: 0.1
 last_reviewed: 2026-10-23
 ai_readable: true
@@ -37,6 +37,7 @@ ai_readable: true
 | Khối | `.bg-card`: viền 3px `--ink` + bóng cứng 6px; nút `.bg-accent`: **cam `#E8641B`**, chữ trắng đậm, viền 3px, sáng trên-trái, tối dưới-phải |
 | Chữ phụ | Chữ mờ (`text-foreground/…`, `opacity-40…60`) ép về `#3A3F52` cho đủ tương phản |
 | Ảnh | `.pixel-img`: viền + bóng cứng; lưới `Mosaic` (ảnh đầu 2×2) |
+| Ảnh preview link | `public/og.jpg` (1200×630, mặt mentor Hồng, cắt từ `public/images/avatar.webp`), khai báo `openGraph` + `twitter` trong `layout.tsx` cho mọi trang |
 
 | Thành phần | Nguồn |
 | :--- | :--- |

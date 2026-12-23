@@ -9,7 +9,7 @@ summary_en: >-
   aiteen.danghong.me is Hồng's window into the Sư Tử Con brand. It uses the Sư Tử Con identity unchanged and links to the brand's own
   source of truth for products and pricing; it only describes what Hồng does there. Draft: no code or DNS yet.
 owner: hong
-status: draft
+status: active
 version: 0.1
 last_reviewed: 2026-10-23
 ai_readable: true
@@ -17,11 +17,11 @@ ai_readable: true
 
 # aiteen.danghong.me Brief
 
-**Site:** aiteen.danghong.me (có mã nguồn, chưa deploy) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
+**Site:** aiteen.danghong.me (đang chạy) · **Brand:** [Sư Tử Con](https://sutucon.com) · **Nguồn sự thật của brand:** https://sutucon.com · **Theme:** [sutucon](../../ecosystem/design-system/themes/sutucon.md)
 
 ## 1. Trạng thái hôm nay
 
-**Có mã nguồn, chưa deploy.** Thư mục `aiteen.danghong.me/` dựng ngày 2026-12-17, thay cho kế hoạch `ai.danghong.me` (Hồng quyết định 2026-12-17). Chưa có Pages project hay DNS ([Ops](ops.md)). Bằng chứng thật còn thiếu: [Content](content.md).
+**Đang chạy.** Thư mục `aiteen.danghong.me/` dựng ngày 2026-12-17, thay cho kế hoạch `ai.danghong.me` (Hồng quyết định 2026-12-17). Pages project `danghong-aiteen` đã chạy; domain đã active ([Ops](ops.md)). Bằng chứng thật còn thiếu: [Content](content.md).
 
 ## 2. Vai trò
 

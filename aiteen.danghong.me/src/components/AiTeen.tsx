@@ -1,5 +1,5 @@
 import PageNavigation from "@/components/PageNavigation";
-import type { Clip } from "@/lib/evidence";
+import { CLASS_VIDEO_BASE, type ClassVideo, type Clip } from "@/lib/evidence";
 
 export function PageHeader({ kicker, title, sub }: { kicker: string; title: string; sub?: string }) {
   return (
@@ -29,6 +29,26 @@ export function YouTube({ clip }: { clip: Clip }) {
         />
       </div>
       <figcaption className="p-4 text-sm font-semibold">{clip.title}</figcaption>
+    </figure>
+  );
+}
+
+export function ClassVideoCard({ video, wide = false }: { video: ClassVideo; wide?: boolean }) {
+  return (
+    <figure className="bg-card border-thin border-border-custom overflow-hidden">
+      <video
+        className={`w-full bg-secondary ${wide ? "aspect-video" : "aspect-[9/16]"}`}
+        src={`${CLASS_VIDEO_BASE}/${video.file}.mp4`}
+        poster={`${CLASS_VIDEO_BASE}/${video.file}.jpg`}
+        aria-label={`${video.name}: ${video.title}`}
+        controls
+        playsInline
+        preload="none"
+      />
+      <figcaption className="p-4 text-sm">
+        <span className="font-bold block">{video.name}{video.level && ` · ${video.level}`}</span>
+        {video.title}
+      </figcaption>
     </figure>
   );
 }

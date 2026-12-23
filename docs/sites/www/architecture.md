@@ -8,7 +8,7 @@ description_en: "danghong.me architecture: Next.js 16 static export, folder layo
 owner: hong
 status: active
 version: 3.0
-last_reviewed: 2026-10-23
+last_reviewed: 2026-12-23
 ai_readable: true
 ---
 
@@ -36,7 +36,7 @@ website/
     │   │   ├── layout.tsx
     │   │   ├── page.tsx            # Home
     │   │   ├── about/  masters/  life-mentors/  products-hub/
-    │   │   ├── books/  tools/  list/  community/  family/  updates/
+    │   │   ├── books/  tools/  list/  classes/  community/  family/  updates/
     │   ├── books/viewer/[id]/      # Trình đọc PDF toàn màn hình (không Navbar)
     │   ├── api/{profile,courses,showcase}.json/route.ts  # JSON API công khai, sinh tĩnh lúc build
     │   └── api-docs/               # Trang tài liệu JSON API
@@ -44,6 +44,7 @@ website/
     │   ├── community/       # CommunityCards, GalleryModal
     │   └── family/          # MarioKartQuiz
     ├── lib/content.ts       # Type + hàm fetch nội dung từ D1 (qua media.danghong.me/api/website) lúc build, xem docs ecosystem/data
+    ├── lib/classes.ts       # Ba lớp Văn, IELTS, AI Teen: chữ, ảnh, video của trang chủ, /classes và /classes/[id]
     └── utils/identity.ts
 ```
 
@@ -78,6 +79,7 @@ Vì trang được render tĩnh, các giá trị này chỉ đọc được sau 
 ## 4. TỐI ƯU HÓA HIỆU SUẤT (PERFORMANCE)
 
 *   **Images**: Static export không hỗ trợ tối ưu ảnh của `next/image` (`images.unoptimized: true`), nên ảnh dùng thẻ `<img>` thường. Ảnh nằm trên R2 (tải lên qua https://media.danghong.me/admin/, thư mục `website/`) và được tham chiếu bằng URL tuyệt đối; nén trước khi tải lên.
+*   **Ảnh, video lớp học**: khai báo trong `lib/classes.ts`. `npm run dev` đọc `website/public/classes/` (không lên Git); bản build đọc R2 `website/classes/`. Video đặt `preload="none"`, chỉ tải khi bấm. Video cô Hồng phát từ `video.danghong.me`, clip AI Teen nhúng từ YouTube @sutuconvn (`components/YouTubeClip.tsx`); video học viên chỉ dùng bản Hồng đã duyệt (trong kế hoạch dựng của content-factory, hoặc duyệt trực tiếp: 8 bản ngang tiếng Anh, 2026-12-23).
 *   **Caching**: `public/_headers` đặt cache 1 năm cho `/_next/static/*`.
 *   **Pre-fetching**: Dùng `<Link>` của Next.js cho mọi điều hướng nội bộ (ESLint chặn thẻ `<a>` trỏ tới trang nội bộ).
 

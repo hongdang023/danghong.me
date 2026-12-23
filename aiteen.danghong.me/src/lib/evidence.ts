@@ -28,7 +28,13 @@ export const stats: Stat[] = [
 ];
 
 // Nguồn: https://dolphin.nemo12.com/albums/album-sutucon-ai-teen ("Lớp AI Teen 2026"), tải về public/photos.
-export const photos = Array.from({ length: 22 }, (_, i) => `/photos/lop-${String(i + 1).padStart(2, "0")}.jpg`);
+const numbered = (prefix: string, n: number) =>
+  Array.from({ length: n }, (_, i) => `/photos/${prefix}-${String(i + 1).padStart(2, "0")}.jpg`);
+// Đã gỡ lop-14, lop-21: ảnh chụp nhóm chat (2026-12-23).
+export const photos = numbered("lop", 22).filter((p) => !/lop-(14|21)\.jpg$/.test(p));
+// Nguồn: album "NEMO AI (Offline Class)" và "NGUVAN12" trên dolphin.nemo12.com (2026-12-23), đã bỏ ảnh trùng và metadata.
+export const offlinePhotos = numbered("offline", 8);
+export const vanPhotos = numbered("van", 7);
 
 // Nguồn: https://challenge.sutucon.com (My Personal Website Challenge), đối chiếu 2026-12-17.
 export type StudentWork = {
@@ -126,3 +132,27 @@ export const studentPhotos = (slug: string) => [...studentFaces(slug), ...studen
 
 // Học sinh có album ảnh nhưng chưa có trong Website Challenge.
 export const otherStudents = [{ slug: "hoang-bach", name: "Hoàng Bách", grade: "Lớp AI Teen · TP.HCM" }];
+
+// Video dựng từ buổi học thật. Nguồn: content-factory/private/video-hoc-vien/mau (mã ghi cạnh từng video).
+// Cấp học theo danh sách học viên (đối chiếu 2026-12-23); em nào chưa rõ thì để trống.
+// File nằm trên R2 danghong-media (không để trong git), gỡ một video = xoá object + xoá dòng ở đây.
+// Hồng xác nhận phụ huynh đồng ý đăng công khai (2026-12-23).
+export const CLASS_VIDEO_BASE = "https://media.danghong.me/aiteen/videos";
+export type ClassVideo = { file: string; name: string; level?: string; title: string };
+// Trang này chỉ đăng video của lớp AI Teen (Hồng, 2026-12-23): không thêm video Ngữ văn, tiếng Anh.
+export const classVideos: ClassVideo[] = [
+  { file: "ai-tu", name: "Anh Tú", level: "Cấp 2", title: "Xấu thì làm lại: em kể về website tự làm" }, // HV02-16
+  { file: "ai-khanh-linh", name: "Khánh Linh", level: "Cấp 2", title: "Từ “có nhiều cái em không biết” đến tự làm website" }, // HV02-01
+  { file: "ai-thai-minh", name: "Thái Minh", level: "Cấp 2", title: "Tự chế một bài thơ để thử xem AI có nói sai không" }, // HV02-13
+  { file: "ai-hoang-bach", name: "Hoàng Bách", level: "Cấp 2", title: "Làm một app bóng đá mới trong một buổi" }, // HV04-22
+];
+
+// Phim hành trình 2026 của 6 học viên. Nguồn: nút "Tải video hành trình" ở 6 trang tổng kết (SuTuCon/*-2026, *-graduation).
+export const journeyVideos: ClassVideo[] = [
+  { file: "hanh-trinh-anh-tu", name: "Anh Tú", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-hanh-chi", name: "Hạnh Chi", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-minh-khang", name: "Minh Khang", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-khanh-ngan", name: "Khánh Ngân", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-phuc-khanh", name: "Phúc Khánh", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+  { file: "hanh-trinh-tri-minh", name: "Trí Minh", level: "Cấp 2", title: "Hành trình AI Teen 2026" },
+];

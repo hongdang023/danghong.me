@@ -21,9 +21,10 @@ ai_readable: true
 >
 > | `category` trong code | Bộ lọc trên `/products-hub` |
 > | :--- | :--- |
-> | `education`, `life` | AI Websites (`?cat=ai-websites`) |
+> | `education` | Education (`?cat=education`) |
+> | `life` | Life (`?cat=life`) |
 > | `gems` | AI Assistants (`?cat=gems`) |
-> | `tools` | Chỉ hiện ở "All" |
+> | `tools` | Operations (`?cat=operations`) |
 
 ---
 
@@ -151,7 +152,7 @@ Chuỗi tài liệu chuyên sâu về thiết kế trải nghiệm học tập t
 - **Outcome**: Lưu trữ & tái sử dụng 100% prompt.
   --> Công nghệ sử dụng: Cloudflare Pages
 
-> Trang `/tools` còn liệt kê bộ công cụ Hồng dùng hằng ngày (Google Antigravity, Gemini Pro, NotebookLM, GitHub, Cloudflare, Supabase, Gamma AI, Consensus AI, Canva, Notion, ChatGPT…) từ collection `tools` trên D1.
+> Trang `/tools` còn liệt kê bộ công cụ Hồng dùng hằng ngày (hay dùng nhất: Claude Code Max, ChatGPT Go, Cloudflare, GitHub; ít sử dụng: Google Antigravity, Gemini Pro, NotebookLM, Supabase, Gamma AI, Consensus AI, Canva, Notion) từ collection `tools` trên D1.
 
 ---
 
